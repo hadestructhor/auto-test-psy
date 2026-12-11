@@ -1,0 +1,362 @@
+{
+  "asrs": [
+    "Un score élevé signifie que les symptômes rapportés sont nombreux et méritent une évaluation diagnostique. Ce n'est pas encore un diagnostic : le médecin vérifiera aussi l'enfance et les autres causes possibles.",
+    "A high score means many reported symptoms and warrants diagnostic assessment. It is not yet a diagnosis: the clinician will also check childhood and other possible causes."
+  ],
+  "asrs5": [
+    "Même logique que l'ASRS classique : à partir de 14/24, le dépistage est positif et une consultation est conseillée.",
+    "Same as the classic ASRS: from 14/24 the screen is positive and a consultation is advised."
+  ],
+  "wurs25": [
+    "Un score ≥46 évoque des signes de TDAH dans l'enfance. Cela ne remplace pas un entretien : le médecin cherchera ces signes avec vous et avec un proche.",
+    "A score ≥46 suggests childhood ADHD signs. It does not replace an interview: the clinician will look for these signs with you and a relative."
+  ],
+  "aq10": [
+    "À partir de 6/10, l'outil recommande une évaluation spécialisée. Mais il peut être positif chez des personnes anxieuses ou TDAH : ne concluez pas seul.",
+    "From 6/10 the tool recommends specialist assessment. But it can be positive in anxious or ADHD people: do not conclude on your own."
+  ],
+  "aq50": [
+    "Un score ≥32 correspond à des traits autistiques marqués dans la population étudiée. Cela invite à une évaluation, sans la remplacer.",
+    "A score ≥32 corresponds to marked autistic traits in the studied population. It invites assessment without replacing it."
+  ],
+  "raads-r": [
+    "Un score ≥65 signifie que les réponses sont compatibles avec un TSA. Le diagnostic reste clinique et doit être posé par un professionnel formé.",
+    "A score ≥65 means responses are consistent with ASD. Diagnosis remains clinical and must be made by a trained professional."
+  ],
+  "raads14": [
+    "À partir de 14/42, le dépistage est positif. Il est très sensible mais peu spécifique chez les personnes suivies en psychiatrie : beaucoup de non-autistes dépassent ce seuil.",
+    "From 14/42 the screen is positive. It is very sensitive but poorly specific in psychiatric patients: many non-autistic people exceed it."
+  ],
+  "msibpd": [
+    "Un score ≥7 est le seuil de dépistage du trouble borderline. Cela indique que des symptômes importants sont présents et qu'une évaluation est recommandée.",
+    "A score ≥7 is the borderline screening cut-off. It indicates significant symptoms and that assessment is recommended."
+  ],
+  "bsl23": [
+    "La moyenne mesure la sévérité des symptômes sur la dernière semaine. Un score ≥1,50 distingue plutôt les patients borderline des autres patients cliniques.",
+    "The mean measures symptom severity over the past week. A score ≥1.50 tends to distinguish borderline patients from other clinical patients."
+  ],
+  "npi16": [
+    "Le score mesure des traits narcissiques « subcliniques » dans la population générale. Il n'existe pas de seuil : plus c'est haut, plus l'auto-présentation est grandiose, mais cela ne fait pas un trouble.",
+    "The score measures subclinical narcissistic traits in the general population. There is no cut-off: higher means more grandiose self-presentation, but not a disorder."
+  ],
+  "npdcheck": [
+    "Cochez 5 critères ou plus et le DSM-5 évoque un trouble narcissique — mais cette check-list informative ne peut pas poser le diagnostic. Seul un entretien clinique peut le faire.",
+    "Endorsing 5 or more criteria and the DSM-5 suggests narcissistic disorder — but this informational checklist cannot diagnose. Only a clinical interview can."
+  ],
+  "hsns": [
+    "Un score élevé indique un narcissisme vulnérable : sensibilité forte à la critique et absorption en soi. Il n'y a pas de seuil clinique, comparez-vous aux moyennes d'étudiants.",
+    "A high score indicates vulnerable narcissism: strong sensitivity to criticism and self-absorption. No clinical cut-off; compare with student means."
+  ],
+  "narq": [
+    "L'admiration reflète une auto-valorisation plutôt positive ; la rivalité reflète une protection agressive du moi. Un score global élevé ne signifie pas un trouble.",
+    "Admiration reflects fairly positive self-enhancement; rivalry reflects aggressive self-protection. A high overall score does not mean a disorder."
+  ],
+  "sd3n": [
+    "Le score situe le narcissisme grandiose par rapport à des moyennes de population. Au-delà de 3,68/5, on sort de la plage typique, mais cela reste subclinique.",
+    "The score locates grandiose narcissism relative to population means. Above 3.68/5 it is outside the typical range, still subclinical."
+  ],
+  "nss": [
+    "Le chiffre 0–10 est une position indicative sur le spectre de Malkin. Regardez surtout les trois sous-scores : extrême ≥42 ou déficit ≥35 sont les signaux qui méritent une discussion clinique.",
+    "The 0–10 number is an indicative position on Malkin's spectrum. Look mainly at the three subscores: extreme ≥42 or deficit ≥35 are the signals worth clinical discussion."
+  ],
+  "nss9": [
+    "Ce test court n'a pas de grille officielle : le score ne se traduit pas en diagnostic. Il donne une tendance à discuter avec un professionnel, à rapprocher du test complet 30 items.",
+    "This short form has no official grid: the score cannot be translated into a diagnosis. It gives a tendency to discuss with a professional, best paired with the full 30-item test."
+  ],
+  "phq9": [
+    "Plus le score est haut, plus la dépression est marquée. À partir de 10, une prise en charge est recommandée ; l'item 9 doit toujours être discuté, quel que soit le total.",
+    "The higher the score, the more marked the depression. From 10, care is recommended; item 9 must always be discussed whatever the total."
+  ],
+  "gad7": [
+    "Le score mesure l'intensité de l'anxiété sur deux semaines. À partir de 10, une évaluation est conseillée ; le GAD-7 dépiste aussi d'autres troubles anxieux.",
+    "The score measures anxiety intensity over two weeks. From 10, assessment is advised; GAD-7 also screens other anxiety disorders."
+  ],
+  "dass21": [
+    "Chaque sous-échelle se lit séparément. « Léger » signifie au-dessus de la moyenne, pas un trouble léger : les auteurs multiplient les scores par 2 pour les comparer aux normes.",
+    "Each subscale is read separately. 'Mild' means above average, not a mild disorder: scores are multiplied by 2 for comparison with norms."
+  ],
+  "pcl5": [
+    "Un score ≥31–33 évoque un TSPT probable. Il faut ensuite un entretien structuré (CAPS-5) pour confirmer : ce test ne suffit pas.",
+    "A score ≥31–33 suggests probable PTSD. A structured interview (CAPS-5) is then needed to confirm: this test alone is not enough."
+  ],
+  "itq": [
+    "L'ITQ ne se lit pas comme un total mais comme un algorithme : PTSD, PTSD complexe, ou ni l'un ni l'autre. Le détail des sous-scores est plus utile que le chiffre global.",
+    "ITQ is read as an algorithm, not a total: PTSD, complex PTSD, or neither. The subscore detail is more useful than the global number."
+  ],
+  "mdq": [
+    "Le dépistage est positif seulement si 3 conditions sont réunies : ≥7 symptômes, simultanéité, et retentissement modéré ou sérieux. Un total seul ne suffit pas.",
+    "Screening is positive only if 3 conditions are met: ≥7 symptoms, co-occurrence, and moderate or serious impairment. A total alone is not enough."
+  ],
+  "isi": [
+    "Le score classe l'insomnie en légère, modérée ou sévère. Il évalue aussi le retentissement diurne : c'est souvent ce dernier qui motive une consultation.",
+    "The score grades insomnia as mild, moderate or severe. It also rates daytime impact, which is often what prompts a consultation."
+  ],
+  "scoff": [
+    "Deux réponses « oui » ou plus suggèrent un trouble du comportement alimentaire et justifient une évaluation spécialisée.",
+    "Two or more 'yes' answers suggest an eating disorder and warrant specialist assessment."
+  ],
+  "who5": [
+    "Un score ≤12 indique un bien-être bas et justifie de chercher une dépression. À l'inverse, un bon score n'exclut pas un problème plus ciblé.",
+    "A score ≤12 indicates low wellbeing and warrants checking for depression. Conversely, a good score does not exclude a more specific problem."
+  ],
+  "pss10": [
+    "Plus le score est haut, plus le stress perçu est fort. Ce n'est pas un diagnostic : il aide à parler de la charge ressentie et de ses sources.",
+    "The higher the score, the stronger the perceived stress. Not a diagnosis: it helps discuss the felt load and its sources."
+  ],
+  "phq15": [
+    "Le score reflète l'intensité des symptômes physiques. Un score élevé ne dit pas s'ils sont organiques ou psychologiques : un avis médical est nécessaire.",
+    "The score reflects physical symptom intensity. A high score cannot tell whether symptoms are organic or psychological: medical advice is needed."
+  ],
+  "cage": [
+    "Deux « oui » ou plus suggèrent une consommation d'alcool problématique et justifient une évaluation en addictologie.",
+    "Two or more 'yes' answers suggest problematic alcohol use and warrant addiction assessment."
+  ],
+  "dast10": [
+    "Le score estime la gravité de l'usage de drogues. Au-delà de la plage faible, une évaluation spécialisée est recommandée.",
+    "The score estimates drug-use severity. Above the low range, specialist assessment is recommended."
+  ],
+  "ess": [
+    "Un score >10 indique une somnolence diurne excessive. Cela peut évoquer un trouble du sommeil et mérite un avis médical.",
+    "A score >10 indicates excessive daytime sleepiness. It may suggest a sleep disorder and warrants medical advice."
+  ],
+  "spin3": [
+    "À partir de 6/12, le dépistage d'anxiété sociale est positif. Une évaluation clinique reste nécessaire pour confirmer.",
+    "From 6/12 the social anxiety screen is positive. A clinical assessment is still needed to confirm."
+  ],
+  "ocir": [
+    "Un score ≥21 suggère un TOC. Les sous-scores montrent quel type de symptômes domine (lavage, vérification, obsessions…), ce qui aide à préparer l'entretien.",
+    "A score ≥21 suggests OCD. Subscores show which symptom type dominates (washing, checking, obsessing…), helping prepare the interview."
+  ],
+  "desii": [
+    "Le score est la moyenne du temps où ces expériences arrivencent. ≥30 est le seuil de dépistage : cela appelle un entretien structuré, pas un diagnostic immédiat.",
+    "The score is the mean percentage of time these experiences occur. ≥30 is the screening cut-off: it calls for a structured interview, not an immediate diagnosis."
+  ],
+  "tas20": [
+    "Un score ≥61 évoque une alexithymie : difficulté à identifier et décrire ses émotions. Cela peut expliquer pourquoi les ressentis sont confus ou surtout physiques.",
+    "A score ≥61 suggests alexithymia: difficulty identifying and describing emotions. This can explain why feelings seem confusing or mostly physical."
+  ],
+  "cbi": [
+    "Lisez les trois scores séparément : personnel, travail, clients. Le plus élevé indique la source de l'épuisement et oriente les solutions à discuter.",
+    "Read the three scores separately: personal, work, client. The highest indicates the source of exhaustion and guides solutions to discuss."
+  ],
+  "rses": [
+    "Un score <15 indique une estime de soi basse. Cela peut accompagner une dépression ou un trouble : à discuter avec un professionnel si c'est douloureux.",
+    "A score <15 indicates low self-esteem. It can accompany depression or a disorder: discuss with a professional if painful."
+  ],
+  "swls": [
+    "Un score <20 suggère une insatisfaction de vie. Ce n'est pas une dépression : regardez plutôt avec le professionnel ce qui pèse et ce qui manque.",
+    "A score <20 suggests life dissatisfaction. It is not depression: discuss with a professional what weighs and what is missing."
+  ],
+  "ucla3": [
+    "Un score ≥6 indique une solitude notable. C'est un signal de santé publique, pas un diagnostic : parlez-en si vous vous sentez isolé.",
+    "A score ≥6 indicates notable loneliness. It is a public-health signal, not a diagnosis: talk about it if you feel isolated."
+  ],
+  "pgsi": [
+    "Le score classe le risque de jeu : 1–2 faible, 3–7 modéré, ≥8 jeu problématique. Un score ≥3 justifie une évaluation en addictologie.",
+    "The score grades gambling risk: 1–2 low, 3–7 moderate, ≥8 problem gambling. A score ≥3 warrants addiction assessment."
+  ],
+  "aces": [
+    "Chaque « oui » compte une expérience adverse avant 18 ans. Ce score indique un niveau d'exposition, pas un diagnostic : si ces souvenirs sont douloureux, parlez-en sans le remplir jusqu'au bout.",
+    "Each 'yes' counts one adverse experience before 18. This score indicates exposure level, not a diagnosis: if memories are painful, talk about them without finishing the form."
+  ],
+  "k10": [
+    "Le score situe la détresse globale : au-delà de 20, un trouble est probable. Il ne dit pas lequel : un entretien est nécessaire pour distinguer dépression, anxiété ou autre.",
+    "The score locates global distress: above 20, a disorder is likely. It does not say which: an interview is needed to distinguish depression, anxiety or other."
+  ],
+  "mspss": [
+    "Regardez les trois sous-scores : un score bas sur une source (famille, amis, personne importante) indique un manque de soutien perçu, même si le total est correct.",
+    "Look at the three subscores: a low score on one source (family, friends, significant other) indicates low perceived support even if the total is fine."
+  ],
+  "brs": [
+    "Un score <3 indique une difficulté à se remettre des stress. Cela se travaille : la thérapie peut aider à développer des stratégies de récupération.",
+    "A score <3 indicates difficulty bouncing back from stress. This can be worked on: therapy can help build recovery strategies."
+  ],
+  "fs": [
+    "Le score mesure les ressources perçues, pas un diagnostic. Un score plus bas indique moins de sentiment de sens, de soutien ou de compétence : autant de thèmes à discuter.",
+    "The score measures perceived resources, not a diagnosis. A lower score indicates less sense of purpose, support or competence: all themes to discuss."
+  ],
+  "catq": [
+    "Le total ne se traduit pas en diagnostic : regardez les trois sous-scores et surtout le coût en énergie des situations sociales. Un total élevé avec un AQ faible peut justifier une évaluation spécialisée.",
+    "The total cannot be turned into a diagnosis: look at the three subscores and above all the energy cost of social situations. A high total with a low AQ may warrant specialist assessment."
+  ],
+  "iesr": [
+    "Un score ≥33 évoque un TSPT probable, mais cette version DSM-IV ne couvre pas tous les critères actuels : un entretien clinique est nécessaire pour confirmer.",
+    "A score ≥33 suggests probable PTSD, but this DSM-IV version does not cover all current criteria: a clinical interview is needed to confirm."
+  ],
+  "audit": [
+    "Le score situe le risque lié à l'alcool. À partir de 8, un conseil bref est recommandé ; à partir de 20, une évaluation spécialisée est conseillée.",
+    "The score locates alcohol-related risk. From 8, brief advice is recommended; from 20, specialist assessment is advised."
+  ],
+  "cfq11": [
+    "Une fatigue persistante n'est pas « dans la tête » : sommeil, dépression, thyroïde, anémie, infection ou syndrome de fatigue chronique peuvent en être la cause. Ce score mesure l'intensité, pas la cause. Apportez-le à un médecin avec la durée des symptômes et leur retentissement.",
+    "Persistent fatigue is not 'all in your head': sleep, depression, thyroid problems, anaemia, infection or chronic fatigue syndrome can all cause it. This score measures severity, not the cause. Bring it to a doctor along with how long symptoms have lasted and how they affect you."
+  ],
+  "ftnd": [
+    "La dépendance à la nicotine est à la fois physique et psychologique. Un score élevé ne signifie pas que vous ne pouvez pas arrêter : substituts, médicaments et accompagnement multiplient les chances de réussite. Parlez-en à un médecin ou un tabacologue.",
+    "Nicotine dependence is both physical and psychological. A high score does not mean you cannot quit: replacement therapy, medication and support all improve your chances. Talk to a doctor or a stop-smoking specialist."
+  ],
+  "dar5": [
+    "La colère est une émotion normale ; elle devient un problème quand elle est fréquente, intense, durable ou qu'elle abîme les relations. Ce score ne juge pas votre caractère : il aide à décider si la colère mérite d'être travaillée, seul ou avec un professionnel.",
+    "Anger is a normal emotion; it becomes a problem when it is frequent, intense, long-lasting or damages relationships. This score does not judge your character: it helps decide whether anger is worth working on, alone or with a professional."
+  ],
+  "igds9sf": [
+    "Jouer beaucoup n'est pas forcément un trouble. Ce qui compte, c'est la perte de contrôle, le besoin de jouer de plus en plus et les conséquences sur les études, le travail ou les proches. Un score élevé est un point de discussion, pas une étiquette.",
+    "Gaming a lot is not necessarily a disorder. What matters is loss of control, needing more and more, and consequences for study, work or relationships. A high score is a talking point, not a label."
+  ],
+  "scs": [
+    "Avoir une vie sexuelle active n'est pas un trouble. Ce score cherche uniquement à repérer une perte de contrôle et une souffrance liées aux pensées ou comportements sexuels. Un résultat élevé mérite d'être discuté avec un professionnel formé à ce sujet.",
+    "An active sex life is not a disorder. This score only looks for loss of control and distress linked to sexual thoughts or behaviour. A high result is worth discussing with a professional trained in this area."
+  ],
+  "shai": [
+    "S'inquiéter pour sa santé est humain, et un score élevé ne veut pas dire que vous êtes malade : cela veut dire que l'inquiétude occupe trop de place. Ce score doit être apporté à un médecin, qui vérifiera d'abord les causes physiques avant de parler d'anxiété.",
+    "Worrying about your health is human, and a high score does not mean you are ill: it means worry is taking up too much space. Bring this score to a doctor, who will check physical causes before discussing anxiety."
+  ],
+  "cpq": [
+    "Le perfectionnisme peut être une force ; il devient un problème quand il devient rigide, automatique et douloureux. Ce score ne mesure pas votre valeur : il mesure le coût de vos exigences en temps, en fatigue et en évitement. C'est un excellent sujet à apporter en thérapie.",
+    "Perfectionism can be a strength; it becomes a problem when it is rigid, automatic and painful. This score does not measure your worth: it measures the cost of your standards in time, fatigue and avoidance. It is an excellent topic to bring to therapy."
+  ],
+  "pdsssr": [
+    "Avoir une crise de panique ne signifie pas avoir un trouble panique. Ce qui compte, c'est la répétition des crises, la peur d'en avoir d'autres et les évitements que cela entraîne. Ce score aide à décrire la sévérité des 7 derniers jours à un professionnel.",
+    "Having a panic attack does not mean you have panic disorder. What matters is repeated attacks, fear of having more, and the avoidance they cause. This score helps describe the severity of the past week to a professional."
+  ],
+  "eq10": [
+    "L'empathie se mesure difficilement par un questionnaire : ce score reflète ce que vous pensez de vous, pas forcément ce que les autres perçoivent. Un score bas n'est pas un diagnostic d'autisme : l'AQ-10 est le test recommandé par le NICE pour le repérage chez l'adulte.",
+    "Empathy is hard to measure with a questionnaire: this score reflects your self-perception, not necessarily how others see you. A low score is not an autism diagnosis: NICE recommends AQ-10 for adult screening."
+  ],
+  "cuditr": [
+    "Consommer du cannabis n'est pas forcément un problème. Ce score repère surtout la perte de contrôle et les conséquences : conduite, travail, mémoire, tentatives d'arrêt. Un score ≥12 mérite une discussion avec un professionnel de l'addiction.",
+    "Using cannabis is not necessarily a problem. This score mainly flags loss of control and consequences: driving, work, memory, attempts to quit. A score ≥12 is worth discussing with an addiction professional."
+  ],
+  "mlq": [
+    "Ce test ne mesure pas le bonheur, mais deux dimensions distinctes : le sentiment que votre vie a déjà un sens, et la recherche de ce sens. Une présence basse avec une recherche élevée est fréquente en période de transition ou de deuil. Aucun seuil clinique : c'est un sujet à discuter, pas un diagnostic.",
+    "This test does not measure happiness but two distinct dimensions: feeling your life already has meaning, and searching for it. Low presence with high search is common during transitions or bereavement. No clinical cut-off: it is a talking point, not a diagnosis."
+  ],
+  "bpi": [
+    "Cette fiche ne donne pas de score : elle vous oriente vers le formulaire officiel du BPI, la mesure recommandée par les spécialistes de la douleur. Une douleur qui dure mérite toujours un avis médical, indépendamment de tout questionnaire.",
+    "This sheet gives no score: it points to the official BPI form, the measure recommended by pain specialists. Persistent pain always deserves medical advice, regardless of any questionnaire."
+  ],
+  "suppsp": [
+    "Cette fiche présente la mesure de référence de l'impulsivité sans reproduire les items. L'impulsivité a cinq visages : agir sous l'émotion, ne pas réfléchir, ne pas persévérer, chercher des sensations. Ce n'est pas un défaut moral, mais cela peut avoir des conséquences à discuter.",
+    "This sheet presents the reference measure of impulsivity without reproducing the items. Impulsivity has five faces: acting on emotion, not thinking ahead, not persevering, seeking sensations. It is not a moral flaw, but it can have consequences worth discussing."
+  ],
+  "panas": [
+    "Cette fiche présente le PANAS sans reproduire les items. Il sépare deux dimensions indépendantes : l'énergie et l'intérêt (affect positif) d'un côté, la détresse et la nervosité (affect négatif) de l'autre. On peut être haut sur les deux à la fois : ce n'est pas une contradiction.",
+    "This sheet presents the PANAS without reproducing the items. It separates two independent dimensions: energy and interest (positive affect) versus distress and nervousness (negative affect). You can be high on both at once: that is not a contradiction."
+  ],
+  "pg13": [
+    "Cette fiche présente le questionnaire de référence du deuil prolongé sans reproduire les items. Faire son deuil n'a pas de durée imposée ; ce qui compte, c'est l'intensité de la souffrance et son retentissement durable. Un seul questionnaire ne peut pas décider d'un diagnostic.",
+    "This sheet presents the reference questionnaire for prolonged grief without reproducing the items. Grieving has no fixed duration; what matters is the intensity of suffering and its lasting impact. A single questionnaire cannot decide a diagnosis."
+  ],
+  "sassv": [
+    "Un smartphone est un outil utile : ce score ne mesure pas le temps d'écran mais la dépendance ressentie — ne pas pouvoir s'en passer, vérifier sans cesse, voir sa journée perturbée. Les seuils viennent d'adolescents coréens et ne s'appliquent pas directement aux adultes.",
+    "A smartphone is a useful tool: this score does not measure screen time but felt dependence — not being able to do without it, checking constantly, or disrupted daily life. The cut-offs come from Korean adolescents and do not apply directly to adults."
+  ],
+  "bfi10": [
+    "Les cinq grands traits décrivent des tendances, pas des défauts : être nerveux ou réservé n'est pas une maladie. Ce test ultracourt donne un aperçu ; il faut une échelle plus longue pour un profil de personnalité. Aucun seuil clinique.",
+    "The Big Five traits describe tendencies, not flaws: being nervous or reserved is not an illness. This ultra-short test gives an overview; a longer scale is needed for a personality profile. No clinical cut-off."
+  ],
+  "eq40": [
+    "L'empathie se décrit difficilement par un chiffre : ce questionnaire mesure l'image que vous avez de votre capacité à comprendre les autres. Un score bas n'est pas un diagnostic d'autisme ; l'ARC et le NICE déconseillent son usage dépistage en population générale.",
+    "Empathy is hard to capture in a number: this questionnaire measures your view of your ability to understand others. A low score is not an autism diagnosis; ARC and NICE advise against using it for general-population screening."
+  ],
+  "teiquesf": [
+    "L'intelligence émotionnelle « trait » désigne la confiance que vous avez dans vos compétences émotionnelles. Ce n'est pas une note d'intelligence : deux personnes de même aptitude peuvent se percevoir très différemment. Aucun seuil clinique.",
+    "Trait emotional intelligence refers to your confidence in your emotional skills. It is not a grade of intelligence: two people with the same ability may perceive themselves very differently. No clinical cut-off."
+  ],
+  "wleis": [
+    "Ce questionnaire explore quatre facettes : comprendre ses émotions, lire celles des autres, s'en servir pour agir et les réguler. Il a été conçu en milieu professionnel : un score bas peut signaler un inconfort au travail, pas un trouble.",
+    "This questionnaire explores four facets: understanding your emotions, reading others', using them to act, and regulating them. It was designed in workplaces: a low score may signal discomfort at work, not a disorder."
+  ],
+  "crt": [
+    "Le CRT mesure la capacité à s'arrêter un instant devant une réponse évidente mais fausse. C'est une habitude de pensée, pas un QI : trois questions seulement, et beaucoup de gens connaissent déjà les réponses.",
+    "CRT measures the ability to pause before an obvious but wrong answer. It is a thinking habit, not an IQ: only three questions, and many people already know the answers."
+  ],
+  "raven": [
+    "Cette fiche présente le test non verbal de référence de l'intelligence fluide, sans le reproduire. Un vrai QI ne se déduit pas d'un seul exercice en ligne : il demande une batterie administrée par un psychologue.",
+    "This sheet presents the reference non-verbal test of fluid intelligence without reproducing it. A real IQ cannot be inferred from a single online exercise: it requires a battery administered by a psychologist."
+  ],
+  "msceit": [
+    "Le MSCEIT traite l'intelligence émotionnelle comme une aptitude avec de vraies bonnes réponses, à l'inverse des questionnaires de perception de soi. Il n'est pas accessible en auto-test : cette fiche sert à en parler avec un professionnel.",
+    "MSCEIT treats emotional intelligence as an ability with real correct answers, unlike self-perception questionnaires. It is not available as a self-test: this sheet is meant for discussion with a professional."
+  ],
+  "eqi2": [
+    "L'EQ-i 2.0 donne un score de quotient émotionnel utilisé surtout en entreprise. Il est propriétaire et nécessite un professionnel certifié. Pour une auto-évaluation gratuite, regardez plutôt le TEIQue-SF ou le WLEIS.",
+    "EQ-i 2.0 gives an emotional quotient score used mainly in business. It is proprietary and requires a certified professional. For a free self-assessment, look at TEIQue-SF or WLEIS instead."
+  ],
+  "pcs": [
+    "La douleur est réelle même quand les pensées l'amplifient. Ce score mesure ce que votre esprit fait de la douleur, pas son origine. Un score élevé est un signal à discuter avec un médecin ou un spécialiste de la douleur, pas une preuve que vous « exagérez ».",
+    "Pain is real even when thoughts amplify it. This score measures what your mind does with pain, not its cause. A high score is a signal to discuss with a doctor or pain specialist, not proof that you are 'overreacting'."
+  ],
+  "zbi12": [
+    "Prendre soin d'un proche peut être à la fois précieux et épuisant. Ce score ne mesure pas votre amour ni votre dévouement, mais le coût personnel de l'aide apportée. En parler à un professionnel ou à un groupe d'aidants peut soulager.",
+    "Caring for a relative can be both precious and exhausting. This score does not measure your love or dedication, but the personal cost of caregiving. Talking to a professional or a caregiver group can help."
+  ],
+  "bsq8": [
+    "La préoccupation de la silhouette est fréquente et n'est pas un trouble alimentaire. Ce score devient utile quand il s'accompagne d'évitements, de comparaisons constantes ou de restriction alimentaire : c'est là qu'il faut en parler.",
+    "Concern about body shape is common and is not an eating disorder. This score becomes useful when paired with avoidance, constant comparison or dietary restriction: that is when it is worth discussing."
+  ],
+  "csi4": [
+    "Un score de satisfaction de couple mesure votre ressenti à un instant donné, pas l'avenir de la relation. Une baisse peut venir d'une période stressante. Ce test peut aider à ouvrir la conversation avec votre partenaire ou un thérapeute.",
+    "A couple satisfaction score measures how you feel at a given moment, not the future of the relationship. A drop may come from a stressful period. This test can help open a conversation with your partner or a therapist."
+  ],
+  "pbi": [
+    "La manière dont on se souvient de ses parents éclaire parfois des schémas actuels, mais ce n'est ni une preuve historique ni un jugement. Apportez ce résultat avec une courte chronologie d'enfance : c'est précisément ce qui aide un professionnel.",
+    "How we remember our parents can sometimes illuminate current patterns, but it is neither historical proof nor a judgement. Bring this result with a short childhood timeline: that is exactly what helps a professional."
+  ],
+  "ecrr": [
+    "L'attachement décrit une façon de se lier, pas une fatalité. Une anxiété élevée = peur d'être abandonné ; un évitement élevé = difficulté à se confier. Ces deux dimensions peuvent évoluer avec la conscience de soi et la thérapie.",
+    "Attachment describes a way of relating, not a destiny. High anxiety = fear of abandonment; high avoidance = difficulty opening up. Both dimensions can change with self-awareness and therapy."
+  ],
+  "eds21": [
+    "Une pratique sportive intense peut être saine. Ce score devient préoccupant quand l'exercice continue malgré la blessure, empiète sur la vie sociale et devient impossible à réduire : c'est la perte de contrôle qui compte.",
+    "Intense exercise can be healthy. This score becomes concerning when exercise continues despite injury, takes over social life and cannot be reduced: loss of control is what matters."
+  ],
+  "pps": [
+    "Tout ce qui est reporté n'est pas de la procrastination : attendre une information est parfois raisonnable. Ce score décrit une habitude et son coût concret (retards, argent, stress), pas un défaut de caractère.",
+    "Not everything delayed is procrastination: waiting for information can be reasonable. This score describes a habit and its concrete cost (delays, money, stress), not a character flaw."
+  ],
+  "indecision": [
+    "Hésiter peut être prudent. Ce score mesure une difficulté générale à décider et à assumer le choix, souvent liée à la peur de se tromper. Il n'est pas question de vous juger, mais de comprendre un mécanisme.",
+    "Hesitating can be wise. This score measures a general difficulty deciding and standing by a choice, often linked to fear of being wrong. It is not about judging you, but understanding a mechanism."
+  ],
+  "gq6": [
+    "La gratitude n'est pas une obligation de positives : elle ne doit pas servir à nier une injustice ou une souffrance. Ce score décrit une disposition, pas une performance morale.",
+    "Gratitude is not an obligation to be positive: it should not be used to deny injustice or suffering. This score describes a disposition, not a moral achievement."
+  ],
+  "hope": [
+    "L'espoir ici est une méthode : se fixer un but et trouver des chemins pour y arriver. Un score bas peut refléter une période de blocage ou de dépression, pas un manque de volonté.",
+    "Hope here is a method: setting a goal and finding paths towards it. A low score may reflect a period of blockage or depression, not a lack of willpower."
+  ],
+  "hfs": [
+    "Pardoner ne veut pas dire excuser, oublier ou renoncer à se protéger. Ce score décrit une tendance générale, envers soi, les autres et les circonstances. Personne ne doit être forcé à pardonner.",
+    "Forgiving does not mean excusing, forgetting or giving up on protecting yourself. This score describes a general tendency, towards self, others and circumstances. Nobody should be forced to forgive."
+  ],
+  "sir": [
+    "Accumuler n'est pas forcément un trouble : ce qui compte, c'est l'encombrement qui empêche de vivre chez soi et la détresse à l'idée de jeter. Un score élevé est une piste concrète à apporter à un professionnel.",
+    "Collecting is not necessarily a disorder: what matters is clutter that prevents you from using your home and distress at the thought of discarding. A high score is a concrete lead to bring to a professional."
+  ],
+  "bpaq": [
+    "Avoir de la colère ou dire ce qu'on pense n'est pas une agression. Ce score sépare l'agression physique, la colère, l'agression verbale et l'hostilité (méfiance, amertume). Il décrit des tendances, pas un danger.",
+    "Feeling angry or speaking your mind is not aggression. This score separates physical aggression, anger, verbal aggression and hostility (distrust, bitterness). It describes tendencies, not danger."
+  ],
+  "tai": [
+    "Une certaine anxiété avant un examen est normale et parfois utile. Ce score mesure surtout l'inquiétude et les réactions physiques ; il ne mesure pas vos connaissances ni votre intelligence.",
+    "Some anxiety before an exam is normal and sometimes useful. This score mainly measures worry and physical reactions; it does not measure your knowledge or intelligence."
+  ],
+  "ort": [
+    "Cette fiche présente un outil de stratification du risque destiné aux cliniciens, sans le reproduire ni donner de score. Si vous êtes inquiet de votre consommation d'opioïdes ou de médicaments, la bonne démarche est d'en parler directement à un médecin.",
+    "This sheet presents a risk-stratification tool for clinicians, without reproducing it or giving a score. If you are worried about your opioid or medication use, the right step is to talk to a doctor directly."
+  ],
+  "cds": [
+    "Se sentir irréel ou détaché peut être une réaction protectrice face à un stress intense. Cette fiche présente l'échelle de référence sans la reproduire : un score élevé doit être discuté avec un professionnel, jamais porté comme une étiquette.",
+    "Feeling unreal or detached can be a protective reaction to intense stress. This sheet presents the reference scale without reproducing it: a high score should be discussed with a professional, never worn as a label."
+  ],
+  "miss": [
+    "La blessure morale concerne des valeurs transgressées, pas une maladie. Cette fiche présente l'outil de référence sans le reproduire. Si vous vous sentez coupable ou trahi par des événements, un accompagnement adapté peut aider.",
+    "Moral injury concerns violated values, not an illness. This sheet presents the reference tool without reproducing it. If you feel guilty or betrayed by events, appropriate support can help."
+  ],
+  "scsc": [
+    "L'auto-compassion n'est pas se complaire : c'est se parler comme on parlerait à un ami dans la difficulté. Un score bas est fréquent chez les personnes très exigeantes. C'est une compétence qui se travaille.",
+    "Self-compassion is not self-indulgence: it is speaking to yourself as you would to a friend in difficulty. A low score is common in highly self-critical people. It is a skill that can be trained."
+  ]
+}

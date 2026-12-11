@@ -1,0 +1,226 @@
+[
+  {
+    "id": "social",
+    "fr": "Social & liens",
+    "en": "Social & relationships",
+    "descFr": "Soutien social perçu, solitude et qualité des relations.",
+    "descEn": "Perceived social support, loneliness and relationship quality."
+  },
+  {
+    "id": "emotion",
+    "fr": "Émotions",
+    "en": "Emotions",
+    "descFr": "Conscience et régulation des émotions, dissociation.",
+    "descEn": "Emotional awareness and regulation, dissociation."
+  },
+  {
+    "id": "work",
+    "fr": "Travail & burn-out",
+    "en": "Work & burnout",
+    "descFr": "Épuisement personnel et professionnel.",
+    "descEn": "Personal and work-related exhaustion."
+  },
+  {
+    "id": "wellbeing",
+    "fr": "Bien-être",
+    "en": "Wellbeing",
+    "descFr": "Estimation du bien-être perçu et du stress, deux indicateurs généraux de santé mentale.",
+    "descEn": "Perceived wellbeing and stress, two general mental-health indicators."
+  },
+  {
+    "id": "stress",
+    "fr": "Stress & somatique",
+    "en": "Stress & somatic",
+    "descFr": "Stress perçu et symptômes physiques qui peuvent accompagner la détresse.",
+    "descEn": "Perceived stress and physical symptoms that may accompany distress."
+  },
+  {
+    "id": "addiction",
+    "fr": "Addictions",
+    "en": "Addictions",
+    "descFr": "Dépistage de l'usage problématique d'alcool et de drogues.",
+    "descEn": "Screening for problematic alcohol and drug use."
+  },
+  {
+    "id": "dep",
+    "fr": "Dépression",
+    "en": "Depression",
+    "descFr": "Repérage des symptômes dépressifs et de leur sévérité.",
+    "descEn": "Screening for depressive symptoms and their severity."
+  },
+  {
+    "id": "anx",
+    "fr": "Anxiété",
+    "en": "Anxiety",
+    "descFr": "Repérage de l'anxiété généralisée et des troubles anxieux associés.",
+    "descEn": "Screening for generalized anxiety and related anxiety disorders."
+  },
+  {
+    "id": "distress",
+    "fr": "Détresse globale",
+    "en": "Global distress",
+    "descFr": "Dépression, anxiété et stress en une seule échelle.",
+    "descEn": "Depression, anxiety and stress in one scale."
+  },
+  {
+    "id": "trauma",
+    "fr": "Trauma & TSPT",
+    "en": "Trauma & PTSD",
+    "descFr": "Trouble de stress post-traumatique selon le DSM-5 et la CIM-11.",
+    "descEn": "Post-traumatic stress disorder according to DSM-5 and ICD-11."
+  },
+  {
+    "id": "bipolar",
+    "fr": "Bipolarité",
+    "en": "Bipolar spectrum",
+    "descFr": "Repérage d'un antécédent d'épisode maniaque ou hypomaniaque.",
+    "descEn": "Screening for a history of manic or hypomanic episodes."
+  },
+  {
+    "id": "sleep",
+    "fr": "Sommeil",
+    "en": "Sleep",
+    "descFr": "Sévérité de l'insomnie et retentissement diurne.",
+    "descEn": "Insomnia severity and daytime impact."
+  },
+  {
+    "id": "eating",
+    "fr": "Alimentation",
+    "en": "Eating",
+    "descFr": "Repérage très court des troubles du comportement alimentaire.",
+    "descEn": "Very short screening for eating disorders."
+  },
+  {
+    "id": "info",
+    "fr": "Ressources",
+    "en": "Resources",
+    "descFr": "Informations sur l'échelle NSS du livre Rethinking Narcissism, non reproduite ici.",
+    "descEn": "Information about the NSS scale from Rethinking Narcissism, not reproduced here."
+  },
+  {
+    "id": "adhd",
+    "fr": "TDAH / ADHD",
+    "en": "ADHD",
+    "descFr": "Dépistage du trouble déficit de l'attention avec ou sans hyperactivité, chez l'adulte et dans l'enfance.",
+    "descEn": "Screening for attention-deficit/hyperactivity disorder in adults and retrospectively in childhood."
+  },
+  {
+    "id": "asd",
+    "fr": "Autisme / ASD",
+    "en": "Autism (ASD)",
+    "descFr": "Repérage des traits du spectre autistique chez l'adulte sans déficience intellectuelle.",
+    "descEn": "Screening for autism-spectrum traits in adults without intellectual disability."
+  },
+  {
+    "id": "bpd",
+    "fr": "Borderline / BPD",
+    "en": "Borderline (BPD)",
+    "descFr": "Repérage du trouble de la personnalité borderline (instabilité émotionnelle, relations, impulsivité).",
+    "descEn": "Screening for borderline personality disorder (emotional instability, relationships, impulsivity)."
+  },
+  {
+    "id": "narc",
+    "fr": "Narcissisme",
+    "en": "Narcissism",
+    "descFr": "Traits narcissiques grandioses et vulnérables, admiratifs et rivaux — du versant sain au versant pathologique.",
+    "descEn": "Grandiose and vulnerable narcissistic traits, admiration and rivalry — from healthy to pathological."
+  },
+  {
+    "id": "fatigue",
+    "fr": "Fatigue & énergie",
+    "en": "Fatigue & energy",
+    "descFr": "Fatigue persistante, manque d'énergie et syndrome de fatigue chronique.",
+    "descEn": "Persistent fatigue, low energy and chronic fatigue syndrome."
+  },
+  {
+    "id": "anger",
+    "fr": "Colère & agressivité",
+    "en": "Anger & aggression",
+    "descFr": "Fréquence, intensité et retentissement de la colère sur les relations.",
+    "descEn": "Frequency, intensity and impact of anger on relationships."
+  },
+  {
+    "id": "traits",
+    "fr": "Traits & personnalité",
+    "en": "Traits & personality",
+    "descFr": "Perfectionnisme et autres traits de personnalité pouvant devenir rigides.",
+    "descEn": "Perfectionism and other personality traits that can become rigid."
+  },
+  {
+    "id": "pain",
+    "fr": "Douleur",
+    "en": "Pain",
+    "descFr": "Douleur persistante et son retentissement sur la vie quotidienne.",
+    "descEn": "Persistent pain and its impact on daily life."
+  },
+  {
+    "id": "impulse",
+    "fr": "Impulsivité & affects",
+    "en": "Impulsivity & affect",
+    "descFr": "Échelles de référence de l'impulsivité et des émotions, présentées en fiche car protégées par copyright.",
+    "descEn": "Reference measures of impulsivity and affect, shown as information sheets because of copyright."
+  },
+  {
+    "id": "grief",
+    "fr": "Deuil & perte",
+    "en": "Grief & loss",
+    "descFr": "Deuil prolongé et difficultés à fonctionner après une perte.",
+    "descEn": "Prolonged grief and difficulty functioning after a loss."
+  },
+  {
+    "id": "intelligence",
+    "fr": "Intelligence & cognition",
+    "en": "Intelligence & cognition",
+    "descFr": "Intelligence fluide, réflexion et intelligence émotionnelle : tests libres et fiches sur les outils propriétaires.",
+    "descEn": "Fluid intelligence, reflection and emotional intelligence: free tests and sheets on proprietary tools."
+  },
+  {
+    "id": "relationships",
+    "fr": "Relations & attachement",
+    "en": "Relationships & attachment",
+    "descFr": "Satisfaction de couple, attachement romantique et souvenirs de parentalité.",
+    "descEn": "Couple satisfaction, romantic attachment and memories of parenting."
+  },
+  {
+    "id": "attachment",
+    "fr": "Attachement",
+    "en": "Attachment",
+    "descFr": "Façon de se lier aux autres, anxiété et évitement.",
+    "descEn": "Way of relating to others, anxiety and avoidance."
+  },
+  {
+    "id": "gratitude",
+    "fr": "Gratitude",
+    "en": "Gratitude",
+    "descFr": "Disposition à remarquer ce pour quoi on est reconnaissant.",
+    "descEn": "Tendency to notice what one is grateful for."
+  },
+  {
+    "id": "forgiveness",
+    "fr": "Pardon",
+    "en": "Forgiveness",
+    "descFr": "Pardon envers soi, les autres et les situations.",
+    "descEn": "Forgiveness of self, others and situations."
+  },
+  {
+    "id": "caregiving",
+    "fr": "Aide aux proches",
+    "en": "Caregiving",
+    "descFr": "Fardeau ressenti par les proches aidants.",
+    "descEn": "Burden felt by family caregivers."
+  },
+  {
+    "id": "body",
+    "fr": "Image corporelle",
+    "en": "Body image",
+    "descFr": "Préoccupation concernant la silhouette et le poids.",
+    "descEn": "Concern about body shape and weight."
+  },
+  {
+    "id": "moral",
+    "fr": "Moral & valeurs",
+    "en": "Morality & values",
+    "descFr": "Culpabilité, honte et blessure morale.",
+    "descEn": "Guilt, shame and moral injury."
+  }
+]

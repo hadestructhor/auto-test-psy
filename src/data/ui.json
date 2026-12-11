@@ -1,0 +1,166 @@
+{
+  "title": {
+    "fr": "Auto-évaluations TDAH, autisme, borderline & narcissisme",
+    "en": "Self-screens: ADHD, autism, borderline & narcissism"
+  },
+  "subtitle": {
+    "fr": "90 échelles de dépistage publiées, avec les vrais items et les grilles de score. Filtre par thème et recherche inclus. Tout fonctionne dans votre navigateur : rien n'est envoyé sur internet.",
+    "en": "90 published screening scales with original items and scoring rules. Theme filter and search included. Everything runs in your browser — nothing is uploaded."
+  },
+  "disclaimer": {
+    "fr": "Ce ne sont pas des diagnostics. Un score indique seulement « cela mérite d'être exploré ». Apportez vos résultats et une courte chronologie de votre enfance à un professionnel. Un score bas n'exclut rien si vous souffrez.",
+    "en": "These are not diagnoses. A score only means 'worth exploring'. Bring your results and a short childhood timeline to a professional. A low score never invalidates your suffering."
+  },
+  "crisis": {
+    "fr": "Si vous êtes en danger immédiat ou pensez à vous faire du mal, contactez le numéro d'urgence de votre pays ou une ligne d'écoute maintenant.",
+    "en": "If you are in immediate danger or thinking about self-harm, contact your local emergency number or a crisis line now."
+  },
+  "start": {
+    "fr": "Commencer le test",
+    "en": "Start test"
+  },
+  "back": {
+    "fr": "← Retour aux tests",
+    "en": "← Back to tests"
+  },
+  "calculate": {
+    "fr": "Calculer mon score",
+    "en": "Calculate my score"
+  },
+  "save": {
+    "fr": "Enregistrer ce résultat",
+    "en": "Save result"
+  },
+  "saved": {
+    "fr": "✓ Résultat enregistré dans ce navigateur.",
+    "en": "✓ Result saved in this browser."
+  },
+  "held": {
+    "fr": "Résultat calculé. Cliquez sur « Enregistrer » pour le garder.",
+    "en": "Result calculated. Click 'Save' to keep it."
+  },
+  "answered": {
+    "fr": "répondu",
+    "en": "answered"
+  },
+  "score": {
+    "fr": "Score",
+    "en": "Score"
+  },
+  "all": {
+    "fr": "Tous",
+    "en": "All"
+  },
+  "home": {
+    "fr": "Accueil",
+    "en": "Home"
+  },
+  "about": {
+    "fr": "À propos des tests",
+    "en": "About the tests"
+  },
+  "results": {
+    "fr": "Mes résultats",
+    "en": "My results"
+  },
+  "whatIs": {
+    "fr": "Ce que c'est",
+    "en": "What it is"
+  },
+  "how": {
+    "fr": "Comment ça marche",
+    "en": "How it works"
+  },
+  "limits": {
+    "fr": "Limites",
+    "en": "Limits"
+  },
+  "links": {
+    "fr": "Études & ressources",
+    "en": "Studies & resources"
+  },
+  "items": {
+    "fr": "items",
+    "en": "items"
+  },
+  "min": {
+    "fr": "~ min",
+    "en": "~ min"
+  },
+  "none": {
+    "fr": "Aucun résultat enregistré. Faites un test puis cliquez sur « Enregistrer ».",
+    "en": "No saved results. Take a test and click 'Save'."
+  },
+  "clear": {
+    "fr": "Effacer mes résultats",
+    "en": "Clear my results"
+  },
+  "print": {
+    "fr": "Imprimer",
+    "en": "Print"
+  },
+  "tableTest": {
+    "fr": "Test",
+    "en": "Test"
+  },
+  "tableScore": {
+    "fr": "Score",
+    "en": "Score"
+  },
+  "tableInterp": {
+    "fr": "Interprétation",
+    "en": "Interpretation"
+  },
+  "tableDate": {
+    "fr": "Date",
+    "en": "Date"
+  },
+  "footer": {
+    "fr": "Page indépendante, non médicale. Les items sont traduits à titre indicatif ; la version anglaise fait foi pour les instruments validés.",
+    "en": "Independent, non-medical page. Items are translated for information; the English wording is authoritative for validated instruments."
+  },
+  "footer2": {
+    "fr": "Hébergement prévu sur GitHub : n'hésitez pas à partager, mais ne remplacez pas un avis professionnel.",
+    "en": "Intended for GitHub hosting: feel free to share, but never substitute professional advice."
+  },
+  "choose": {
+    "fr": "Choisissez un dépistage",
+    "en": "Choose a screening test"
+  },
+  "read": {
+    "fr": "Lire la présentation",
+    "en": "Read the overview"
+  },
+  "filter": {
+    "fr": "Filtrer par thème",
+    "en": "Filter by theme"
+  },
+  "search": {
+    "fr": "Rechercher un test…",
+    "en": "Search a test…"
+  },
+  "noResults": {
+    "fr": "Aucun test ne correspond à cette recherche.",
+    "en": "No test matches this search."
+  },
+  "done": {
+    "fr": "✓ Déjà passé",
+    "en": "✓ Already taken"
+  },
+  "doneChip": {
+    "fr": "Déjà faits",
+    "en": "Completed"
+  },
+  "todoChip": {
+    "fr": "À faire",
+    "en": "To do"
+  },
+  "doneNotice": {
+    "fr": "Vous avez déjà enregistré un résultat pour ce test. Le renregistrer écrasera le précédent.",
+    "en": "You already saved a result for this test. Saving again will overwrite it."
+  },
+  "language": {
+    "fr": "Langue",
+    "en": "Language"
+  }
+}
