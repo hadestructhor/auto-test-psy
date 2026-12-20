@@ -1,5 +1,5 @@
-import { bandLabel, categoriesById, itemText, optionsFor, optionsFrFor, tests, testsById } from './data'
-import type { Lang, SavedResult } from './types'
+import { bandLabel, categoriesById, itemText, optionsFor, optionsFrFor, summaries, tests, testsById } from './data'
+import type { Lang, LinkItem, SavedResult } from './types'
 
 function stamp(): string {
   return new Date().toISOString().slice(0, 10)
@@ -45,6 +45,8 @@ export interface CatalogTest {
   category: string
   itemCount: number
   max: number
+  summary: { fr: string; en: string }
+  furtherReading: { fr: LinkItem[]; en: LinkItem[] }
   links: [string, string][]
   questions: CatalogQuestion[]
 }
@@ -56,6 +58,8 @@ export function catalog(): CatalogTest[] {
     category: test.cat,
     itemCount: test.items.length,
     max: test.max,
+    summary: summaries[test.id]?.summary ?? { fr: '', en: '' },
+    furtherReading: summaries[test.id]?.links ?? { fr: [], en: [] },
     links: test.links,
     questions: test.items.map((item, i) => ({
       n: i + 1,
@@ -80,8 +84,25 @@ export function exportCatalogJson() {
 export function exportCatalogCsv() {
   const rows: Record<string, unknown>[] = []
   for (const test of catalog()) {
+    const linkList = (items: LinkItem[]) => items.map((l) => `${l.label} <${l.url}>`).join(' | ')
     if (!test.questions.length) {
-      rows.push({ test_id: test.id, test_name_fr: test.name.fr, test_name_en: test.name.en, category: test.category, q: '', section: '', question_fr: '', question_en: '', options_fr: '', options_en: '', max: test.max })
+      rows.push({
+        test_id: test.id,
+        test_name_fr: test.name.fr,
+        test_name_en: test.name.en,
+        category: test.category,
+        q: '',
+        section: '',
+        question_fr: '',
+        question_en: '',
+        options_fr: '',
+        options_en: '',
+        max: test.max,
+        summary_fr: test.summary.fr,
+        summary_en: test.summary.en,
+        links_fr: linkList(test.furtherReading.fr),
+        links_en: linkList(test.furtherReading.en),
+      })
       continue
     }
     for (const q of test.questions) {
@@ -97,6 +118,10 @@ export function exportCatalogCsv() {
         options_fr: (q.options.fr ?? []).join(' | '),
         options_en: (q.options.en ?? []).join(' | '),
         max: test.max,
+        summary_fr: test.summary.fr,
+        summary_en: test.summary.en,
+        links_fr: linkList(test.furtherReading.fr),
+        links_en: linkList(test.furtherReading.en),
       })
     }
   }

@@ -7,7 +7,7 @@
  * band ordering, metadata, links, and that every scored test produces a
  * finite score with a maximum answer key.
  */
-import { categoriesById, meanings, tests, time } from '../src/lib/data.ts'
+import { categoriesById, meanings, nssGuide, summaries, tests, time } from '../src/lib/data.ts'
 import { computeScore } from '../src/lib/scoring.ts'
 
 const issues: string[] = []
@@ -20,6 +20,26 @@ for (const test of tests) {
   if (!categoriesById.has(test.cat)) fail(`${test.id}: unknown category "${test.cat}"`)
   if (!time[test.id]) fail(`${test.id}: missing time`)
   if (!meanings[test.id]) fail(`${test.id}: missing meaning`)
+
+  const summary = summaries[test.id]
+  if (!summary) fail(`${test.id}: missing summary`)
+  else {
+    if (!summary.summary?.fr?.trim() || !summary.summary?.en?.trim()) {
+      fail(`${test.id}: summary must be bilingual`)
+    }
+    for (const lang of ['fr', 'en'] as const) {
+      const links = summary.links?.[lang]
+      if (!Array.isArray(links) || links.length === 0) {
+        fail(`${test.id}: no ${lang} further-reading link`)
+      } else {
+        for (const link of links) {
+          if (!link.label?.trim()) fail(`${test.id}: empty ${lang} link label`)
+          if (!/^https?:\/\//.test(link.url ?? '')) fail(`${test.id}: bad ${lang} link ${link.url}`)
+        }
+      }
+    }
+  }
+
   if (!Array.isArray(test.links)) fail(`${test.id}: links must be an array`)
   for (const [label, url] of test.links ?? []) {
     if (typeof label !== 'string' || !/^https?:\/\//.test(url)) fail(`${test.id}: bad link ${label} -> ${url}`)
@@ -70,9 +90,14 @@ for (const test of tests) {
   }
 }
 
+for (const id of Object.keys(summaries)) {
+  if (!ids.has(id)) fail(`summary for unknown test id: ${id}`)
+}
+if (!nssGuide?.types?.length || !nssGuide?.degrees?.length) fail('nss guide is incomplete')
+
 if (issues.length) {
   console.error(`✗ ${issues.length} issue(s):`)
   for (const issue of issues) console.error('  - ' + issue)
   process.exit(1)
 }
-console.log(`✓ catalogue OK: ${tests.length} tests, ${categoriesById.size} categories`)
+console.log(`✓ catalogue OK: ${tests.length} tests, ${categoriesById.size} categories, ${Object.keys(summaries).length} summaries`)

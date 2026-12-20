@@ -11,13 +11,16 @@ import {
   categoryName,
   itemText,
   meanings,
+  nssGuide,
   optionsForLang,
+  summaries,
   testsById,
   time,
   txt,
 } from '@/lib/data'
 import { bandFor } from '@/lib/export'
 import { computeScore, type ScoreResult } from '@/lib/scoring'
+import type { Lang, LinkItem, SpectrumGuide } from '@/lib/types'
 import { cn } from '@/lib/utils'
 
 interface Props {
@@ -48,6 +51,8 @@ export function TestView({ testId, onBack }: Props) {
     [result, test, lang],
   )
   const meaning = test ? meanings[test.id] : undefined
+  const summary = test ? summaries[test.id] : undefined
+  const guide = test && (test.id === 'nss' || test.id === 'nss9') ? nssGuide : undefined
 
   if (!test) {
     return (
@@ -117,16 +122,36 @@ export function TestView({ testId, onBack }: Props) {
         {test.sub && <p className="mt-1 text-sm text-muted-foreground">{txt(test.sub, lang)}</p>}
       </header>
 
+      {summary && !infoOnly && (
+        <Card className="mb-6 border-primary/15 bg-muted/30">
+          <CardContent className="pt-6 text-sm leading-relaxed">
+            <h2 className="mb-1 text-xs font-semibold tracking-wide text-foreground uppercase">
+              {t('test.summary')}
+            </h2>
+            <p className="text-muted-foreground">{summary.summary[lang]}</p>
+          </CardContent>
+        </Card>
+      )}
+
       {infoOnly ? (
         <Card>
           <CardHeader>
             <CardTitle className="text-base">{t('test.noScoring')}</CardTitle>
           </CardHeader>
           <CardContent className="space-y-4 text-sm leading-relaxed">
+            {summary && <Section title={t('test.summary')} body={summary.summary[lang]} />}
             <p>{txt(test.desc, lang)}</p>
             <Separator />
             <Section title={t('test.howItWorks')} body={txt(test.what, lang)} />
             <Section title={t('test.limits')} body={txt(test.limit, lang)} />
+            {summary && (
+              <FurtherReading
+                links={summary.links}
+                lang={lang}
+                title={t('test.furtherReading')}
+                otherTitle={t('test.otherLinks')}
+              />
+            )}
             <Links links={test.links} title={t('test.links')} />
           </CardContent>
         </Card>
@@ -254,9 +279,18 @@ export function TestView({ testId, onBack }: Props) {
 
       <Card className="mt-8">
         <CardContent className="space-y-4 pt-6 text-sm leading-relaxed">
+          {guide && <SpectrumGuide guide={guide} lang={lang} />}
           <Section title={t('test.about')} body={txt(test.desc, lang)} />
           <Section title={t('test.howItWorks')} body={txt(test.what, lang)} />
           <Section title={t('test.limits')} body={txt(test.limit, lang)} />
+          {summary && (
+            <FurtherReading
+              links={summary.links}
+              lang={lang}
+              title={t('test.furtherReading')}
+              otherTitle={t('test.otherLinks')}
+            />
+          )}
           <Links links={test.links} title={t('test.links')} />
         </CardContent>
       </Card>
@@ -273,25 +307,101 @@ function Section({ title, body }: { title: string; body: string }) {
   )
 }
 
+function LinkList({ links }: { links: LinkItem[] }) {
+  return (
+    <ul className="space-y-1">
+      {links.map(({ label, url }) => (
+        <li key={url}>
+          <a
+            href={url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1 text-primary underline-offset-4 hover:underline"
+          >
+            <ExternalLink className="size-3.5 shrink-0" /> {label}
+          </a>
+        </li>
+      ))}
+    </ul>
+  )
+}
+
 function Links({ links, title }: { links: [string, string][]; title: string }) {
   if (!links.length) return null
   return (
     <div>
       <h3 className="mb-1 text-xs font-semibold tracking-wide uppercase">{title}</h3>
-      <ul className="space-y-1">
-        {links.map(([label, url]) => (
-          <li key={url}>
-            <a
-              href={url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-1 text-primary underline-offset-4 hover:underline"
-            >
-              <ExternalLink className="size-3.5 shrink-0" /> {label}
-            </a>
-          </li>
+      <LinkList links={links.map(([label, url]) => ({ label, url }))} />
+    </div>
+  )
+}
+
+function FurtherReading({
+  links,
+  lang,
+  title,
+  otherTitle,
+}: {
+  links: { fr: LinkItem[]; en: LinkItem[] }
+  lang: Lang
+  title: string
+  otherTitle: string
+}) {
+  const current = links[lang] ?? []
+  const other = links[lang === 'fr' ? 'en' : 'fr'] ?? []
+  if (!current.length && !other.length) return null
+  return (
+    <div>
+      <h3 className="mb-1 text-xs font-semibold tracking-wide uppercase">{title}</h3>
+      {current.length > 0 && <LinkList links={current} />}
+      {other.length > 0 && (
+        <details className="mt-2 text-xs text-muted-foreground">
+          <summary className="cursor-pointer select-none hover:text-foreground">{otherTitle}</summary>
+          <div className="mt-1">
+            <LinkList links={other} />
+          </div>
+        </details>
+      )}
+    </div>
+  )
+}
+
+function SpectrumGuide({ guide, lang }: { guide: SpectrumGuide; lang: Lang }) {
+  return (
+    <div className="rounded-lg border bg-muted/30 p-4">
+      <h3 className="text-sm font-semibold">{txt(guide.title, lang)}</h3>
+      <p className="mt-1 text-muted-foreground">{txt(guide.intro, lang)}</p>
+      <div className="mt-4 grid gap-3 sm:grid-cols-3">
+        {guide.types.map((type) => (
+          <div key={type.code} className="rounded-md border bg-background p-3">
+            <div className="flex flex-wrap items-center gap-2">
+              <Badge>{type.code}</Badge>
+              <span className="text-xs text-muted-foreground">
+                items {type.items} · {lang === 'fr' ? 'moy.' : 'mean'} {type.average}
+              </span>
+            </div>
+            <p className="mt-2 text-sm font-medium">{txt(type.name, lang)}</p>
+            <p className="mt-1 text-xs leading-relaxed text-muted-foreground">{txt(type.body, lang)}</p>
+            <p className="mt-2 text-xs font-medium">{txt(type.threshold, lang)}</p>
+          </div>
         ))}
-      </ul>
+      </div>
+      <div className="mt-4">
+        <h4 className="text-xs font-semibold tracking-wide uppercase">
+          {lang === 'fr' ? 'Les degrés du spectre (0–10)' : 'Spectrum degrees (0–10)'}
+        </h4>
+        <div className="mt-2 grid gap-2 sm:grid-cols-5">
+          {guide.degrees.map((degree) => (
+            <div key={degree.range} className="rounded-md border bg-background p-2 text-xs">
+              <div className="font-semibold">
+                {degree.range} · {txt(degree.label, lang)}
+              </div>
+              <div className="mt-1 text-muted-foreground">{txt(degree.body, lang)}</div>
+            </div>
+          ))}
+        </div>
+        <p className="mt-2 text-xs text-muted-foreground">{txt(guide.note, lang)}</p>
+      </div>
     </div>
   )
 }

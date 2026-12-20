@@ -51,6 +51,43 @@ export interface Category {
   descEn: string
 }
 
+export interface LinkItem {
+  label: string
+  url: string
+}
+
+/** Short bilingual summary and further-reading links for a test. */
+export interface TestSummary {
+  summary: { fr: string; en: string }
+  links: { fr: LinkItem[]; en: LinkItem[] }
+}
+
+export type Summaries = Record<string, TestSummary>
+
+export interface SpectrumGuideType {
+  code: string
+  name: { fr: string; en: string }
+  items: string
+  average: string
+  threshold: { fr: string; en: string }
+  body: { fr: string; en: string }
+}
+
+export interface SpectrumGuideDegree {
+  range: string
+  label: { fr: string; en: string }
+  body: { fr: string; en: string }
+}
+
+/** Explanation of Craig Malkin's Narcissism Spectrum Scale (NSS). */
+export interface SpectrumGuide {
+  title: { fr: string; en: string }
+  intro: { fr: string; en: string }
+  note: { fr: string; en: string }
+  types: SpectrumGuideType[]
+  degrees: SpectrumGuideDegree[]
+}
+
 /** [French text, English text] */
 export type Meaning = [string, string]
 

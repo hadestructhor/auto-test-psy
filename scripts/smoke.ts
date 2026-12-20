@@ -107,6 +107,21 @@ try {
   check('export JSON contains 1 result with a score', payload.length === 1 && typeof payload[0].score === 'number')
   check('export JSON has test name and band', Boolean(payload[0].test.fr) && Boolean(payload[0].band.fr))
 
+  // 5b. The NSS sheet shows its summary, further reading and the spectrum guide
+  await page.goto(BASE)
+  await page.getByPlaceholder(/Rechercher/).fill('Spectre narcissique')
+  await page.waitForTimeout(150)
+  await page.locator('[data-slot=card]').filter({ hasText: 'NSS' }).first().getByRole('button', { name: /Commencer/ }).click()
+  await page.getByText('En bref').first().waitFor()
+  check('NSS summary shown', (await page.getByText('En bref').count()) > 0)
+  check('NSS further reading shown', (await page.getByText('Pour aller plus loin').count()) > 0)
+  check(
+    'NSS spectrum guide shown (ND/HN/EN + degrees)',
+    (await page.getByText('Narcissisme sain').count()) > 0 &&
+      (await page.getByText('Les degrés du spectre').count()) > 0 &&
+      (await page.getByText('Addiction').count()) > 0,
+  )
+
   // 6. No runtime errors
   check(`no console/page errors (${errors.length})`, errors.length === 0)
   if (errors.length) console.log(errors.slice(0, 5))

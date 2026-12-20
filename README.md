@@ -31,7 +31,8 @@ bun run preview    # sert le build
 | `bun run dev` | Serveur Vite avec rechargement |
 | `bun run build` | `tsc -b` puis `vite build` → `dist/` |
 | `bun run preview` | Sert `dist/` localement |
-| `bun run check` | Valide le catalogue (ids, catégories, appariement options/clé de score, bandes, liens, scoring) |
+| `bun run check` | Valide le catalogue (ids, catégories, appariement options/clé de score, bandes, liens, scoring) et vérifie que chaque test a un résumé FR/EN et des liens dans les deux langues |
+| `bun run docs` | Régénère `docs/test-summaries.md` depuis les données |
 | `bun run smoke` | Test de bout en bout Playwright : teste un questionnaire, enregistre, vérifie les résultats, crée un profil, exporte (nécessite `bun run build` avant et Chrome) |
 | `bun run lint` | oxlint |
 
@@ -45,6 +46,8 @@ src/
     tests.json          90 tests : items bilingues, options, clés de score, bandes, liens
     categories.json     32 thèmes (fr/en)
     meanings.json       « Ce que ça veut dire » par test
+    summaries.json      Résumé FR/EN + liens « pour aller plus loin » FR/EN par test
+    nss-guide.json      Explication du spectre narcissique (ND / HN / EN, degrés 0–10)
     time.json           Durée estimée par test
     ui.json             Textes de la page d'origine (avertissement, crise…)
   lib/
@@ -63,7 +66,10 @@ src/
   views/                Home, Test, Results, Profiles, About
 scripts/
   validate-catalog.ts   `bun run check`
+  build-summaries-doc.ts `bun run docs`
   smoke.ts              `bun run smoke`
+docs/
+  test-summaries.md     Résumés FR/EN des 90 tests + liens + guide NSS
 ```
 
 ## Données
@@ -97,13 +103,28 @@ français et en anglais : 0 écart).
 1. Ajoutez l'entrée dans `src/data/tests.json` (voir le modèle ci-dessus), avec
    `optionsFr`, `textFr` et une clé `values` de la même longueur que les options.
 2. Ajoutez sa durée dans `src/data/time.json`, son interprétation dans
-   `src/data/meanings.json` et, si besoin, un thème dans `categories.json`.
+   `src/data/meanings.json`, un résumé bilingue et des liens FR/EN dans
+   `src/data/summaries.json`, et si besoin un thème dans `categories.json`.
 3. Si la notation n'est pas une simple somme des valeurs (`values[i][réponse]`),
    ajoutez une branche dans `computeScore()` (`src/lib/scoring.ts`).
-4. Lancez `bun run check`, puis `bun run build` et `bun run smoke`.
+4. Lancez `bun run check`, `bun run docs`, puis `bun run build` et `bun run smoke`.
 
 Les tests sans items (`items: []`) sont des **fiches d'information** : ils
 affichent la description, les limites et les liens, sans questionnaire.
+
+## Résumés, liens et spectre narcissique
+
+Chaque test dispose dans `src/data/summaries.json` d'un résumé court FR/EN et de
+liens « pour aller plus loin » dans chaque langue (Wikipédia, Inserm, Ameli,
+NHS, NIMH, OMS, sources officielles…). Ils s'affichent sur la fiche du test
+(« En bref » et « Pour aller plus loin »), sont inclus dans l'export catalogue
+et sont repris dans `docs/test-summaries.md`.
+
+Pour le NSS (30 items) et le NSS court (9 items), la fiche affiche aussi le
+guide du spectre narcissique de Craig Malkin (`src/data/nss-guide.json`) :
+trois sous-échelles — **ND** (déficits de narcissisme / échoïsme), **HN**
+(narcissisme sain), **EN** (narcissisme extrême) — et les degrés du spectre
+0–10 (abstinence, habitude, modération, habitude, addiction).
 
 ## Profils et stockage
 
@@ -124,7 +145,7 @@ profil supprime ses résultats. Vider les données du site efface tout :
 
 Depuis l'onglet **Résultats** (filtres appliqués) :
 
-- **Tous les tests + questions** (JSON ou CSV) : catalogue complet, options FR/EN et clé de score.
+- **Tous les tests + questions** (JSON ou CSV) : catalogue complet, résumé et liens FR/EN, options FR/EN et clé de score.
 - **Résultats filtrés** (JSON ou CSV) : date, profil, test, score, interprétation.
 - **Questions + réponses + scores** (JSON ou CSV) : chaque réponse donnée, question par question.
 - **Imprimer** (via la boîte de dialogue du navigateur).
@@ -135,15 +156,32 @@ y compris sur une autre machine.
 ## Déploiement GitHub Pages
 
 `base: './'` est déjà configuré dans `vite.config.ts`, donc le build fonctionne
-sous un sous-chemin (`https://user.github.io/auto-test-psy/`).
+sous un sous-chemin (`https://user.github.io/auto-test-psy/`). L'application
+n'utilise pas de routeur : aucun réglage 404 n'est nécessaire.
 
 ```bash
 bun run build
-# puis publier dist/ sur la branche gh-pages, ou via une GitHub Action
 ```
 
-Avec une action, gardez `dist/` ignoré (comme ici) ; avec une publication manuelle,
-poussez `dist/` sur la branche `gh-pages` (`git subtree push --prefix dist origin gh-pages`).
+`dist/` est ignoré par git. Pour publier :
+
+- **GitHub Actions (recommandé)** : ajouter un workflow qui lance
+  `bun install && bun run build` et déploie `dist/` avec `actions/deploy-pages`,
+  puis choisir « GitHub Actions » comme source dans Settings → Pages.
+- **Publication directe** : `bunx gh-pages -d dist` (pousse le dossier construit
+  sur la branche `gh-pages`), puis choisir cette branche dans Settings → Pages.
+
+> **Avant de rendre le dépôt ou le site public** : plusieurs questionnaires
+> reproduisent des items protégés par copyright. Leur fiche contient la mention
+> correspondante (par ex. « à retirer avant publication publique »). Ces
+> avertissements informent mais ne remplacent pas une autorisation : pour une
+> diffusion publique, il faut soit retirer/remplacer ces items, soit obtenir les
+> autorisations nécessaires. Le détail figure dans `docs/test-summaries.md` et
+> dans le champ `limit` de chaque test.
+
+Les profils et résultats sont stockés par origine dans le `localStorage` :
+changer d'adresse (local → GitHub Pages) ne les transfère pas. Exportez-les en
+JSON puis réimportez-les depuis **À propos → Importer des résultats**.
 
 ## Provenance et limites
 

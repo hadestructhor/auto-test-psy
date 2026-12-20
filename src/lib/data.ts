@@ -1,15 +1,33 @@
 import categoriesJson from '@/data/categories.json'
 import meaningsJson from '@/data/meanings.json'
+import nssGuideJson from '@/data/nss-guide.json'
+import summariesJson from '@/data/summaries.json'
 import testsJson from '@/data/tests.json'
 import timeJson from '@/data/time.json'
 import uiJson from '@/data/ui.json'
-import type { Category, Lang, Localized, Meaning, Test, UiStrings } from './types'
+import type {
+  Category,
+  Lang,
+  Localized,
+  Meaning,
+  SpectrumGuide,
+  Summaries,
+  Test,
+  TestSummary,
+  UiStrings,
+} from './types'
 
 export const tests = testsJson as unknown as Test[]
 export const categories = categoriesJson as Category[]
 export const time = timeJson as Record<string, string>
 export const meanings = meaningsJson as unknown as Record<string, Meaning>
 export const ui = uiJson as UiStrings
+export const summaries = summariesJson as Summaries
+export const nssGuide = nssGuideJson as SpectrumGuide
+
+export function summaryFor(id: string): TestSummary | undefined {
+  return summaries[id]
+}
 
 export const testsById = new Map(tests.map((t) => [t.id, t]))
 export const categoriesById = new Map(categories.map((c) => [c.id, c]))

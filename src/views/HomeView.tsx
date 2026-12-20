@@ -6,7 +6,7 @@ import { Badge } from '@/components/ui/badge'
 import { Input } from '@/components/ui/input'
 import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import { useApp } from '@/lib/app-context'
-import { categories, categoryName, tests, txt, ui } from '@/lib/data'
+import { categories, categoryName, summaries, tests, txt, ui } from '@/lib/data'
 
 type Status = 'all' | 'done' | 'todo'
 
@@ -32,7 +32,14 @@ export function HomeView({ onOpenTest }: Props) {
       if (status === 'done' && !doneIds.has(test.id)) return false
       if (status === 'todo' && doneIds.has(test.id)) return false
       if (!q) return true
-      const hay = [txt(test.name, lang), txt(test.sub, lang), txt(test.desc, lang), test.id, categoryName(test.cat, lang)]
+      const hay = [
+        txt(test.name, lang),
+        txt(test.sub, lang),
+        txt(test.desc, lang),
+        summaries[test.id]?.summary[lang] ?? '',
+        test.id,
+        categoryName(test.cat, lang),
+      ]
         .join(' ')
         .toLowerCase()
       return hay.includes(q)

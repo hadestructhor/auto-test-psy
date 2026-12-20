@@ -1,0 +1,2510 @@
+{
+  "asrs": {
+    "summary": {
+      "fr": "L'ASRS v1.1 mesure la fréquence de 18 symptômes du TDAH adulte sur les 6 derniers mois. Pour le dépistage, on compte les réponses dans la zone grisée des items 1–6 (par exemple « Souvent » ou plus aux items 4–6) ; un score continu sur 24 existe aussi, avec un seuil de 14. C'est un repérage, pas un diagnostic.",
+      "en": "The ASRS v1.1 rates how often 18 adult ADHD symptoms occurred in the past 6 months. For screening, count answers in the shaded range of items 1–6 (e.g. 'Often' or more on items 4–6); a continuous 0–24 score also exists, with a cut-off of 14. It is a screening tool, not a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Ameli — TDAH : comprendre le trouble",
+          "url": "https://www.ameli.fr/assure/sante/themes/trouble-deficit-attention-hyperactivite-tdah/comprendre-tdah"
+        },
+        {
+          "label": "Wikipédia — Trouble du déficit de l'attention avec ou sans hyperactivité",
+          "url": "https://fr.wikipedia.org/wiki/Trouble_du_d%C3%A9ficit_de_l%27attention_avec_ou_sans_hyperactivit%C3%A9"
+        }
+      ],
+      "en": [
+        {
+          "label": "NIMH — Attention-deficit/hyperactivity disorder",
+          "url": "https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd"
+        },
+        {
+          "label": "Kessler et al. 2005 — ASRS validation (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/16161399/"
+        }
+      ]
+    }
+  },
+  "wurs25": {
+    "summary": {
+      "fr": "Le WURS-25 est une version courte de l'échelle de Wender Utah : 25 souvenirs d'enfance liés au TDAH, cotés de 0 à 4. Un score d'au moins 46 évoque un TDAH dans l'enfance (86 % des patients identifiés, 99 % des témoins dans l'étude de 1993). Outil rétrospectif, il reste imprécis et ne pose pas de diagnostic.",
+      "en": "The WURS-25 is a short Wender Utah Rating Scale: 25 childhood memories linked to ADHD, rated 0 to 4. A score of 46 or more predicts childhood ADHD (86% of patients and 99% of controls identified in the 1993 study). As a retrospective tool it relies on imprecise memories and is not a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Ameli — TDAH : symptômes, diagnostic et évolution",
+          "url": "https://www.ameli.fr/assure/sante/themes/trouble-deficit-attention-hyperactivite-tdah/symptomes-diagnostic-evolution"
+        },
+        {
+          "label": "Wikipédia — Trouble du déficit de l'attention avec ou sans hyperactivité",
+          "url": "https://fr.wikipedia.org/wiki/Trouble_du_d%C3%A9ficit_de_l%27attention_avec_ou_sans_hyperactivit%C3%A9"
+        }
+      ],
+      "en": [
+        {
+          "label": "Ward et al. 1993 — Wender Utah Rating Scale (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/8494063/"
+        },
+        {
+          "label": "Wikipedia — Attention deficit hyperactivity disorder",
+          "url": "https://en.wikipedia.org/wiki/Attention_deficit_hyperactivity_disorder"
+        }
+      ]
+    }
+  },
+  "aq10": {
+    "summary": {
+      "fr": "L'AQ-10 est la version courte du quotient du spectre autistique, utilisée par le NICE pour orienter vers une évaluation spécialisée. Un point est accordé par réponse « autistique » (accord aux items 1, 7, 8, 10 ; désaccord aux items 2–6 et 9) ; le seuil est de 6. Sa fiabilité test-retest est discutée : c'est un signal, pas une conclusion.",
+      "en": "The AQ-10 is the short version of the Autism Spectrum Quotient, recommended by NICE to decide on specialist referral. One point is scored per 'autistic' answer (agree on items 1, 7, 8, 10; disagree on items 2–6 and 9); the cut-off is 6. Its test–retest reliability is questioned: treat it as a signal, not a conclusion."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Trouble du spectre de l'autisme",
+          "url": "https://fr.wikipedia.org/wiki/Trouble_du_spectre_de_l%27autisme"
+        },
+        {
+          "label": "Ameli — Autisme",
+          "url": "https://www.ameli.fr/assure/sante/themes/autisme"
+        }
+      ],
+      "en": [
+        {
+          "label": "Cambridge Autism Research Centre — AQ-10 (PDF)",
+          "url": "https://docs.autismresearchcentre.com/tests/AQ10.pdf"
+        },
+        {
+          "label": "Allison et al. 2012 — AQ-10 study (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/22248620/"
+        }
+      ]
+    }
+  },
+  "aq50": {
+    "summary": {
+      "fr": "L'AQ-50 est le questionnaire complet de 50 items du quotient du spectre autistique, couvrant cinq domaines (social, attention, détails, communication, imagination). Chaque réponse « autistique » rapporte 1 point, soit un score de 0 à 50 : 32 ou plus indique des traits cliniquement significatifs. C'est un outil de repérage, pas un diagnostic.",
+      "en": "The AQ-50 is the full 50-item Autism Spectrum Quotient, covering five domains: social skill, attention switching, attention to detail, communication and imagination. Each 'autistic' answer scores 1, giving 0–50: 32 or more indicates clinically significant traits. It is a screening tool, not a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Trouble du spectre de l'autisme",
+          "url": "https://fr.wikipedia.org/wiki/Trouble_du_spectre_de_l%27autisme"
+        },
+        {
+          "label": "Ameli — Autisme",
+          "url": "https://www.ameli.fr/assure/sante/themes/autisme"
+        }
+      ],
+      "en": [
+        {
+          "label": "Baron-Cohen et al. 2001 — Autism Spectrum Quotient (PDF)",
+          "url": "https://docs.autismresearchcentre.com/papers/2001_BCetal_AQ.pdf"
+        },
+        {
+          "label": "Wikipedia — Autism spectrum quotient",
+          "url": "https://en.wikipedia.org/wiki/Autism_spectrum_quotient"
+        }
+      ]
+    }
+  },
+  "raads-r": {
+    "summary": {
+      "fr": "Le RAADS-R, conçu pour les adultes sans déficience intellectuelle, comporte 80 items cotés de 0 à 3 et répartis en quatre sous-échelles (relations sociales, intérêts restreints, langage, sensori-moteur). Le total va de 0 à 240 et un score de 65 ou plus constitue le seuil retenu. Le diagnostic reste clinique, idéalement avec un professionnel à ses côtés.",
+      "en": "The RAADS-R is an 80-item scale designed for adults without intellectual disability, with four subscales (social relations, circumscribed interests, language, sensory-motor). Items score 0–3 for a total of 0–240, and 65 or more is the cut-off. Diagnosis remains clinical, ideally with a clinician present to clarify misunderstandings."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Trouble du spectre de l'autisme",
+          "url": "https://fr.wikipedia.org/wiki/Trouble_du_spectre_de_l%27autisme"
+        },
+        {
+          "label": "Ameli — Autisme",
+          "url": "https://www.ameli.fr/assure/sante/themes/autisme"
+        }
+      ],
+      "en": [
+        {
+          "label": "Ritvo et al. 2011 — RAADS-R validation (PMC)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3134766/"
+        },
+        {
+          "label": "NIMH — Autism spectrum disorder",
+          "url": "https://www.nimh.nih.gov/health/topics/autism-spectrum-disorders-asd"
+        }
+      ]
+    }
+  },
+  "msibpd": {
+    "summary": {
+      "fr": "Le MSI-BPD est un dépistage en 10 questions oui/non du trouble borderline. Chaque « oui » vaut 1 point sur 10 : 7 ou plus est le seuil retenu ; 5–6 justifie une évaluation complémentaire. C'est un repérage, pas un diagnostic, qui exige un entretien structuré ; en cas de pensées suicidaires, contactez les urgences.",
+      "en": "The MSI-BPD is a 10-item yes/no screener for borderline personality disorder. Each 'yes' scores 1 (out of 10): 7 or more is the cut-off; 5–6 warrants further evaluation. It is screening, not diagnosis, and requires a structured interview; if you have thoughts of self-harm, contact emergency services."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Trouble de la personnalité borderline",
+          "url": "https://fr.wikipedia.org/wiki/Trouble_de_la_personnalit%C3%A9_borderline"
+        },
+        {
+          "label": "Manuels MSD — Trouble de la personnalité borderline",
+          "url": "https://www.msdmanuals.com/fr/accueil/troubles-mentaux/troubles-de-la-personnalit%C3%A9/trouble-de-la-personnalit%C3%A9-borderline-tpb"
+        }
+      ],
+      "en": [
+        {
+          "label": "Zanarini et al. 2003 — MSI-BPD (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/14744082/"
+        },
+        {
+          "label": "NIMH — Borderline personality disorder",
+          "url": "https://www.nimh.nih.gov/health/topics/borderline-personality-disorder"
+        }
+      ]
+    }
+  },
+  "npi16": {
+    "summary": {
+      "fr": "Le NPI-16 est la version courte du Narcissistic Personality Inventory : 16 paires de phrases où l'on choisit celle qui nous ressemble le plus. Chaque réponse « narcissique » vaut 1 point, pour un total de 0 à 16 ; les étudiants obtiennent en moyenne 5 à 6, sans seuil clinique. Il mesure des traits subcliniques, pas un diagnostic.",
+      "en": "The NPI-16 is the short form of the Narcissistic Personality Inventory: 16 pairs of statements where you pick the one that fits you best. Each 'narcissistic' choice scores 1, for a total of 0–16; student samples average about 5–6, and no clinical cut-off exists. It measures subclinical traits, not a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Narcissisme",
+          "url": "https://fr.wikipedia.org/wiki/Narcissisme"
+        },
+        {
+          "label": "Wikipédia — Trouble de la personnalité narcissique",
+          "url": "https://fr.wikipedia.org/wiki/Trouble_de_la_personnalit%C3%A9_narcissique"
+        }
+      ],
+      "en": [
+        {
+          "label": "NPI-16 — scale and scoring (Columbia University, PDF)",
+          "url": "https://www.columbia.edu/~da358/npi16/npi16.pdf"
+        },
+        {
+          "label": "Wikipedia — Narcissism",
+          "url": "https://en.wikipedia.org/wiki/Narcissism"
+        }
+      ]
+    }
+  },
+  "npdcheck": {
+    "summary": {
+      "fr": "Cette check-list reformule les 9 critères DSM-5 du trouble de la personnalité narcissique, en oui/non, pour préparer un rendez-vous. Le score va de 0 à 9 ; le DSM-5 exige au moins 5 critères pour le diagnostic, mais cette liste n'est ni validée ni diagnostique. Seul un clinicien peut évaluer le caractère envahissant et durable des traits.",
+      "en": "This checklist paraphrases the 9 DSM-5 criteria for narcissistic personality disorder as yes/no items, to help prepare an appointment. Scores range from 0 to 9; DSM-5 requires at least 5 criteria for diagnosis, but this list is neither validated nor diagnostic. Only a clinician can assess whether traits are pervasive and enduring."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Trouble de la personnalité narcissique",
+          "url": "https://fr.wikipedia.org/wiki/Trouble_de_la_personnalit%C3%A9_narcissique"
+        },
+        {
+          "label": "Manuels MSD — Trouble de la personnalité narcissique",
+          "url": "https://www.msdmanuals.com/fr/accueil/troubles-mentaux/troubles-de-la-personnalit%C3%A9/trouble-de-la-personnalit%C3%A9-narcissique"
+        }
+      ],
+      "en": [
+        {
+          "label": "MSD Manual — Narcissistic personality disorder",
+          "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/personality-disorders/narcissistic-personality-disorder-npd"
+        },
+        {
+          "label": "Wikipedia — Narcissistic personality disorder",
+          "url": "https://en.wikipedia.org/wiki/Narcissistic_personality_disorder"
+        }
+      ]
+    }
+  },
+  "nss": {
+    "summary": {
+      "fr": "Le NSS (Narcissism Spectrum Scale) est une auto-évaluation de 30 items cotés de 1 à 5, en trois sous-échelles : déficit/échoïsme, narcissisme sain et narcissisme extrême. Les repères situent le score sur un spectre de 0 à 10 (35 ou plus en Déficit évoque l'échoïsme) ; c'est un outil éducatif, pas un diagnostic de trouble de la personnalité.",
+      "en": "The NSS (Narcissism Spectrum Scale) is a 30-item self-report rated 1–5, with three subscales: deficit/echoism, healthy narcissism and extreme narcissism. Scores are placed on a 0–10 spectrum using the author's bands (for example, Deficit ≥35 indicates echoism). It is an educational self-assessment, not a diagnosis of personality disorder."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Narcissisme",
+          "url": "https://fr.wikipedia.org/wiki/Narcissisme"
+        },
+        {
+          "label": "Wikipédia — Trouble de la personnalité narcissique",
+          "url": "https://fr.wikipedia.org/wiki/Trouble_de_la_personnalit%C3%A9_narcissique"
+        }
+      ],
+      "en": [
+        {
+          "label": "Craig Malkin — Narcissism Spectrum Scale (official test)",
+          "url": "https://drcraigmalkin.com/test.html"
+        },
+        {
+          "label": "Craig Malkin — research on the scale",
+          "url": "https://drcraigmalkin.com/research"
+        }
+      ]
+    }
+  },
+  "hsns": {
+    "summary": {
+      "fr": "Le HSNS (Hypersensitive Narcissism Scale) mesure le versant « caché » du narcissisme : sensibilité à la critique et absorption en soi, via 10 items cotés de 1 à 5. Le total va de 10 à 50 ; les étudiants américains obtiennent en moyenne 29,4 et aucun seuil clinique n'est publié. C'est un outil de comparaison, pas un diagnostic.",
+      "en": "The HSNS (Hypersensitive Narcissism Scale) measures the 'covert' side of narcissism — sensitivity to criticism and self-absorption — with 10 items rated 1–5. Totals range from 10 to 50; US students averaged 29.4 and no clinical cut-off has been published. It supports comparison with norms, not diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Narcissisme",
+          "url": "https://fr.wikipedia.org/wiki/Narcissisme"
+        },
+        {
+          "label": "Wikipédia — Trouble de la personnalité narcissique",
+          "url": "https://fr.wikipedia.org/wiki/Trouble_de_la_personnalit%C3%A9_narcissique"
+        }
+      ],
+      "en": [
+        {
+          "label": "Hendin & Cheek 1997 — HSNS (PubMed)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/9403624/"
+        },
+        {
+          "label": "PsyToolkit — Hypersensitive Narcissism Scale items",
+          "url": "https://www.psytoolkit.org/survey-library/narcism-hsns.html"
+        }
+      ]
+    }
+  },
+  "narq": {
+    "summary": {
+      "fr": "Le NARQ distingue deux stratégies narcissiques : chercher l'admiration par la promotion de soi, et éviter l'échec par la rivalité. Ses 18 items cotés de 1 à 6 donnent une moyenne et deux sous-scores, sans seuil clinique. L'admiration correspond au versant plutôt « sain » du modèle de Malkin, la rivalité au versant « extrême » ; ce n'est pas un diagnostic.",
+      "en": "The NARQ distinguishes two narcissistic strategies: seeking admiration through self-promotion, and preventing failure through rivalry. Its 18 items, rated 1–6, yield an overall mean and two subscores, with no clinical cut-off. Admiration sits on the 'healthier' side of Malkin's model and rivalry on the 'extreme' side; neither is a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Narcissisme",
+          "url": "https://fr.wikipedia.org/wiki/Narcissisme"
+        },
+        {
+          "label": "Wikipédia — Trouble de la personnalité narcissique",
+          "url": "https://fr.wikipedia.org/wiki/Trouble_de_la_personnalit%C3%A9_narcissique"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Narcissism",
+          "url": "https://en.wikipedia.org/wiki/Narcissism"
+        },
+        {
+          "label": "NARQ toolbox (Back et al.)",
+          "url": "https://www.persoc.net/Toolbox/NARQ"
+        }
+      ]
+    }
+  },
+  "sd3n": {
+    "summary": {
+      "fr": "Cette sous-échelle du Short Dark Triad mesure le narcissisme grandiose sous-clinique en 9 items cotés de 1 à 5 ; trois items sont inversés automatiquement. La moyenne publiée est de 2,8 (écart-type 0,88), et un score supérieur à 3,68 sort de la plage typique. Elle ne couvre pas le narcissisme vulnérable et ne permet pas de diagnostiquer un trouble narcissique.",
+      "en": "This Short Dark Triad subscale measures subclinical grandiose narcissism with 9 items rated 1–5; three items are reverse-scored automatically. The published mean is 2.8 (SD 0.88), and a score above 3.68 falls outside the typical range. It does not cover vulnerable narcissism and cannot diagnose narcissistic personality disorder."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Triade sombre",
+          "url": "https://fr.wikipedia.org/wiki/Triade_sombre"
+        },
+        {
+          "label": "Wikipédia — Narcissisme",
+          "url": "https://fr.wikipedia.org/wiki/Narcissisme"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Dark triad",
+          "url": "https://en.wikipedia.org/wiki/Dark_triad"
+        },
+        {
+          "label": "PsyToolkit — Short Dark Triad",
+          "url": "https://www.psytoolkit.org/survey-library/short-dark-triad.html"
+        }
+      ]
+    }
+  },
+  "asrs5": {
+    "summary": {
+      "fr": "L'ASRS-5 dépiste le TDAH de l'adulte avec 6 questions sur les six derniers mois, cotées de 0 à 4 (total 0–24) ; le seuil est de 14. En population générale, sa sensibilité atteint 91,4 % et sa spécificité 96 %. C'est un repérage, pas un diagnostic, et ses seuils ne sont pas interchangeables avec ceux de l'ASRS v1.1.",
+      "en": "The ASRS-5 screens for adult ADHD with 6 questions about the past six months, scored 0–4 (total 0–24); the cut-off is 14. In the general population, sensitivity reaches 91.4% and specificity 96%. It is a screener, not a diagnosis, and its thresholds are not interchangeable with those of ASRS v1.1."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Trouble du déficit de l'attention avec ou sans hyperactivité",
+          "url": "https://fr.wikipedia.org/wiki/Trouble_du_d%C3%A9ficit_de_l%27attention_avec_ou_sans_hyperactivit%C3%A9"
+        },
+        {
+          "label": "HAS — TDAH",
+          "url": "https://www.has-sante.fr/jcms/c_2011172/fr/trouble-deficit-de-l-attention-avec-ou-sans-hyperactivite-tdah"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Attention deficit hyperactivity disorder",
+          "url": "https://en.wikipedia.org/wiki/Attention_deficit_hyperactivity_disorder"
+        },
+        {
+          "label": "NIMH — ADHD",
+          "url": "https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd"
+        }
+      ]
+    }
+  },
+  "raads14": {
+    "summary": {
+      "fr": "Le RAADS-14 est une version courte du RAADS-R destinée au repérage de l'autisme chez l'adulte en consultation psychiatrique. Ses 14 items cotés de 0 à 3 donnent un total de 0 à 42 (seuil ≥14, sensibilité 97 %) et trois sous-échelles : mentalisation, anxiété sociale, réactivité sensorielle. Sa spécificité est faible en population psychiatrique et un score élevé ne pose pas de diagnostic.",
+      "en": "The RAADS-14 is a short form of the RAADS-R designed to screen for autism in adults seen in psychiatric care. Its 14 items, scored 0–3, give a total from 0 to 42 (cut-off ≥14, sensitivity 97%) and three subscales: mentalizing, social anxiety and sensory reactivity. Specificity is low in psychiatric samples, and a high score is not a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Autisme",
+          "url": "https://fr.wikipedia.org/wiki/Autisme"
+        },
+        {
+          "label": "HAS — Autisme",
+          "url": "https://www.has-sante.fr/jcms/p_3240256/fr/autisme"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Autism",
+          "url": "https://en.wikipedia.org/wiki/Autism"
+        },
+        {
+          "label": "NIMH — Autism spectrum disorder",
+          "url": "https://www.nimh.nih.gov/health/topics/autism-spectrum-disorders-asd"
+        }
+      ]
+    }
+  },
+  "bsl23": {
+    "summary": {
+      "fr": "La BSL-23 mesure la sévérité des symptômes borderline de la dernière semaine avec 23 items cotés de 0 à 4 ; le score est la moyenne (0–4), en six niveaux. Un seuil de 1,50 distingue le trouble borderline d'autres troubles cliniques (0,64 chez des témoins sains). Les items 5, 7, 15 et 18 sont des signaux d'alerte : en cas d'inquiétude, consultez immédiatement un professionnel.",
+      "en": "The BSL-23 measures how severe borderline symptoms have been over the past week with 23 items rated 0–4; the score is the mean (0–4), graded in six levels. A cut-off of 1.50 distinguishes BPD from other clinical disorders (0.64 in healthy controls). Items 5, 7, 15 and 18 are red flags: if concerned, seek professional help immediately."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Trouble de la personnalité borderline",
+          "url": "https://fr.wikipedia.org/wiki/Trouble_de_la_personnalit%C3%A9_borderline"
+        },
+        {
+          "label": "Psycom — Trouble de la personnalité borderline",
+          "url": "https://www.psycom.org/sinformer/la-sante-mentale/les-troubles-psy/trouble-de-la-personnalite-borderline"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Borderline personality disorder",
+          "url": "https://en.wikipedia.org/wiki/Borderline_personality_disorder"
+        },
+        {
+          "label": "NovoPsych — BSL-23",
+          "url": "https://novopsych.com/assessments/diagnosis/borderline-symptom-list-bsl-23"
+        }
+      ]
+    }
+  },
+  "phq9": {
+    "summary": {
+      "fr": "Le PHQ-9 évalue la sévérité d'une dépression sur les deux dernières semaines avec 9 items cotés de 0 à 3 (total 0–27). Les seuils de 5, 10, 15 et 20 correspondent à des niveaux léger, modéré, modérément sévère et sévère. L'item 9 (idées de mort ou d'automutilation) doit être discuté avec un professionnel, et un score ≥10 justifie une évaluation.",
+      "en": "The PHQ-9 rates depression severity over the past two weeks with 9 items scored 0–3 (total 0–27). Cut-offs of 5, 10, 15 and 20 correspond to mild, moderate, moderately severe and severe levels. Item 9 (thoughts of death or self-harm) should be discussed with a professional, and a score of 10 or more warrants an assessment."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "HAS — Dépression de l'adulte : repérage et prise en charge",
+          "url": "https://www.has-sante.fr/jcms/pprd_2974237/fr/depression-de-l-adulte-reperage-et-prise-en-charge-initiale"
+        },
+        {
+          "label": "Inserm — Dépression",
+          "url": "https://www.inserm.fr/dossier/depression/"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Patient Health Questionnaire",
+          "url": "https://en.wikipedia.org/wiki/Patient_Health_Questionnaire"
+        },
+        {
+          "label": "PHQ Screeners (PHQ-9)",
+          "url": "https://www.phqscreeners.com/"
+        }
+      ]
+    }
+  },
+  "gad7": {
+    "summary": {
+      "fr": "Le GAD-7 dépiste l'anxiété généralisée sur les deux dernières semaines avec 7 items cotés de 0 à 3 (total 0–21). Les seuils de 5, 10 et 15 correspondent à une anxiété légère, modérée et sévère, et un score ≥10 recommande une évaluation. C'est un outil de dépistage, pas un diagnostic : l'anxiété peut accompagner de nombreuses autres situations.",
+      "en": "The GAD-7 screens for generalized anxiety over the past two weeks with 7 items scored 0–3 (total 0–21). Cut-offs of 5, 10 and 15 correspond to mild, moderate and severe anxiety, and a score of 10 or more suggests further evaluation. It is a screening tool, not a diagnosis: anxiety can accompany many other conditions."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Trouble anxieux généralisé",
+          "url": "https://fr.wikipedia.org/wiki/Trouble_anxieux_g%C3%A9n%C3%A9ralis%C3%A9"
+        },
+        {
+          "label": "Ameli — Comprendre les troubles anxieux",
+          "url": "https://www.ameli.fr/assure/sante/themes/troubles-anxieux-anxiete/comprendre-troubles-anxieux-anxiete"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Generalized anxiety disorder",
+          "url": "https://en.wikipedia.org/wiki/Generalized_anxiety_disorder"
+        },
+        {
+          "label": "PHQ Screeners (GAD-7)",
+          "url": "https://www.phqscreeners.com/"
+        }
+      ]
+    }
+  },
+  "dass21": {
+    "summary": {
+      "fr": "Le DASS-21 mesure sur la dernière semaine trois dimensions — dépression, anxiété et stress — avec 21 items cotés de 0 à 3, 7 par sous-échelle. On additionne chaque sous-échelle puis on double le score pour le comparer aux normes du DASS-42 ; les seuils varient (dépression 10/14/21, anxiété 8/10/15, stress 15/19/26). La mesure est dimensionnelle, pas catégorielle, et l'item 21 est un signal d'alerte.",
+      "en": "The DASS-21 measures three dimensions over the past week — depression, anxiety and stress — with 21 items scored 0–3, 7 per subscale. Sum each subscale, then double it to compare with DASS-42 norms; cut-offs differ (depression 10/14/21, anxiety 8/10/15, stress 15/19/26). It is a dimensional, not categorical, measure, and item 21 is a red flag."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "DASS-21 : échelles de dépression, d'anxiété et de stress",
+          "url": "https://dass-21.com/fr"
+        },
+        {
+          "label": "Wikipédia — Trouble anxieux",
+          "url": "https://fr.wikipedia.org/wiki/Trouble_anxieux"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Depression Anxiety Stress Scales",
+          "url": "https://en.wikipedia.org/wiki/Depression_Anxiety_Stress_Scales"
+        },
+        {
+          "label": "WA Health — DASS-21 (PDF)",
+          "url": "https://www.health.wa.gov.au/~/media/Corp/Documents/Health-for/Clinical-governance/DASS21.pdf"
+        }
+      ]
+    }
+  },
+  "pcl5": {
+    "summary": {
+      "fr": "La PCL-5 évalue les symptômes de stress post-traumatique du dernier mois avec 20 items cotés de 0 à 4 (total 0–80) et quatre sous-scores : intrusions, évitement, changements cognitifs et hypervigilance. Un seuil indicatif de 31 à 33 est proposé. Seul un entretien structuré comme la CAPS-5 peut confirmer un diagnostic ; répondez en pensant à l'événement qui vous trouble le plus.",
+      "en": "The PCL-5 assesses PTSD symptoms over the past month with 20 items rated 0–4 (total 0–80) and four subscores: intrusions, avoidance, cognitive changes and arousal. An indicative cut-off of 31–33 is suggested. Only a structured interview such as the CAPS-5 can confirm a diagnosis; answer with the event that troubles you most in mind."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Trouble de stress post-traumatique",
+          "url": "https://fr.wikipedia.org/wiki/Trouble_de_stress_post-traumatique"
+        },
+        {
+          "label": "Cn2r — Connaître les échelles d'évaluation",
+          "url": "https://cn2r.fr/je-suis-professionnel/approfondir-mes-competences/"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Post-traumatic stress disorder",
+          "url": "https://en.wikipedia.org/wiki/Post-traumatic_stress_disorder"
+        },
+        {
+          "label": "VA National Center for PTSD — PCL-5",
+          "url": "https://www.ptsd.va.gov/professional/assessment/adult-sr/ptsd-checklist.asp"
+        }
+      ]
+    }
+  },
+  "itq": {
+    "summary": {
+      "fr": "L'ITQ évalue le TSPT et le TSPT complexe (CIM-11) via 18 items cotés de 0 à 4 ; un item est présent dès 2. Le TSPT demande un item dans les groupes 1–2, 3–4 et 5–6, plus un des items 7–9 ; le TSPT complexe ajoute un item dans les quatre groupes suivants (10–11, 12–13, 14–15, 16–18). Sans seuil, les diagnostics s'excluent.",
+      "en": "The ITQ assesses ICD-11 PTSD and complex PTSD with 18 items rated 0–4; an item is endorsed from 2 upward. PTSD requires one item in groups 1–2, 3–4 and 5–6, plus one of items 7–9; complex PTSD adds one item in the next four groups (10–11, 12–13, 14–15, 16–18). With no cut-off, the two diagnoses are mutually exclusive."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Trouble de stress post-traumatique complexe",
+          "url": "https://fr.wikipedia.org/wiki/Trouble_de_stress_post-traumatique_complexe"
+        },
+        {
+          "label": "Cn2r — Version française de l'ITQ (PDF)",
+          "url": "https://cn2r.fr/wp-content/uploads/2025/04/ITQ_VF_Cn2r.pdf"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Complex post-traumatic stress disorder",
+          "url": "https://en.wikipedia.org/wiki/Complex_post-traumatic_stress_disorder"
+        },
+        {
+          "label": "VA National Center for PTSD — ITQ",
+          "url": "https://www.ptsd.va.gov/professional/assessment/adult-sr/itq.asp"
+        }
+      ]
+    }
+  },
+  "mdq": {
+    "summary": {
+      "fr": "Le MDQ dépiste le trouble bipolaire en 15 questions : 13 symptômes d'hypomanie ou de manie, leur survenue sur une même période, puis leur retentissement. Le dépistage est positif avec au moins sept « oui » et un problème modéré à sérieux. Ce n'est pas un diagnostic, il repère mal le bipolaire de type II et un résultat positif exige un avis psychiatrique.",
+      "en": "The MDQ screens for bipolar disorder in 15 questions: 13 hypomanic or manic symptoms, whether they occurred in the same period, and the impairment they caused. A positive screen needs at least seven 'yes' answers and a moderate or serious problem. It is not a diagnosis, it detects bipolar II poorly, and a positive result requires psychiatric review."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Trouble bipolaire",
+          "url": "https://fr.wikipedia.org/wiki/Trouble_bipolaire"
+        },
+        {
+          "label": "Inserm — Troubles bipolaires : une décennie de découvertes",
+          "url": "https://www.inserm.fr/actualite/troubles-bipolaires-une-decennie-de-decouvertes"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Bipolar disorder",
+          "url": "https://en.wikipedia.org/wiki/Bipolar_disorder"
+        },
+        {
+          "label": "NIMH — Bipolar disorder",
+          "url": "https://www.nimh.nih.gov/health/topics/bipolar-disorder"
+        }
+      ]
+    }
+  },
+  "isi": {
+    "summary": {
+      "fr": "L'ISI mesure la sévérité de l'insomnie et son retentissement en sept questions portant sur les deux dernières semaines. Chaque item est coté de 0 à 4, pour un total de 0 à 28, avec quatre niveaux allant de l'absence d'insomnie à l'insomnie sévère. C'est un outil de sévérité, pas un diagnostic de trouble du sommeil.",
+      "en": "The ISI measures how severe insomnia is and how much it affects daily life, using seven questions about the past two weeks. Each item scores 0 to 4, giving a total from 0 to 28 and four levels from no insomnia to severe insomnia. It is a severity tool, not a diagnosis of a sleep disorder."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Insomnie",
+          "url": "https://fr.wikipedia.org/wiki/Insomnie"
+        },
+        {
+          "label": "Ameli — Insomnie de l'adulte",
+          "url": "https://www.ameli.fr/assure/sante/themes/insomnie-adulte/definition-facteurs-favorisants"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Insomnia",
+          "url": "https://en.wikipedia.org/wiki/Insomnia"
+        },
+        {
+          "label": "NHLBI — Insomnia",
+          "url": "https://www.nhlbi.nih.gov/health/insomnia"
+        }
+      ]
+    }
+  },
+  "scoff": {
+    "summary": {
+      "fr": "Le SCOFF est un dépistage très court des troubles alimentaires, avec cinq questions oui/non inspirées de l'anorexie et de la boulimie. Chaque « oui » vaut un point ; deux « oui » ou plus suggèrent un trouble probable et justifient une évaluation. Trop bref pour tout repérer, il ne remplace pas un bilan spécialisé.",
+      "en": "The SCOFF is a very short eating-disorder screen: five yes/no questions about anorexia and bulimia. Each 'yes' scores one point; two or more 'yes' answers suggest a likely disorder and warrant assessment. Being so brief, it can miss some problems and does not replace a specialist assessment."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Trouble du comportement alimentaire",
+          "url": "https://fr.wikipedia.org/wiki/Trouble_du_comportement_alimentaire"
+        },
+        {
+          "label": "Inserm — Anorexie mentale",
+          "url": "https://www.inserm.fr/dossier/anorexie-mentale"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Eating disorder",
+          "url": "https://en.wikipedia.org/wiki/Eating_disorder"
+        },
+        {
+          "label": "NIMH — Eating disorders",
+          "url": "https://www.nimh.nih.gov/health/topics/eating-disorders"
+        }
+      ]
+    }
+  },
+  "who5": {
+    "summary": {
+      "fr": "Le WHO-5 mesure le bien-être ressenti au cours des deux dernières semaines avec cinq affirmations positives, cotées de 0 à 5. Le total va de 0 à 25 et peut être ramené sur 100 en le multipliant par quatre ; un score bas évoque un bien-être faible et invite à dépister une dépression. Il décrit un ressenti, pas un diagnostic.",
+      "en": "The WHO-5 measures how good you have felt over the past two weeks with five positively worded statements rated 0 to 5. The total runs from 0 to 25 and can be converted to a 0–100 index by multiplying by four; a low score suggests poor wellbeing and warrants depression screening. It captures perceived wellbeing, not a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "OMS — Indice (en cinq points) de bien-être (WHO-5)",
+          "url": "https://www.who.int/fr/publications/m/item/WHO-UCN-MSD-MHE-2024.01"
+        },
+        {
+          "label": "Wikipédia — Bien-être",
+          "url": "https://fr.wikipedia.org/wiki/Bien-%C3%AAtre"
+        }
+      ],
+      "en": [
+        {
+          "label": "WHO — WHO-5 Well-Being Index",
+          "url": "https://www.who.int/publications/m/item/WHO-UCN-MSD-MHE-2024.01"
+        },
+        {
+          "label": "Wikipedia — Well-being",
+          "url": "https://en.wikipedia.org/wiki/Well-being"
+        }
+      ]
+    }
+  },
+  "pss10": {
+    "summary": {
+      "fr": "Le PSS-10 évalue à quel point la vie paraît imprévisible, incontrôlable et surchargée au cours du dernier mois, à travers dix questions cotées de 0 à 4. Quatre items sont inversés ; le total de 0 à 40 se lit en trois niveaux : stress faible, modéré ou élevé. Il s'agit d'une perception subjective, ni d'un diagnostic ni d'une mesure du cortisol.",
+      "en": "The PSS-10 asks how unpredictable, uncontrollable and overloaded life has felt over the past month, using ten items rated 0 to 4. Four items are reverse-scored; the 0–40 total falls into low, moderate or high stress. It reflects a subjective perception, not a diagnosis or a cortisol measurement."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Stress",
+          "url": "https://fr.wikipedia.org/wiki/Stress"
+        },
+        {
+          "label": "Ameli — Le stress",
+          "url": "https://www.ameli.fr/assure/sante/assurance-maladie/comment-reduire-mon-risque-cardiovasculaire/mieux-prevenir-le-risque-cardiovasculaire/les-conseils-pour-reduire-mon-risque-cardiovasculaire-au-quo/le-stress"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Perceived Stress Scale",
+          "url": "https://en.wikipedia.org/wiki/Perceived_Stress_Scale"
+        },
+        {
+          "label": "APA — Stress",
+          "url": "https://www.apa.org/topics/stress"
+        }
+      ]
+    }
+  },
+  "phq15": {
+    "summary": {
+      "fr": "Le PHQ-15 évalue la sévérité des symptômes physiques et la somatisation au cours du dernier mois, avec quinze symptômes cotés de 0 à 2. Le total de 0 à 30 se lit selon trois seuils : léger, modéré, sévère. Un score élevé ne précise pas si la cause est organique ou psychologique, d'où la nécessité d'un avis médical.",
+      "en": "The PHQ-15 rates the severity of physical symptoms and somatization over the past month, listing fifteen symptoms scored 0 to 2. The 0–30 total is read against three cut-offs: mild, moderate and severe. A high score cannot say whether the cause is physical or psychological, so medical advice is needed."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Somatisation",
+          "url": "https://fr.wikipedia.org/wiki/Somatisation"
+        },
+        {
+          "label": "Manuel MSD — Trouble à symptomatologie somatique",
+          "url": "https://www.msdmanuals.com/fr/professional/troubles-psychiatriques/sympt%C3%B4mes-somatiques-et-troubles-associ%C3%A9s/trouble-%C3%A0-symptomatologie-somatique"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Somatic symptom disorder",
+          "url": "https://en.wikipedia.org/wiki/Somatic_symptom_disorder"
+        },
+        {
+          "label": "MSD Manual — Somatic symptom disorder",
+          "url": "https://www.msdmanuals.com/professional/psychiatric-disorders/somatic-symptom-and-related-disorders/somatic-symptom-disorder"
+        }
+      ]
+    }
+  },
+  "cage": {
+    "summary": {
+      "fr": "Le CAGE est le dépistage alcool le plus connu : quatre questions oui/non sur la consommation, la gêne exprimée par l'entourage, le besoin de réduire et le verre du matin. Chaque « oui » vaut un point ; deux « oui » ou plus suggèrent une consommation problématique et justifient une évaluation. C'est un dépistage, pas un diagnostic de dépendance.",
+      "en": "CAGE is the best-known alcohol screen: four yes/no questions about drinking, being annoyed by criticism, needing to cut down and a morning drink. Each 'yes' scores one point; two or more 'yes' answers suggest problematic use and warrant assessment. It is a screening tool, not a diagnosis of dependence."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Alcoolisme",
+          "url": "https://fr.wikipedia.org/wiki/Alcoolisme"
+        },
+        {
+          "label": "Alcool Info Service",
+          "url": "https://www.alcool-info-service.fr/"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — CAGE questionnaire",
+          "url": "https://en.wikipedia.org/wiki/CAGE_questionnaire"
+        },
+        {
+          "label": "NIAAA — Alcohol use disorder",
+          "url": "https://www.niaaa.nih.gov/alcohol-health/overview-alcohol-consumption/alcohol-use-disorders"
+        }
+      ]
+    }
+  },
+  "dast10": {
+    "summary": {
+      "fr": "Le DAST-10 dépiste en dix questions oui/non un usage problématique de substances autres que l'alcool. Un item est inversé ; le total de 0 à 10 se répartit en cinq niveaux, de l'absence de problème à un niveau sévère. C'est un dépistage : il ne remplace pas une évaluation spécialisée en addictologie.",
+      "en": "The DAST-10 screens for problematic use of drugs other than alcohol with ten yes/no questions. One item is reverse-scored; the 0–10 total falls into five levels, from no problem to severe. It is a screening tool and does not replace a specialist addiction assessment."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Toxicomanie",
+          "url": "https://fr.wikipedia.org/wiki/Toxicomanie"
+        },
+        {
+          "label": "Drogues Info Service",
+          "url": "https://www.drogues-info-service.fr/"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Substance use disorder",
+          "url": "https://en.wikipedia.org/wiki/Substance_use_disorder"
+        },
+        {
+          "label": "NIDA — Drug misuse and addiction",
+          "url": "https://nida.nih.gov/publications/drugs-brains-behavior-science-addiction/drug-misuse-addiction"
+        }
+      ]
+    }
+  },
+  "ess": {
+    "summary": {
+      "fr": "L'ESS mesure la somnolence diurne en demandant, pour huit situations de la vie courante, la probabilité de s'assoupir. Chaque situation est cotée de 0 à 3, pour un total de 0 à 24 ; au-delà de 10, la somnolence est considérée comme excessive. C'est un dépistage, pas un diagnostic d'apnée du sommeil ou de narcolepsie.",
+      "en": "The ESS measures daytime sleepiness by asking how likely you are to doze off in eight everyday situations. Each situation scores 0 to 3, giving a total of 0 to 24; above 10, sleepiness is considered excessive. It is a screening tool, not a diagnosis of sleep apnoea or narcolepsy."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Échelle de somnolence d'Epworth",
+          "url": "https://fr.wikipedia.org/wiki/%C3%89chelle_de_somnolence_d%27Epworth"
+        },
+        {
+          "label": "Wikipédia — Hypersomnie",
+          "url": "https://fr.wikipedia.org/wiki/Hypersomnie"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Epworth Sleepiness Scale",
+          "url": "https://en.wikipedia.org/wiki/Epworth_Sleepiness_Scale"
+        },
+        {
+          "label": "NHS — Sleep apnoea",
+          "url": "https://www.nhs.uk/conditions/sleep-apnoea/"
+        }
+      ]
+    }
+  },
+  "spin3": {
+    "summary": {
+      "fr": "Le Mini-SPIN est la version ultra-courte du Social Phobia Inventory : trois questions sur la peur du jugement, l'évitement social et la gêne ressentie, cotées de 0 à 4. Le total va de 0 à 12 ; un score de 6 ou plus suggère une anxiété sociale. Dépistage très bref, il ne remplace pas une évaluation clinique.",
+      "en": "The Mini-SPIN is the ultra-short version of the Social Phobia Inventory: three questions on fear of judgement, social avoidance and distress, each rated 0 to 4. The total ranges from 0 to 12; a score of 6 or more suggests social anxiety disorder. As a very brief screen, it does not replace a clinical assessment."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Phobie sociale",
+          "url": "https://fr.wikipedia.org/wiki/Phobie_sociale"
+        },
+        {
+          "label": "Ameli — Comprendre les troubles anxieux (phobie sociale)",
+          "url": "https://www.ameli.fr/assure/sante/themes/troubles-anxieux-anxiete/comprendre-troubles-anxieux-anxiete"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Social anxiety disorder",
+          "url": "https://en.wikipedia.org/wiki/Social_anxiety_disorder"
+        },
+        {
+          "label": "NHS — Social anxiety",
+          "url": "https://www.nhs.uk/mental-health/conditions/social-anxiety/"
+        }
+      ]
+    }
+  },
+  "ocir": {
+    "summary": {
+      "fr": "L'OCI-R passe en revue 18 symptômes obsessionnels et compulsifs répartis en six domaines, comme le lavage, la vérification ou l'ordre. Il aide à repérer un TOC et à situer sa sévérité : un total d'au moins 21 (18 pour le distinguer d'autres troubles anxieux) invite à consulter. Ce résultat reste un dépistage : seul un entretien clinique, avec la Y-BOCS, peut confirmer un diagnostic.",
+      "en": "The OCI-R reviews 18 obsessive-compulsive symptoms across six domains, such as washing, checking and ordering. It helps flag OCD and gauge severity: a total of at least 21 (18 to tell it apart from other anxiety disorders) is a reason to seek help. This is screening only; a clinical interview with the Y-BOCS is needed to confirm a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Trouble obsessionnel-compulsif",
+          "url": "https://fr.wikipedia.org/wiki/Trouble_obsessionnel_compulsif"
+        },
+        {
+          "label": "Ameli — Symptômes et diagnostic du TOC",
+          "url": "https://www.ameli.fr/assure/sante/themes/toc/symptomes-diagnostic-evolution"
+        }
+      ],
+      "en": [
+        {
+          "label": "NIMH — Obsessive-compulsive disorder",
+          "url": "https://www.nimh.nih.gov/health/topics/obsessive-compulsive-disorder-ocd"
+        },
+        {
+          "label": "International OCD Foundation — About OCD",
+          "url": "https://iocdf.org/about-ocd/"
+        }
+      ]
+    }
+  },
+  "desii": {
+    "summary": {
+      "fr": "Le DES-II mesure la fréquence de 28 expériences dissociatives : absorption, dépersonnalisation, déréalisation et amnésie. La moyenne des réponses (0 à 100 %) situe le niveau de dissociation ; un score d'au moins 30 est un dépistage positif. Mais un score élevé s'observe aussi dans le TSPT ou le trouble borderline : il faut un entretien structuré (SCID-D), pas un diagnostic immédiat.",
+      "en": "The DES-II measures how often 28 dissociative experiences occur: absorption, depersonalization, derealization and amnesia. The average answer (0–100%) indicates the level of dissociation; a score of at least 30 is a positive screen. High scores also occur in PTSD and borderline disorder, so a structured interview (SCID-D) is needed, not an immediate diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Dissociation (psychologie)",
+          "url": "https://fr.wikipedia.org/wiki/Dissociation_(psychologie)"
+        },
+        {
+          "label": "MSD Manuels — Présentation des troubles dissociatifs",
+          "url": "https://www.msdmanuals.com/fr/accueil/troubles-mentaux/troubles-dissociatifs/pr%C3%A9sentation-des-troubles-dissociatifs"
+        }
+      ],
+      "en": [
+        {
+          "label": "Psychiatry.org — Dissociative disorders",
+          "url": "https://www.psychiatry.org/patients-families/dissociative-disorders/what-are-dissociative-disorders"
+        },
+        {
+          "label": "TraumaDissociation — Dissociative Experiences Scale",
+          "url": "https://traumadissociation.com/des"
+        }
+      ]
+    }
+  },
+  "tas20": {
+    "summary": {
+      "fr": "Le TAS-20 évalue la difficulté à identifier et à décrire ses émotions, ainsi qu'une pensée tournée vers l'extérieur. Sur un total de 20 à 100, jusqu'à 51 évoque l'absence d'alexithymie, 52 à 60 une forme possible, 61 et plus une alexithymie. L'auto-évaluation reste limitée chez les personnes très alexithymiques, qui peuvent mal juger leur vie émotionnelle ; ce n'est pas un diagnostic.",
+      "en": "The TAS-20 assesses difficulty identifying and describing emotions, along with externally oriented thinking. On a 20–100 total, up to 51 suggests no alexithymia, 52–60 a possible case, and 61 or more alexithymia. Self-report has limits in people with high alexithymia, who may misjudge their emotional life; this is not a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Alexithymie",
+          "url": "https://fr.wikipedia.org/wiki/Alexithymie"
+        },
+        {
+          "label": "UCLouvain — Comprendre l'alexithymie",
+          "url": "https://www.uclouvain.be/fr/presse/news/qui-sont-ces-personnes-insensibles-l-uclouvain-decrypte-l-alexithymie"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Alexithymia",
+          "url": "https://en.wikipedia.org/wiki/Alexithymia"
+        },
+        {
+          "label": "Psychology Today — Alexithymia",
+          "url": "https://www.psychologytoday.com/us/basics/alexithymia"
+        }
+      ]
+    }
+  },
+  "cbi": {
+    "summary": {
+      "fr": "Le CBI mesure l'épuisement selon trois sources : personnel, lié au travail et lié à la relation d'aide (ou d'étude). Ses 19 items donnent des moyennes de 0 à 100 par sous-échelle, avec des repères indicatifs allant de faible à très élevé, utiles pour voir d'où vient la fatigue. Le burn-out n'est pas une maladie officielle et n'a pas de seuil diagnostique : ces sous-scores servent à comprendre, pas à conclure.",
+      "en": "The CBI measures exhaustion from three sources: personal, work-related, and client-related (or study-related). Its 19 items give 0–100 averages for each subscale, with illustrative bands from low to very high that show where the fatigue comes from. Burnout is not an official disease and has no validated diagnostic cut-off: these subscores help you understand, not conclude."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "HAS — Repérage et prise en charge du burn-out",
+          "url": "https://www.has-sante.fr/jcms/c_2769318/fr/burnout"
+        },
+        {
+          "label": "Wikipédia — Burn-out",
+          "url": "https://fr.wikipedia.org/wiki/Burn-out"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Occupational burnout",
+          "url": "https://en.wikipedia.org/wiki/Occupational_burnout"
+        },
+        {
+          "label": "APA — Burnout",
+          "url": "https://www.apa.org/topics/burnout"
+        }
+      ]
+    }
+  },
+  "rses": {
+    "summary": {
+      "fr": "La RSES, en 10 items, mesure l'estime de soi globale, c'est-à-dire le jugement que l'on porte sur sa propre valeur. Le total va de 0 à 30 : 0 à 14 correspond à une estime basse, 15 à 25 à une plage usuelle, 26 à 30 à une estime élevée. Il n'existe pas de seuil diagnostique validé, et le score varie avec l'humeur et les circonstances.",
+      "en": "The RSES uses 10 items to measure global self-esteem, the overall judgment people make about their own worth. The total runs from 0 to 30: 0–14 reflects low self-esteem, 15–25 a typical range, and 26–30 high self-esteem. There is no validated diagnostic cut-off, and the score varies with mood and circumstances."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Estime de soi",
+          "url": "https://fr.wikipedia.org/wiki/Estime_de_soi"
+        },
+        {
+          "label": "Université de Sherbrooke — L'estime de soi",
+          "url": "https://www.usherbrooke.ca/communaute-etudiante/sante-et-aide-a-la-personne/psychologie/ressources-thematiques-en-psychologie/estime-de-soi"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Rosenberg self-esteem scale",
+          "url": "https://en.wikipedia.org/wiki/Rosenberg_self-esteem_scale"
+        },
+        {
+          "label": "APA — Self-esteem",
+          "url": "https://www.apa.org/topics/self-esteem"
+        }
+      ]
+    }
+  },
+  "swls": {
+    "summary": {
+      "fr": "La SWLS évalue le jugement global que l'on porte sur sa vie, la dimension cognitive du bien-être subjectif. Cinq items donnent un score de 5 à 35, qui va de très insatisfait à très satisfait ; un résultat inférieur à 20 mérite d'être discuté. Elle mesure la satisfaction perçue, pas la dépression, et ne constitue pas un diagnostic.",
+      "en": "The SWLS assesses the global judgment people make about their life, the cognitive side of subjective wellbeing. Five items produce a score from 5 to 35, ranging from extremely dissatisfied to extremely satisfied; a result below 20 is worth discussing. It measures perceived satisfaction, not depression, and is not a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Satisfaction de vie",
+          "url": "https://fr.wikipedia.org/wiki/Satisfaction_de_vie"
+        },
+        {
+          "label": "Insee — Satisfaction dans la vie et confiance envers les autres",
+          "url": "https://www.insee.fr/fr/statistiques/8612562?sommaire=8612596"
+        }
+      ],
+      "en": [
+        {
+          "label": "Diener — Satisfaction With Life Scale",
+          "url": "https://labs.psychology.illinois.edu/~ediener/SWLS.html"
+        },
+        {
+          "label": "Wikipedia — Life satisfaction",
+          "url": "https://en.wikipedia.org/wiki/Life_satisfaction"
+        }
+      ]
+    }
+  },
+  "ucla3": {
+    "summary": {
+      "fr": "L'UCLA-3 est une version ultra-courte de l'échelle de solitude : trois questions sur le sentiment de manque de compagnie, d'isolement ou d'exclusion. Le total de 3 à 9 situe une solitude faible (3–4), modérée (5–8) ou importante (9). Ce bref dépistage est à lire au regard de ta vie sociale réelle et ne remplace pas une évaluation clinique.",
+      "en": "The UCLA-3 is an ultra-short version of the loneliness scale: three questions about lacking company, feeling isolated or left out. The 3–9 total indicates low (3–4), moderate (5–8) or high (9) loneliness. This brief screen should be read alongside your actual social life and does not replace a clinical assessment."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Solitude",
+          "url": "https://fr.wikipedia.org/wiki/Solitude"
+        },
+        {
+          "label": "Fondation de France — Étude Solitudes",
+          "url": "https://www.fondationdefrance.org/fr/les-solitudes-en-france/etude-solitudes-2026"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — UCLA Loneliness Scale",
+          "url": "https://en.wikipedia.org/wiki/UCLA_Loneliness_Scale"
+        },
+        {
+          "label": "APA — Loneliness",
+          "url": "https://www.apa.org/topics/loneliness"
+        }
+      ]
+    }
+  },
+  "pgsi": {
+    "summary": {
+      "fr": "Le PGSI évalue la gravité d'un problème de jeu au cours des 12 derniers mois, à partir de neuf questions sur le contrôle, les pertes et les conséquences. Le total de 0 à 27 distingue l'absence de problème, un risque faible (1–2), modéré (3–7) et un jeu problématique (8 et plus). Un score élevé justifie une évaluation spécialisée en addictologie, mais ne pose pas un diagnostic.",
+      "en": "The PGSI measures the severity of a gambling problem over the past 12 months, using nine questions about control, losses and consequences. The 0–27 total separates no problem, low risk (1–2), moderate risk (3–7) and problem gambling (8 or more). A high score warrants specialist addiction assessment but does not establish a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Jeu pathologique",
+          "url": "https://fr.wikipedia.org/wiki/Jeu_pathologique"
+        },
+        {
+          "label": "Santé.fr — Les jeux d'argent et de hasard",
+          "url": "https://sante.fr/les-jeux-dargent-et-de-hasard"
+        }
+      ],
+      "en": [
+        {
+          "label": "Gambling Commission — Problem gambling screens",
+          "url": "https://www.gamblingcommission.gov.uk/statistics-and-research/publication/problem-gambling-screens"
+        },
+        {
+          "label": "Wikipedia — Problem gambling",
+          "url": "https://en.wikipedia.org/wiki/Problem_gambling"
+        }
+      ]
+    }
+  },
+  "aces": {
+    "summary": {
+      "fr": "Les ACEs recensent dix catégories d'expériences adverses vécues avant 18 ans, comme la violence, la négligence ou les difficultés familiales. Chaque « oui » vaut un point, de 0 à 10 : plus le score est élevé, plus l'exposition a été importante, sans seuil diagnostique individuel. C'est un indicateur de risque, pas une mesure de ce que tu as vécu ; si ces questions te bouleversent, arrête et parle à un professionnel.",
+      "en": "ACEs list ten categories of adverse experiences before age 18, such as violence, neglect or family difficulties. Each 'yes' scores one point, from 0 to 10: a higher score means greater exposure, with no individual diagnostic cut-off. This is a risk indicator, not a measure of what you lived through; if these questions upset you, stop and talk to a professional."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Santé publique France — Adversités durant l'enfance et santé mentale",
+          "url": "https://www.santepubliquefrance.fr/docs/article/adversites-durant-lenfance-et-sante-mentale-a-lage-adulte"
+        },
+        {
+          "label": "Wikipédia — Maltraitance infantile",
+          "url": "https://fr.wikipedia.org/wiki/Maltraitance_infantile"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Adverse childhood experiences",
+          "url": "https://en.wikipedia.org/wiki/Adverse_childhood_experience"
+        },
+        {
+          "label": "ACEs Aware — Learn about screening",
+          "url": "https://www.acesaware.org/learn-about-screening/"
+        }
+      ]
+    }
+  },
+  "k10": {
+    "summary": {
+      "fr": "Le K10 mesure la détresse psychologique globale, mêlant symptômes anxieux et dépressifs, sur les quatre dernières semaines. Dix items donnent un total de 10 à 50 : 10–19 correspond à un état satisfaisant, 20–24 à une détresse légère, 25–29 modérée et 30–50 sévère. Ce dépistage n'est pas spécifique : un score élevé ne dit pas de quel trouble il s'agit.",
+      "en": "The K10 measures global psychological distress, combining anxiety and depressive symptoms over the past four weeks. Ten items give a total from 10 to 50: 10–19 suggests wellbeing, 20–24 mild distress, 25–29 moderate and 30–50 severe. This screen is non-specific: a high score does not say which disorder is present."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Détresse psychologique",
+          "url": "https://fr.wikipedia.org/wiki/D%C3%A9tresse_psychologique"
+        },
+        {
+          "label": "Santé publique France — Dépression et anxiété",
+          "url": "https://www.santepubliquefrance.fr/sante-mentale/depression-et-anxiete"
+        }
+      ],
+      "en": [
+        {
+          "label": "Comorbidity Guidelines — Kessler Psychological Distress Scale (K10)",
+          "url": "https://comorbidityguidelines.org.au/appendices/appendix-m-kessler-psychological-distress-scale-k10"
+        },
+        {
+          "label": "Wikipedia — Psychological distress",
+          "url": "https://en.wikipedia.org/wiki/Psychological_distress"
+        }
+      ]
+    }
+  },
+  "mspss": {
+    "summary": {
+      "fr": "Ce questionnaire mesure le soutien social perçu : être soutenu par la famille, les amis et une personne importante. Ses 12 items cotés de 1 à 7 donnent un total de 12 à 84 et trois sous-scores. Un score élevé indique un soutien perçu fort ; les repères 12–35, 36–60 et 61–84 situent le niveau, sans seuil clinique validé.",
+      "en": "This questionnaire measures perceived social support: feeling supported by family, friends and a significant other. Its 12 items, rated 1–7, give a total from 12 to 84 and three subscale scores. A higher score means stronger perceived support; the 12–35, 36–60 and 61–84 bands indicate the level, but there is no validated clinical cut-off."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Soutien social",
+          "url": "https://fr.wikipedia.org/wiki/Soutien_social"
+        },
+        {
+          "label": "Échelle de soutien social perçu (MSPSS), version française (PDF)",
+          "url": "https://mentaal.org/fr/pdf/mspss.pdf"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Multidimensional Scale of Perceived Social Support",
+          "url": "https://en.wikipedia.org/wiki/Multidimensional_Scale_of_Perceived_Social_Support"
+        },
+        {
+          "label": "Wikipedia — Social support",
+          "url": "https://en.wikipedia.org/wiki/Social_support"
+        }
+      ]
+    }
+  },
+  "brs": {
+    "summary": {
+      "fr": "L'échelle brève de résilience mesure la capacité à se remettre du stress et des revers. Six items cotés de 1 à 5, dont trois inversés, donnent un score moyen : en dessous de 3, la résilience est jugée faible, entre 3 et 4,30 normale, au-dessus élevée. Ces bandes sont descriptives et ne constituent pas des seuils diagnostiques.",
+      "en": "The Brief Resilience Scale measures the ability to bounce back from stress and setbacks. Six items rated 1–5, three of them reverse-scored, give a mean score: below 3 resilience is considered low, 3 to 4.30 normal, above that high. These bands are descriptive, not diagnostic cut-offs."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Résilience (psychologie)",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9silience_(psychologie)"
+        },
+        {
+          "label": "La mesure de la résilience (HEQCO, PDF)",
+          "url": "https://heqco.ca/wp-content/uploads/2020/03/HEQCO-Formatted_Resilience-f.pdf"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Psychological resilience",
+          "url": "https://en.wikipedia.org/wiki/Psychological_resilience"
+        },
+        {
+          "label": "PsyToolkit — Brief Resilience Scale",
+          "url": "https://www.psytoolkit.org/survey-library/resilience-brs.html"
+        }
+      ]
+    }
+  },
+  "fs": {
+    "summary": {
+      "fr": "L'échelle d'épanouissement résume en 8 items le sentiment de réussite dans les relations, l'estime de soi, le but et l'optimisme. Chaque item est coté de 1 à 7, pour un total de 8 à 56 : plus le score est élevé, plus les ressources psychologiques sont nombreuses. Aucun seuil n'est publié ; il décrit des forces perçues, pas un diagnostic.",
+      "en": "The Flourishing Scale sums up, in 8 items, perceived success in relationships, self-esteem, purpose and optimism. Each item is rated 1–7, giving a total of 8–56: the higher the score, the more psychological resources the person reports. No cut-off is published; the result describes perceived strengths, not a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Bien-être subjectif",
+          "url": "https://fr.wikipedia.org/wiki/Bien-%C3%AAtre_subjectif"
+        },
+        {
+          "label": "Échelle d'épanouissement, version française (PDF)",
+          "url": "https://labs.psychology.illinois.edu/~ediener/Documents/FS_French.pdf"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Flourishing",
+          "url": "https://en.wikipedia.org/wiki/Flourishing"
+        },
+        {
+          "label": "Ed Diener — Flourishing Scale",
+          "url": "https://eddiener.com/flourishing-scale-fs"
+        }
+      ]
+    }
+  },
+  "nss9": {
+    "summary": {
+      "fr": "Version courte du Narcissism Spectrum Scale, ce test compte 9 items cotés de 1 à 5 (score 9–45) et situe la personne sur un spectre de l'échoïsme au narcissisme extrême. L'auteur indique une corrélation d'environ 0,91 avec l'échelle complète, sans publier de seuil chiffré. Le score brut n'a pas de signification clinique : il indique une tendance à discuter avec un professionnel.",
+      "en": "This short form of the Narcissism Spectrum Scale has 9 items rated 1–5 (score 9–45) and roughly places the person on a spectrum from echoism to extreme narcissism. The author reports a correlation of about .91 with the full scale, without publishing a numerical cut-off. The raw score has no clinical meaning: it points to a tendency worth discussing with a professional."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Narcissisme",
+          "url": "https://fr.wikipedia.org/wiki/Narcissisme"
+        },
+        {
+          "label": "Wikipédia — Trouble de la personnalité narcissique",
+          "url": "https://fr.wikipedia.org/wiki/Trouble_de_la_personnalit%C3%A9_narcissique"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Narcissism",
+          "url": "https://en.wikipedia.org/wiki/Narcissism"
+        },
+        {
+          "label": "Dr Craig Malkin — official Narcissism Spectrum Scale test",
+          "url": "https://drcraigmalkin.com/test.html"
+        }
+      ]
+    }
+  },
+  "catq": {
+    "summary": {
+      "fr": "Le CAT-Q mesure les stratégies de masquage autistique : compensation, masquage et assimilation pour paraître « normal » en société. Ses 25 items cotés de 1 à 7 (quatre inversés) donnent un total de 25 à 175 et trois sous-scores ; environ 100 sert de repère, sans seuil officiel. Un score élevé ne diagnostique pas l'autisme, présent aussi chez les non-autistes.",
+      "en": "The CAT-Q measures autistic camouflaging: compensation, masking and assimilation used to appear 'normal' socially. Its 25 items, rated 1–7 with four reverse-scored, give a total of 25–175 and three subscales; about 100 serves as a reference, with no official cut-off. A high score does not diagnose autism, since camouflaging also occurs in non-autistic people."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Autisme",
+          "url": "https://fr.wikipedia.org/wiki/Autisme"
+        },
+        {
+          "label": "Le CAT-Q en français — Embrace Autism",
+          "url": "https://embrace-autism.com/cat-q-fr"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Autistic camouflaging",
+          "url": "https://en.wikipedia.org/wiki/Autistic_camouflaging"
+        },
+        {
+          "label": "The CAT-Q — Embrace Autism",
+          "url": "https://embrace-autism.com/cat-q"
+        }
+      ]
+    }
+  },
+  "iesr": {
+    "summary": {
+      "fr": "L'IES-R mesure la détresse liée à un événement stressant : intrusions, évitement et hypervigilance des sept derniers jours. Ses 22 items cotés de 0 à 4 donnent un total de 0 à 88 ; un score d'au moins 33 évoque un TSPT probable. Version DSM-IV, elle ne couvre pas tous les critères du DSM-5 : un entretien clinique reste nécessaire.",
+      "en": "The IES-R measures distress linked to a stressful event, through intrusion, avoidance and hyperarousal over the past seven days. Its 22 items, rated 0–4, give a total of 0–88; a score of at least 33 suggests probable PTSD. This version is based on DSM-IV and does not cover all DSM-5 criteria: a clinical interview is still needed."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Trouble de stress post-traumatique",
+          "url": "https://fr.wikipedia.org/wiki/Trouble_de_stress_post-traumatique"
+        },
+        {
+          "label": "IES-R, version française (Cn2r, PDF)",
+          "url": "https://cn2r.fr/wp-content/uploads/2025/04/IES-R_Cn2r.pdf"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Impact of Event Scale",
+          "url": "https://en.wikipedia.org/wiki/Impact_of_Event_Scale"
+        },
+        {
+          "label": "U.S. Department of Veterans Affairs — IES-R",
+          "url": "https://www.ptsd.va.gov/professional/assessment/adult-sr/ies-r.asp"
+        }
+      ]
+    }
+  },
+  "audit": {
+    "summary": {
+      "fr": "L'AUDIT est le questionnaire de l'OMS pour repérer une consommation d'alcool à risque ou nocive sur l'année écoulée. Ses 10 items donnent un total de 0 à 40 : 0–7 faible risque, 8–15 risque croissant, 16–19 risque élevé, 20 ou plus dépendance probable. Outil de dépistage, il ne pose pas le diagnostic : un score élevé justifie un entretien.",
+      "en": "The AUDIT is the WHO questionnaire for identifying hazardous or harmful alcohol use over the past year. Its 10 items give a total of 0–40: 0–7 low risk, 8–15 increasing risk, 16–19 higher risk and 20 or more probable dependence. It is a screening tool: a high score warrants an interview, it does not make the diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Alcoolisme",
+          "url": "https://fr.wikipedia.org/wiki/Alcoolisme"
+        },
+        {
+          "label": "AUDIT, questionnaire OMS (PDF, CHU de Besançon)",
+          "url": "https://chu-besancon.fr/fileadmin/user_upload/MEDIATHEQUE/Infos_sante/Addictions/AUDIT.pdf"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Alcohol Use Disorders Identification Test",
+          "url": "https://en.wikipedia.org/wiki/Alcohol_Use_Disorders_Identification_Test"
+        },
+        {
+          "label": "World Health Organization — AUDIT manual",
+          "url": "https://www.who.int/publications/i/item/WHO-MSD-MSB-01.6a"
+        }
+      ]
+    }
+  },
+  "cfq11": {
+    "summary": {
+      "fr": "L'échelle de fatigue de Chalder mesure la fatigue physique et mentale des quatre dernières semaines, comparée à l'état habituel. Onze items se cotent de façon bimodale (0–11, seuil ≥4) ou Likert (0–33). La fatigue a de nombreuses causes — sommeil, dépression, hypothyroïdie, anémie, infection, médicaments, SFC/EM — qu'un score élevé ne distingue pas : ce n'est pas un diagnostic.",
+      "en": "The Chalder Fatigue Scale measures physical and mental fatigue over the past four weeks, compared with the usual state. Eleven items can be scored bimodally (0–11, cut-off ≥4) or on a Likert scale (0–33). Fatigue has many causes — sleep, depression, hypothyroidism, anaemia, infection, medication, CFS/ME — and a high score cannot tell them apart: it is not a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Syndrome de fatigue chronique",
+          "url": "https://fr.wikipedia.org/wiki/Syndrome_de_fatigue_chronique"
+        },
+        {
+          "label": "Échelle de fatigue de Chalder (PDF)",
+          "url": "https://fmcaction.org/ressources/sommeil/echelle-de-fatigue-chalder.pdf"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Chronic fatigue syndrome",
+          "url": "https://en.wikipedia.org/wiki/Chronic_fatigue_syndrome"
+        },
+        {
+          "label": "NICE guideline NG206 — ME/CFS",
+          "url": "https://www.nice.org.uk/guidance/ng206"
+        }
+      ]
+    }
+  },
+  "cpq": {
+    "summary": {
+      "fr": "Le CPQ mesure le perfectionnisme clinique : efforts extrêmes vers des standards élevés, autodévaluation après un échec et évitement des situations d'échec. Ses 12 items cotés de 1 à 4 (deux inversés) donnent 12 à 48 ; un seuil de 30 sert de repère de recherche. Viser l'excellence n'est pas un trouble : ce qui compte est la souffrance et l'évitement.",
+      "en": "The CPQ measures clinical perfectionism: extreme effort to meet high standards, self-criticism after failure and avoidance of failure situations. Its 12 items, rated 1–4 (two reverse-scored), give a total of 12–48; a cut-off of 30 serves as a research benchmark. Striving for excellence is not a disorder: what matters is the distress and avoidance it causes."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Perfectionnisme",
+          "url": "https://fr.wikipedia.org/wiki/Perfectionnisme"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Perfectionism (psychology)",
+          "url": "https://en.wikipedia.org/wiki/Perfectionism_(psychology)"
+        },
+        {
+          "label": "PsyTests — Clinical Perfectionism Questionnaire (CPQ)",
+          "url": "https://psytests.org/trait/cpqen-bl.html"
+        }
+      ]
+    }
+  },
+  "dar5": {
+    "summary": {
+      "fr": "Le DAR-5 mesure la colère des quatre dernières semaines : fréquence, intensité, durée, envie d'agresser et effet sur les relations. Les 5 réponses cotées de 1 à 5 donnent 5 à 25 ; au-delà de 12, une prise en charge peut se discuter. Il décrit une colère ressentie, pas un trouble ni un danger, et le seuil varie selon les populations.",
+      "en": "The DAR-5 measures anger over the past four weeks: frequency, intensity, duration, urge to lash out and impact on relationships. The 5 answers, rated 1–5, are summed for a score of 5–25; above 12, anger may warrant clinical attention. This score describes felt anger, not a disorder or a danger, and the cut-off varies across populations."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Colère",
+          "url": "https://fr.wikipedia.org/wiki/Col%C3%A8re"
+        },
+        {
+          "label": "Test de colère DAR-5 — Sessio",
+          "url": "https://sessio.health/fr/tests/test-de-colere"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Anger",
+          "url": "https://en.wikipedia.org/wiki/Anger"
+        },
+        {
+          "label": "NovoPsych — DAR-5",
+          "url": "https://novopsych.com/assessments/trauma/dar-5"
+        }
+      ]
+    }
+  },
+  "ftnd": {
+    "summary": {
+      "fr": "Ce court questionnaire mesure la dépendance physique à la nicotine chez les fumeurs quotidiens : consommation, besoin de fumer au réveil, difficulté à s'abstenir. Le total, de 0 à 10, est un indice de dépendance, pas un diagnostic, et ne prédit pas à lui seul l'arrêt. Il ne concerne ni les fumeurs occasionnels ni les anciens fumeurs.",
+      "en": "This short questionnaire measures physical nicotine dependence in daily smokers: amount smoked, needing to smoke soon after waking, and difficulty refraining. The total, from 0 to 10, is an index of dependence, not a diagnosis, and does not by itself predict quitting. It does not apply to occasional or former smokers."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Test de Fagerström",
+          "url": "https://fr.wikipedia.org/wiki/Test_de_Fagerstr%C3%B6m"
+        },
+        {
+          "label": "Tabac Info Service — aide à l'arrêt du tabac",
+          "url": "https://www.tabac-info-service.fr/"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Fagerström Test for Nicotine Dependence",
+          "url": "https://en.wikipedia.org/wiki/Fagerstr%C3%B6m_test"
+        },
+        {
+          "label": "NHS — Quit smoking",
+          "url": "https://www.nhs.uk/live-well/quit-smoking/"
+        }
+      ]
+    }
+  },
+  "igds9sf": {
+    "summary": {
+      "fr": "Ce questionnaire de 9 items reprend les critères du trouble du jeu vidéo sur les 12 derniers mois. On additionne les réponses (9 à 45) ; plusieurs seuils (21, 32, 36) coexistent selon les populations. Un score élevé évoque une possible perte de contrôle, pas un diagnostic : ce sont les conséquences et l'incapacité à arrêter qui comptent, pas le temps de jeu.",
+      "en": "This 9-item questionnaire covers the criteria for Internet gaming disorder over the past 12 months. Sum the answers (9–45); several cut-offs (21, 32, 36) are used depending on the population. A high score suggests possible loss of control, not a diagnosis: consequences and inability to stop matter more than time spent gaming."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Dépendance au jeu vidéo",
+          "url": "https://fr.wikipedia.org/wiki/Addiction_aux_jeux_vid%C3%A9o"
+        },
+        {
+          "label": "ameli.fr — Addiction comportementale (jeux, écrans)",
+          "url": "https://www.ameli.fr/assure/sante/themes/addictions/addictions-comportementales"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Gaming disorder",
+          "url": "https://en.wikipedia.org/wiki/Gaming_disorder"
+        },
+        {
+          "label": "WHO — Gaming disorder (questions and answers)",
+          "url": "https://www.who.int/news-room/questions-and-answers/item/gaming-disorder"
+        }
+      ]
+    }
+  },
+  "pdsssr": {
+    "summary": {
+      "fr": "Ce questionnaire de 7 items mesure la sévérité du trouble panique sur les 7 derniers jours : crises, anxiété d'anticipation, évitement, retentissement sur la vie quotidienne. Chaque réponse vaut 0 à 4 ; total de 0 à 28, indice = total ÷ 7. Sans seuil validé pour cette version auto-administrée, un score élevé ne remplace pas un entretien ni ne pose de diagnostic.",
+      "en": "This 7-item questionnaire rates panic disorder severity over the past 7 days: attacks, anticipatory anxiety, avoidance and impact on daily life. Each answer scores 0–4; the total ranges from 0 to 28 (index = total ÷ 7). With no validated cut-off for this self-report version, a high score does not replace an interview or establish a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Trouble panique",
+          "url": "https://fr.wikipedia.org/wiki/Trouble_panique"
+        },
+        {
+          "label": "ameli.fr — Trouble panique",
+          "url": "https://www.ameli.fr/assure/sante/themes/trouble-panique"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Panic disorder",
+          "url": "https://en.wikipedia.org/wiki/Panic_disorder"
+        },
+        {
+          "label": "NIMH — Panic Disorder: What You Need to Know",
+          "url": "https://www.nimh.nih.gov/health/publications/panic-disorder-when-fear-overwhelms"
+        }
+      ]
+    }
+  },
+  "scs": {
+    "summary": {
+      "fr": "Cette échelle de 10 items mesure la compulsivité sexuelle : pensées et comportements sexuels envahissants, difficulté à les contrôler et retentissement quotidien. On additionne les réponses (10 à 40) ; seuil publié : 24 (moyenne = total ÷ 10). Un score élevé ne signe pas un trouble — le désir seul n'en est pas un — et le test ne s'adresse pas aux mineurs.",
+      "en": "This 10-item scale measures sexual compulsivity: intrusive sexual thoughts and behaviours, difficulty controlling them and impact on daily life. Sum the answers (10–40); the published cut-off is 24 (mean = total ÷ 10). A high score does not establish a disorder—desire alone is not one—and the questionnaire is not intended for minors."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Hypersexualité",
+          "url": "https://fr.wikipedia.org/wiki/Hypersexualit%C3%A9"
+        },
+        {
+          "label": "ameli.fr — Addiction comportementale (dont l'addiction sexuelle)",
+          "url": "https://www.ameli.fr/assure/sante/themes/addictions/addictions-comportementales"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Sexual addiction (compulsive sexual behaviour)",
+          "url": "https://en.wikipedia.org/wiki/Sexual_compulsivity"
+        },
+        {
+          "label": "Wikipedia — Hypersexuality",
+          "url": "https://en.wikipedia.org/wiki/Hypersexuality"
+        }
+      ]
+    }
+  },
+  "shai": {
+    "summary": {
+      "fr": "Ce questionnaire de 18 items évalue l'anxiété liée à la santé : inquiétudes, conscience des sensations corporelles, peur d'une maladie grave et conséquences imaginées. Chaque item vaut 0 à 3 (total 0–54), avec deux sous-échelles : inquiétude et conséquences négatives. Les seuils varient beaucoup selon les populations ; ce score ne pose pas de diagnostic et ne dit pas si une maladie est présente.",
+      "en": "This 18-item questionnaire assesses health anxiety: worries, awareness of bodily sensations, fear of serious illness and imagined consequences. Each item scores 0–3 (total 0–54), with two subscales: worry and negative consequences. Published cut-offs vary widely across populations; this score is not a diagnosis and does not tell whether an illness is actually present."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Hypocondrie",
+          "url": "https://fr.wikipedia.org/wiki/Hypocondrie"
+        },
+        {
+          "label": "Wikipédia — Somatisation",
+          "url": "https://fr.wikipedia.org/wiki/Somatisation"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Health anxiety (hypochondria)",
+          "url": "https://en.wikipedia.org/wiki/Health_anxiety"
+        },
+        {
+          "label": "NHS — Health anxiety",
+          "url": "https://www.nhs.uk/mental-health/conditions/health-anxiety/"
+        }
+      ]
+    }
+  },
+  "bfi10": {
+    "summary": {
+      "fr": "Le BFI-10 mesure en 10 items les cinq grands traits de personnalité : extraversion, agréabilité, conscienciosité, stabilité émotionnelle et ouverture. Chaque trait est la moyenne de 2 items notés de 1 à 5 (certains inversés) ; le score affiché porte sur le neuroticisme, les cinq traits étant détaillés dans le résultat. Avec 2 items par trait, c'est un aperçu, pas un profil fiable, sans seuil clinique.",
+      "en": "The BFI-10 measures the Big Five personality traits in 10 items: extraversion, agreeableness, conscientiousness, emotional stability and openness. Each trait is the mean of 2 items rated 1–5 (some reversed); the displayed score is neuroticism, with all five traits detailed in the result. With 2 items per trait, it gives an overview, not a reliable profile, without a clinical cut-off."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Modèle des Big Five (psychologie)",
+          "url": "https://fr.wikipedia.org/wiki/Big_Five_(psychologie)"
+        },
+        {
+          "label": "Wikipédia — Personnalité",
+          "url": "https://fr.wikipedia.org/wiki/Personnalit%C3%A9"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Big Five personality traits",
+          "url": "https://en.wikipedia.org/wiki/Big_Five_personality_traits"
+        },
+        {
+          "label": "Psychology Today — Big 5 Personality Traits",
+          "url": "https://www.psychologytoday.com/us/basics/big-5-personality-traits"
+        }
+      ]
+    }
+  },
+  "bpi": {
+    "summary": {
+      "fr": "Le Brief Pain Inventory est une mesure de référence de la douleur (IMMPACT, British Pain Society, IASP). Cette fiche ne reproduit aucun item protégé par copyright et ne donne aucun score : elle renvoie au formulaire officiel, où sévérité (1–4 légère, 5–6 modérée, 7–10 sévère) et interférence (moyenne sous 2 légère, 2–5 modérée, au-delà de 5 sévère) sont cotées. Une douleur persistante doit toujours être évaluée par un médecin.",
+      "en": "The Brief Pain Inventory is a reference pain measure (IMMPACT, British Pain Society, IASP). This page reproduces no copyrighted items and gives no score: it points to the official form, where severity (1–4 mild, 5–6 moderate, 7–10 severe) and interference (mean below 2 mild, 2–5 moderate, above 5 severe) are rated. Persistent pain should always be assessed by a doctor."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Douleur",
+          "url": "https://fr.wikipedia.org/wiki/Douleur"
+        },
+        {
+          "label": "Inserm — Dossier Douleur",
+          "url": "https://www.inserm.fr/dossier/douleur/"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Pain scale",
+          "url": "https://en.wikipedia.org/wiki/Pain_scale"
+        },
+        {
+          "label": "Wikipedia — Pain",
+          "url": "https://en.wikipedia.org/wiki/Pain"
+        }
+      ]
+    }
+  },
+  "cuditr": {
+    "summary": {
+      "fr": "Le CUDIT-R est un questionnaire de 8 items sur la consommation de cannabis des 6 derniers mois : usage, problèmes, dépendance et aspects psychologiques. On additionne les réponses (0 à 32) ; seuils officiels : 8 pour un usage dangereux, 12 pour un possible trouble lié au cannabis. Un score élevé est un signal, pas un diagnostic : fréquence et perte de contrôle comptent plus que la quantité.",
+      "en": "The CUDIT-R is an 8-item questionnaire on cannabis use over the past 6 months: consumption, problems, dependence and psychological features. Sum the answers (0–32); official cut-offs are 8 for hazardous use and 12 for possible cannabis use disorder. A high score is a signal, not a diagnosis: frequency and loss of control matter more than quantity."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Cannabis",
+          "url": "https://fr.wikipedia.org/wiki/Cannabis"
+        },
+        {
+          "label": "Drogues Info Service — information et aide",
+          "url": "https://www.drogues-info-service.fr/"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Cannabis use disorder",
+          "url": "https://en.wikipedia.org/wiki/Cannabis_use_disorder"
+        },
+        {
+          "label": "NIDA — Cannabis (Marijuana) DrugFacts",
+          "url": "https://nida.nih.gov/publications/drugfacts/cannabis-marijuana"
+        }
+      ]
+    }
+  },
+  "eq10": {
+    "summary": {
+      "fr": "L'EQ-10, version courte officielle de l'Empathy Quotient, mesure l'empathie déclarée : capacité à lire les émotions d'autrui et à y répondre. Chaque réponse est cotée de 0 à 2 (total 0–20) ; aucun seuil validé pour cette version, à ne pas comparer à celui de l'EQ-40. Ce score reflète votre perception de vous-même, pas un diagnostic : un score bas ne signifie pas l'autisme.",
+      "en": "EQ-10, the official short form of the Empathy Quotient, measures self-reported empathy: the ability to read others' emotions and respond to them. Each answer scores 0–2 (total 0–20); no validated cut-off for this version, not to be compared with the EQ-40 cut-off. The score reflects your self-perception, not a diagnosis: a low score does not mean autism."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Empathie",
+          "url": "https://fr.wikipedia.org/wiki/Empathie"
+        },
+        {
+          "label": "Wikipédia — Théorie de l'esprit",
+          "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_de_l%27esprit"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Empathy quotient",
+          "url": "https://en.wikipedia.org/wiki/Empathy_quotient"
+        },
+        {
+          "label": "Wikipedia — Empathy",
+          "url": "https://en.wikipedia.org/wiki/Empathy"
+        }
+      ]
+    }
+  },
+  "mlq": {
+    "summary": {
+      "fr": "Le MLQ mesure le sens de la vie sur deux dimensions : présence de sens et recherche active. Chaque item est coté de 1 à 7 ; deux scores séparés de 5 à 35 en résultent, à ne pas additionner, sans seuil clinique (moyennes ≈23,5 et ≈23,1). C'est un ressenti subjectif, pas un diagnostic : présence basse et recherche élevée sont fréquentes en période de transition ou de dépression.",
+      "en": "The MLQ measures meaning in life along two dimensions: presence of meaning and active search for it. Each item is rated 1–7; two separate scores from 5 to 35 result, not to be added, with no clinical cut-off (means ≈23.5 and ≈23.1). It is a subjective feeling, not a diagnosis: low presence and high search are common during transitions or depression."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Sens de la vie",
+          "url": "https://fr.wikipedia.org/wiki/Sens_de_la_vie"
+        },
+        {
+          "label": "Wikipédia — Logothérapie",
+          "url": "https://fr.wikipedia.org/wiki/Logoth%C3%A9rapie"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Meaning of life",
+          "url": "https://en.wikipedia.org/wiki/Meaning_of_life"
+        },
+        {
+          "label": "University of Pennsylvania — Meaning in Life Questionnaire (Positive Psychology Center)",
+          "url": "https://ppc.sas.upenn.edu/resources/questionnaires-researchers/meaning-life-questionnaire"
+        }
+      ]
+    }
+  },
+  "panas": {
+    "summary": {
+      "fr": "Le PANAS mesure deux dimensions indépendantes de l'humeur : l'affect positif (énergie, enthousiasme, éveil) et l'affect négatif (détresse, irritabilité, nervosité). Chaque sous-échelle se lit séparément, sans score total ni seuil diagnostique, et se compare à des normes indicatives. C'est un outil d'information, pas un diagnostic : un affect positif bas n'est pas une dépression, ni un affect négatif élevé une anxiété.",
+      "en": "The PANAS measures two independent mood dimensions: positive affect (energy, enthusiasm, alertness) and negative affect (distress, irritability, nervousness). Each subscale is read separately, with no total score or diagnostic threshold, and can be compared with indicative norms. It is an information tool, not a diagnosis: low positive affect is not depression, nor is high negative affect anxiety."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Affect (psychologie) — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Affect"
+        },
+        {
+          "label": "L'échelle PANAS abrégée en langue française — Em-consulte",
+          "url": "https://www.em-consulte.com/article/1661186/l-echelle-positive-and-negative-affect-schedule-ab"
+        }
+      ],
+      "en": [
+        {
+          "label": "Positive and Negative Affect Schedule — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Positive_and_Negative_Affect_Schedule"
+        },
+        {
+          "label": "Watson, Clark & Tellegen (1988): original PANAS validation — PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/3397865/"
+        }
+      ]
+    }
+  },
+  "pg13": {
+    "summary": {
+      "fr": "Le PG-13 et sa version révisée PG-13-R repèrent les symptômes d'un deuil prolongé : perte, désir intense ou préoccupation persistante pour le défunt, symptômes marqués, retentissement fonctionnel. Le score s'interprète avec des repères de seuil (≥30 pour le PG-13-R) et le délai depuis le décès prévu par la CIM-11 ou le DSM-5-TR. Atteindre un seuil ne pose pas un diagnostic : un entretien clinique reste nécessaire.",
+      "en": "The PG-13 and its revised version PG-13-R screen for symptoms of prolonged grief: loss, intense longing or persistent preoccupation with the deceased, marked symptoms and functional impairment. Scores are read against cut-offs (≥30 for the PG-13-R) together with the timing since the death specified by ICD-11 or DSM-5-TR. Reaching a cut-off is not a diagnosis: a clinical interview remains necessary."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Deuil — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Deuil"
+        },
+        {
+          "label": "Le trouble de deuil prolongé — Cn2r (Centre national de ressources et de résilience)",
+          "url": "https://cn2r.fr/je-suis-chercheur/dossiers-scientifiques/le-trouble-de-deuil-prolonge/"
+        }
+      ],
+      "en": [
+        {
+          "label": "Prolonged grief disorder — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Prolonged_grief_disorder"
+        },
+        {
+          "label": "Prigerson et al. (2021): PG-13-R and DSM-5-TR — PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7801836/"
+        }
+      ]
+    }
+  },
+  "sassv": {
+    "summary": {
+      "fr": "Le SAS-SV est la version courte (10 items) de l'échelle de dépendance au smartphone : il explore la difficulté à s'en passer, la vérification compulsive et les conséquences au quotidien. Le total, coté de 1 à 6 par item, se lit par rapport à des seuils indicatifs (≥31 chez les hommes, ≥33 chez les femmes) issus d'adolescents coréens. Il mesure une dépendance ressentie, pas le temps d'écran, et n'est pas un diagnostic.",
+      "en": "The SAS-SV is the 10-item short form of the smartphone addiction scale: it assesses difficulty doing without the phone, compulsive checking and everyday consequences. The total (each item rated 1–6) is read against indicative cut-offs (≥31 for men, ≥33 for women) derived from Korean adolescents. It measures felt dependence, not screen time, and is not a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Dépendance au smartphone — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/D%C3%A9pendance_au_smartphone"
+        },
+        {
+          "label": "Nomophobie — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Nomophobie"
+        }
+      ],
+      "en": [
+        {
+          "label": "Problematic smartphone use — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Problematic_smartphone_use"
+        },
+        {
+          "label": "Kwon et al. (2013): SAS-SV validation — PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/24391787/"
+        }
+      ]
+    }
+  },
+  "suppsp": {
+    "summary": {
+      "fr": "Le SUPPS-P est la version courte du UPPS-P, qui décompose l'impulsivité en cinq dimensions : urgence négative, urgence positive, manque de préméditation, manque de persévérance et recherche de sensations. Chaque sous-échelle de 4 items se note séparément et se compare à des moyennes de référence ; il n'existe ni score total validé ni seuil diagnostique. C'est une lecture dimensionnelle, pas un diagnostic, et la recherche de sensations n'est pas en soi un problème.",
+      "en": "The SUPPS-P is the short form of the UPPS-P, which breaks impulsivity into five dimensions: negative urgency, positive urgency, lack of premeditation, lack of perseverance and sensation seeking. Each 4-item subscale is scored separately and compared with reference means; there is no validated total score or diagnostic cut-off. Interpretation is dimensional, not diagnostic, and sensation seeking is not a problem in itself."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Impulsivité — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Impulsivit%C3%A9"
+        },
+        {
+          "label": "Prise de risque — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Prise_de_risque"
+        }
+      ],
+      "en": [
+        {
+          "label": "Impulsivity — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Impulsivity"
+        },
+        {
+          "label": "UPPS-P — International Society for Research on Impulsivity",
+          "url": "https://www.impulsivity.org/measurement/upps-p"
+        }
+      ]
+    }
+  },
+  "crt": {
+    "summary": {
+      "fr": "Le CRT (Frederick, 2005) évalue la tendance à remettre en question une réponse intuitive en trois problèmes dont la réponse spontanée est fausse. Le score va de 0 à 3 ; un score élevé suggère une pensée plus réfléchie. Très court, il est sensible à la familiarité (beaucoup de personnes connaissent déjà les réponses) et comporte une part de numératie : ce n'est ni un test de QI ni un diagnostic.",
+      "en": "The CRT (Frederick, 2005) assesses the tendency to question an intuitive answer through three problems whose spontaneous response is wrong. Scores range from 0 to 3; a higher score suggests more reflective thinking. Very short, it is sensitive to familiarity (many people already know the answers) and involves numeracy: it is neither an IQ test nor a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Test de réflexion cognitive — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Test_de_r%C3%A9flexion_cognitive"
+        }
+      ],
+      "en": [
+        {
+          "label": "Cognitive reflection test — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Cognitive_reflection_test"
+        },
+        {
+          "label": "Dual process theory — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Dual_process_theory"
+        }
+      ]
+    }
+  },
+  "eq40": {
+    "summary": {
+      "fr": "L'EQ-40 mesure l'empathie par auto-évaluation sur 40 items cotés (total de 0 à 80), répartis entre accord et désaccord avec des affirmations sur la compréhension et la sensibilité aux émotions d'autrui. Les auteurs proposent des repères comme un seuil ≤30 ou un score ≥62 pour une empathie très élevée. Ce n'est pas un test de dépistage : un score bas ne constitue pas un diagnostic.",
+      "en": "The EQ-40 is a 40-item self-report measure of empathy (total 0–80), with items keyed to agreement or disagreement about understanding and being attuned to others' emotions. The authors suggest reference points such as a ≤30 cut-off or ≥62 for very high empathy. It is not a screening test: a low score is not a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Empathie — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Empathie"
+        },
+        {
+          "label": "Théorie de l'esprit — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_de_l%27esprit"
+        }
+      ],
+      "en": [
+        {
+          "label": "Empathy quotient — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Empathy_quotient"
+        },
+        {
+          "label": "Empathy Quotient for adults — Autism Research Centre, Cambridge",
+          "url": "https://www.autismresearchcentre.com/tests/empathy-quotient-eq-for-adults/"
+        }
+      ]
+    }
+  },
+  "eqi2": {
+    "summary": {
+      "fr": "L'EQ-i 2.0 est un inventaire d'intelligence émotionnelle utilisé en entreprise et en coaching : 133 items cotés de 1 à 5, regroupés en cinq composites (perception de soi, expression de soi, relations interpersonnelles, prise de décision, gestion du stress). Il produit un score global (moyenne 100, écart-type 15) et des scores par sous-échelle, mais sa passation et sa cotation sont réservées à des professionnels certifiés. Ce n'est pas un test clinique ni un diagnostic.",
+      "en": "The EQ-i 2.0 is an emotional intelligence inventory used in business and coaching: 133 items rated 1–5, grouped into five composites (self-perception, self-expression, interpersonal relationships, decision making, stress management). It yields a global score (mean 100, SD 15) and subscale scores, but administration and scoring require certified professionals. It is not a clinical test or a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Intelligence émotionnelle — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Intelligence_%C3%A9motionnelle"
+        },
+        {
+          "label": "EQ-i 2.0 — annexe technique en français (Multi-Health Systems)",
+          "url": "https://cdn.mhs.com/mhsdocs/EQi20Manual/FRC/print/ref/p_a11.html"
+        }
+      ],
+      "en": [
+        {
+          "label": "Emotional intelligence — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Emotional_intelligence"
+        },
+        {
+          "label": "EQ-i 2.0 — Multi-Health Systems (publisher)",
+          "url": "https://mhs.com/eq-i-2-0/"
+        }
+      ]
+    }
+  },
+  "msceit": {
+    "summary": {
+      "fr": "Le MSCEIT mesure l'intelligence émotionnelle comme une aptitude, à travers quatre branches : percevoir, utiliser, comprendre et gérer les émotions. Contrairement aux questionnaires d'auto-évaluation, il comporte de vraies bonnes réponses et donne des scores standardisés (moyenne 100, écart-type 15) et des scores par branche. Ce n'est pas un auto-test : administration et cotation sont propriétaires et réservées à des professionnels formés, et il ne s'agit pas d'un diagnostic.",
+      "en": "The MSCEIT measures emotional intelligence as an ability across four branches: perceiving, using, understanding and managing emotions. Unlike self-report questionnaires, it has genuinely correct answers and yields standardised scores (mean 100, SD 15) plus branch scores. It is not a self-test: administration and scoring are proprietary and restricted to trained professionals, and it is not a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Intelligence émotionnelle — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Intelligence_%C3%A9motionnelle"
+        },
+        {
+          "label": "Le MSCEIT : résumé pour les décideurs (PDF, Conference Board du Canada)",
+          "url": "https://www.signal49.ca/wp-content/uploads/2022/10/24787_sum-execs_msceit_fr.pdf"
+        }
+      ],
+      "en": [
+        {
+          "label": "Mayer–Salovey–Caruso Emotional Intelligence Test — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mayer%E2%80%93Salovey%E2%80%93Caruso_Emotional_Intelligence_Test"
+        },
+        {
+          "label": "MSCEIT — Mapi Research Trust",
+          "url": "https://eprovide.mapi-trust.org/instruments/mayer-salovey-caruso-emotional-intelligence-test"
+        }
+      ]
+    }
+  },
+  "raven": {
+    "summary": {
+      "fr": "Les Matrices progressives de Raven évaluent l'intelligence fluide et le facteur g de façon non verbale : il s'agit de compléter une grille visuelle en choisissant le motif manquant. Le score (1/0 par item) se convertit en QI ou en centile selon l'âge ; les matrices corrèlent fortement avec g sans donner à elles seules un QI complet. Cette fiche ne propose ni items ni score : un résultat en ligne n'est pas un QI officiel ni un diagnostic.",
+      "en": "Raven's Progressive Matrices assess fluid intelligence and the g factor non-verbally: the task is to complete a visual grid by choosing the missing pattern. The score (1/0 per item) converts to an age-normed IQ or percentile; the matrices correlate strongly with g but do not alone give a full IQ. This sheet offers neither items nor score: an online result is not an official IQ or a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Matrices progressives de Raven — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Matrices_progressives_de_Raven"
+        },
+        {
+          "label": "Facteur g — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Facteur_g"
+        }
+      ],
+      "en": [
+        {
+          "label": "Raven's Progressive Matrices — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Raven%27s_Progressive_Matrices"
+        },
+        {
+          "label": "Fluid and crystallized intelligence — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Fluid_and_crystallized_intelligence"
+        }
+      ]
+    }
+  },
+  "teiquesf": {
+    "summary": {
+      "fr": "Le TEIQue-SF est la version courte (30 items) du questionnaire d'intelligence émotionnelle trait de Petrides, qui mesure la perception que l'on a de ses propres compétences émotionnelles. Chaque item est coté de 1 à 7, certains inversés, et le score global est la moyenne des 30 items ; la version courte ne donnerait qu'un score global fiable. C'est une auto-perception, pas une aptitude objective : ce n'est pas un diagnostic et ce score ne se confond pas avec un test d'aptitude comme le MSCEIT.",
+      "en": "The TEIQue-SF is the 30-item short form of Petrides' Trait Emotional Intelligence Questionnaire, measuring how people perceive their own emotional abilities. Items are rated 1–7, with some reversed, and the global score is the mean of the 30 items; the short form is described as reliably yielding only this global score. It reflects self-perception, not objective ability: it is not a diagnosis and should not be confused with an ability test such as the MSCEIT."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Intelligence émotionnelle — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Intelligence_%C3%A9motionnelle"
+        }
+      ],
+      "en": [
+        {
+          "label": "Trait emotional intelligence — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Trait_emotional_intelligence"
+        },
+        {
+          "label": "TEIQue — London Psychometric Laboratory (psychometriclab.com)",
+          "url": "https://psychometriclab.com/"
+        }
+      ]
+    }
+  },
+  "wleis": {
+    "summary": {
+      "fr": "Le WLEIS évalue l'intelligence émotionnelle au travail en quatre dimensions : percevoir ses émotions et celles des autres, les utiliser et les réguler. Chaque dimension est cotée de 4 à 20, et le score affiché est la moyenne des 16 items (1 à 5). Sans seuil clinique, ce test mesure une auto-perception, pas une aptitude : ce n'est pas un diagnostic.",
+      "en": "The WLEIS assesses emotional intelligence at work across four dimensions: perceiving one's own and others' emotions, using emotions and regulating them. Each dimension is scored from 4 to 20, and the displayed score is the mean of the 16 items (1 to 5). With no clinical cut-off, it measures self-perception rather than ability: it is not a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Intelligence émotionnelle — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Intelligence_%C3%A9motionnelle"
+        },
+        {
+          "label": "Régulation émotionnelle — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9gulation_%C3%A9motionnelle"
+        }
+      ],
+      "en": [
+        {
+          "label": "Emotional intelligence — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Emotional_intelligence"
+        },
+        {
+          "label": "Emotional Intelligence — Psychology Today",
+          "url": "https://www.psychologytoday.com/us/basics/emotional-intelligence"
+        }
+      ]
+    }
+  },
+  "bpaq": {
+    "summary": {
+      "fr": "Le BPAQ évalue les tendances agressives selon quatre dimensions : agression physique, agression verbale, colère et hostilité. Le score total va de 29 à 145 et s'interprète par comparaison à des normes d'âge et de sexe, sans seuil diagnostique. Il décrit des tendances, pas un danger ni un diagnostic.",
+      "en": "The BPAQ assesses aggressive tendencies along four dimensions: physical aggression, verbal aggression, anger and hostility. The total score ranges from 29 to 145 and is interpreted against age and sex norms, with no diagnostic cut-off. It describes tendencies, not danger, and is not a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Agressivité — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Agressivit%C3%A9"
+        },
+        {
+          "label": "Colère — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Col%C3%A8re"
+        }
+      ],
+      "en": [
+        {
+          "label": "Aggression — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Aggression"
+        },
+        {
+          "label": "Anger — American Psychological Association",
+          "url": "https://www.apa.org/topics/anger"
+        }
+      ]
+    }
+  },
+  "bsq8": {
+    "summary": {
+      "fr": "Le BSQ-8C mesure la préoccupation concernant sa silhouette sur les quatre dernières semaines : peur de grossir, comparaison, gêne sociale. Le total va de 8 à 48 et se lit avec des repères indicatifs (faible, léger, modéré, marqué), non officiels et variables selon les cultures. Une préoccupation pour la silhouette n'est pas un trouble alimentaire : ce n'est pas un diagnostic.",
+      "en": "The BSQ-8C measures concern about body shape over the past four weeks: fear of gaining weight, comparison and social self-consciousness. The total ranges from 8 to 48 and is read with indicative bands (low, mild, moderate, marked) that are not official and vary across cultures. Concern about body shape is not an eating disorder: this is not a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Image corporelle — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Image_corporelle"
+        },
+        {
+          "label": "Anorexie mentale : prise en charge — Haute Autorité de Santé",
+          "url": "https://www.has-sante.fr/jcms/c_985715/fr/boulimie-et-anorexie-mentale"
+        }
+      ],
+      "en": [
+        {
+          "label": "Body image — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Body_image"
+        },
+        {
+          "label": "Body Image — Psychology Today",
+          "url": "https://www.psychologytoday.com/us/basics/body-image"
+        }
+      ]
+    }
+  },
+  "cds": {
+    "summary": {
+      "fr": "La Cambridge Depersonalisation Scale évalue la dépersonnalisation et la déréalisation : se sentir détaché de soi ou du monde. Ses 29 items cotent fréquence et durée des symptômes sur six mois ; un score ≥ 70 est associé au trouble. Cette fiche ne donne ni items ni score et ne pose pas de diagnostic : un score élevé se discute avec un professionnel.",
+      "en": "The Cambridge Depersonalisation Scale assesses depersonalisation and derealisation: feeling detached from oneself, one's body or the world. Its 29 items rate the frequency and duration of symptoms over six months; a score ≥ 70 is associated with the disorder. This information sheet gives no items and no score and is not a diagnosis: a high score should be discussed with a professional."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Dépersonnalisation — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/D%C3%A9personnalisation"
+        },
+        {
+          "label": "Déréalisation — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/D%C3%A9r%C3%A9alisation"
+        }
+      ],
+      "en": [
+        {
+          "label": "Depersonalization — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Depersonalization"
+        },
+        {
+          "label": "Depersonalization/Derealization Disorder — Psychology Today",
+          "url": "https://www.psychologytoday.com/us/conditions/depersonalization-derealization-disorder"
+        }
+      ]
+    }
+  },
+  "csi4": {
+    "summary": {
+      "fr": "Le CSI-4, version courte du Couples Satisfaction Index, mesure la satisfaction ressentie dans votre couple actuel en quatre questions. Les réponses s'additionnent de 0 à 21 : un score inférieur à 13,5 signale une détresse relationnelle selon les auteurs. C'est votre ressenti, pas une mesure objective de la relation ni un diagnostic ; un conflit ou une mauvaise passe peut le faire baisser.",
+      "en": "The CSI-4, a short version of the Couples Satisfaction Index, measures how satisfied you feel in your current relationship with four questions. Answers are summed from 0 to 21: a score below 13.5 indicates relationship distress according to the authors. This reflects your own experience, not objective relationship quality or a diagnosis; a conflict or rough patch can lower it."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Couple (droit et sociologie) — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Couple_(sociologie)"
+        },
+        {
+          "label": "Thérapie de couple — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Th%C3%A9rapie_de_couple"
+        }
+      ],
+      "en": [
+        {
+          "label": "Marriage and divorce — American Psychological Association",
+          "url": "https://www.apa.org/topics/marriage-divorce"
+        },
+        {
+          "label": "Couples therapy — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Couples_therapy"
+        }
+      ]
+    }
+  },
+  "ecrr": {
+    "summary": {
+      "fr": "L'ECR-R mesure deux dimensions de l'attachement amoureux : l'anxiété (peur d'être abandonné, besoin de réassurance) et l'évitement (difficulté à se confier ou à dépendre de l'autre). Chaque dimension est une moyenne de 1 à 7 ; le score affiché est l'anxiété, l'évitement étant détaillé dans le résultat. Il n'existe pas de seuil clinique officiel : ce sont des dimensions continues, pas un diagnostic.",
+      "en": "The ECR-R measures two dimensions of romantic attachment: anxiety (fear of abandonment, need for reassurance) and avoidance (difficulty opening up or depending on others). Each dimension is a 1-to-7 mean; the displayed score is anxiety, with avoidance detailed in the result. There is no official clinical cut-off: these are continuous dimensions, not a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Théorie de l'attachement — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_de_l%27attachement"
+        },
+        {
+          "label": "John Bowlby — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/John_Bowlby"
+        }
+      ],
+      "en": [
+        {
+          "label": "Attachment theory — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Attachment_theory"
+        },
+        {
+          "label": "Attachment — Psychology Today",
+          "url": "https://www.psychologytoday.com/us/basics/attachment"
+        }
+      ]
+    }
+  },
+  "eds21": {
+    "summary": {
+      "fr": "L'EDS-21 mesure la dépendance à l'exercice sur trois mois à travers sept facettes : sevrage, tolérance, perte de contrôle, poursuite malgré les problèmes, etc. Chaque sous-échelle se lit de 6 à 18 : 15–18 signale une plage de dépendance, et au moins trois sous-échelles dans cette plage suggèrent une dépendance. Faire beaucoup de sport n'est pas une dépendance ; ce n'est pas un diagnostic.",
+      "en": "The EDS-21 measures exercise dependence over the past three months across seven facets: withdrawal, tolerance, lack of control, continuing despite problems, and others. Each subscale is read from 6 to 18: 15–18 indicates the dependent range, and at least three subscales in that range suggest exercise dependence. Exercising a lot is not dependence; this is not a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Bigorexie (dépendance à l'exercice) — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Bigorexie"
+        },
+        {
+          "label": "Dépendance comportementale — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Addiction_comportementale"
+        }
+      ],
+      "en": [
+        {
+          "label": "Exercise addiction — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Exercise_addiction"
+        },
+        {
+          "label": "Exercise Addiction — Psychology Today",
+          "url": "https://www.psychologytoday.com/us/basics/exercise-addiction"
+        }
+      ]
+    }
+  },
+  "gq6": {
+    "summary": {
+      "fr": "Le GQ-6 mesure la tendance générale à ressentir de la gratitude (intensité, fréquence, étendue, densité). Les six items se répondent de 1 à 7, deux étant inversés, pour un total de 6 à 42 à comparer aux repères publiés (médiane 38). Sans seuil clinique, il ne pose pas de diagnostic : la gratitude n'est ni une obligation ni un remède.",
+      "en": "The GQ-6 measures the general tendency to feel gratitude (intensity, frequency, span and density). The six items are rated from 1 to 7, two of them reversed, for a total of 6 to 42 to compare with published benchmarks (median 38). With no clinical cut-off, it is not a diagnosis: gratitude is neither an obligation nor a cure."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Gratitude — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Gratitude"
+        },
+        {
+          "label": "Psychologie positive — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Psychologie_positive"
+        }
+      ],
+      "en": [
+        {
+          "label": "Gratitude — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gratitude"
+        },
+        {
+          "label": "Gratitude — American Psychological Association",
+          "url": "https://www.apa.org/topics/gratitude"
+        }
+      ]
+    }
+  },
+  "hfs": {
+    "summary": {
+      "fr": "La Heartland Forgiveness Scale mesure la tendance à pardonner envers soi, envers les autres et face aux situations incontrôlables. Le total va de 18 à 126 et se lit selon des repères (peu pardonneur, intermédiaire, pardonneur), avec trois sous-échelles de 6 à 42. Pardonner n'est ni excuser ni oublier : ce score décrit une tendance, pas un devoir moral ni un diagnostic.",
+      "en": "The Heartland Forgiveness Scale measures the tendency to forgive oneself, others and uncontrollable situations. The total ranges from 18 to 126 with published bands (usually unforgiving, intermediate, usually forgiving), plus three subscales of 6 to 42. Forgiving is neither excusing nor forgetting: this score describes a tendency, not a moral duty or a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Pardon — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Pardon"
+        },
+        {
+          "label": "Réconciliation — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/R%C3%A9conciliation"
+        }
+      ],
+      "en": [
+        {
+          "label": "Forgiveness — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Forgiveness"
+        },
+        {
+          "label": "Forgiveness — American Psychological Association",
+          "url": "https://www.apa.org/topics/forgiveness"
+        }
+      ]
+    }
+  },
+  "hope": {
+    "summary": {
+      "fr": "L'Adult Hope Scale de Snyder mesure deux composantes de l'espoir : croire qu'on peut agir (agentivité) et trouver des moyens d'atteindre un but (voies). Huit items sur douze sont cotés de 1 à 8 (total 8 à 64), sans seuil clinique. L'espoir y est une stratégie, pas une émotion permanente : un score bas peut refléter une période difficile ou une dépression, sans être un diagnostic.",
+      "en": "Snyder's Adult Hope Scale measures two components of hope: agency (believing you can act) and pathways (finding ways to reach a goal). Eight of the twelve items are rated from 1 to 8 (total 8 to 64), with no clinical cut-off. Hope here is a strategy, not a permanent emotion: a low score may reflect a difficult period or depression, and is not a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Espérance — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Esp%C3%A9rance"
+        },
+        {
+          "label": "Auto-efficacité — Wikipédia",
+          "url": "https://fr.wikipedia.org/wiki/Auto-efficacit%C3%A9"
+        }
+      ],
+      "en": [
+        {
+          "label": "Hope — Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hope"
+        },
+        {
+          "label": "Hope — American Psychological Association",
+          "url": "https://www.apa.org/topics/hope"
+        }
+      ]
+    }
+  },
+  "indecision": {
+    "summary": {
+      "fr": "Cette échelle mesure la difficulté à trancher et à assumer ses décisions, et l'anxiété qui l'accompagne, une tendance proche mais distincte de la procrastination. Les quinze items cotés de 1 à 5 donnent un total de 15 à 75, à lire de façon dimensionnelle car aucun seuil diagnostique n'est publié. Hésiter peut être prudent : c'est une tendance générale, pas un défaut ni un diagnostic.",
+      "en": "This scale measures difficulty making and standing by decisions, along with the anxiety that comes with it, a tendency related to but distinct from procrastination. The fifteen items rated 1 to 5 yield a total from 15 to 75, read dimensionally since no diagnostic cut-off is published. Hesitating can be prudent: the score reflects a general tendency, not a flaw or a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Décision",
+          "url": "https://fr.wikipedia.org/wiki/D%C3%A9cision"
+        },
+        {
+          "label": "Inserm — Nos choix sont souvent irrationnels, même financièrement",
+          "url": "https://www.inserm.fr/actualite/nos-choix-sont-souvent-irrationnels-meme-financierement/"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Analysis paralysis",
+          "url": "https://en.wikipedia.org/wiki/Analysis_paralysis"
+        },
+        {
+          "label": "Wikipedia — Decision-making",
+          "url": "https://en.wikipedia.org/wiki/Decision-making"
+        }
+      ]
+    }
+  },
+  "miss": {
+    "summary": {
+      "fr": "Cette fiche présente la blessure morale : culpabilité, honte, trahison ou perte de confiance après des événements contraires à ses valeurs, en dix domaines évalués par le MISS-M-SF. Elle ne reproduit pas les items et ne donne aucun score ; la version courte n'a pas de seuil clinique validé. La blessure morale n'est pas un trouble psychiatrique : elle touche le sens et les valeurs.",
+      "en": "This sheet introduces moral injury: guilt, shame, betrayal or lost trust after events that violate one's values, assessed across ten domains by the MISS-M-SF, developed in military settings with a healthcare version. The sheet reproduces no items and gives no score; the short form has no validated clinical cut-off. Moral injury is not a psychiatric disorder: it concerns meaning and values."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Traumatisme psychologique",
+          "url": "https://fr.wikipedia.org/wiki/Traumatisme_psychologique"
+        },
+        {
+          "label": "Wikipédia — Trouble de stress post-traumatique",
+          "url": "https://fr.wikipedia.org/wiki/Trouble_de_stress_post-traumatique"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Moral injury",
+          "url": "https://en.wikipedia.org/wiki/Moral_injury"
+        },
+        {
+          "label": "U.S. Department of Veterans Affairs — Moral injury",
+          "url": "https://www.ptsd.va.gov/professional/treat/cooccurring/moral_injury.asp"
+        }
+      ]
+    }
+  },
+  "ort": {
+    "summary": {
+      "fr": "Cette fiche décrit l'Opioid Risk Tool, une grille destinée aux cliniciens pour stratifier le risque avant une prescription d'opioïdes, à partir de cinq groupes de facteurs pondérés selon le sexe. Le total va de 0 à 26 (faible, modéré ou élevé) ; le CDC souligne le manque de preuves sur son utilité clinique. Elle ne donne aucun score et ne remplace pas un avis médical.",
+      "en": "This sheet describes the Opioid Risk Tool, a checklist for clinicians to stratify risk before prescribing opioids, based on five groups of factors weighted by sex. The total ranges from 0 to 26 (low, moderate or high); the CDC notes limited evidence for its clinical usefulness. It gives no score and does not replace medical advice."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Trouble lié à l'usage d'opioïdes",
+          "url": "https://fr.wikipedia.org/wiki/Trouble_li%C3%A9_%C3%A0_l%27usage_d%27opio%C3%AFdes"
+        },
+        {
+          "label": "Inserm — Addictions",
+          "url": "https://www.inserm.fr/dossier/addictions/"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Opioid use disorder",
+          "url": "https://en.wikipedia.org/wiki/Opioid_use_disorder"
+        },
+        {
+          "label": "NIDA — Opioids",
+          "url": "https://nida.nih.gov/research-topics/opioids"
+        }
+      ]
+    }
+  },
+  "pbi": {
+    "summary": {
+      "fr": "Le PBI évalue rétrospectivement deux dimensions du lien parental durant les seize premières années : le soin (chaleur, compréhension) et la surprotection (contrôle, intrusion), avec des scores distincts et quatre profils possibles. Comme il s'agit de souvenirs, la mémoire peut être influencée par l'état actuel. Sans seuil clinique, le résultat se lit comme un point de départ à discuter avec un professionnel.",
+      "en": "The PBI retrospectively assesses two dimensions of parenting during the first sixteen years: care (warmth, understanding) and overprotection (control, intrusion), yielding separate scores and four possible profiles. Because these are memories, recall can be influenced by your current state. With no clinical cut-off, the result is a starting point to discuss with a professional."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Théorie de l'attachement",
+          "url": "https://fr.wikipedia.org/wiki/Th%C3%A9orie_de_l%27attachement"
+        },
+        {
+          "label": "McGill MAP-PRO — Parental Bonding Instrument (PBI), version française",
+          "url": "https://www.mcgill.ca/mappro/fr/documentation/repertoire-des-mesures/patients/facteurs-familiaux/pbi"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Attachment theory",
+          "url": "https://en.wikipedia.org/wiki/Attachment_theory"
+        },
+        {
+          "label": "McGill MAP-PRO — Parental Bonding Instrument (PBI)",
+          "url": "https://www.mcgill.ca/mappro/information-hub/measures-library/patients/family-factors/pbi"
+        }
+      ]
+    }
+  },
+  "pcs": {
+    "summary": {
+      "fr": "Le PCS mesure les pensées qui amplifient la douleur, réparties en rumination, amplification et impuissance. Les treize items cotés de 0 à 4 donnent un total de 0 à 52, avec un seuil de 30 souvent utilisé ; un score élevé prédit une douleur plus intense et plus invalidante. Il ne dit rien de la cause de la douleur : souffrir n'est pas imaginer.",
+      "en": "The PCS measures thoughts that amplify pain, split into rumination, magnification and helplessness. Thirteen items rated 0 to 4 give a total from 0 to 52, with a cut-off of 30 often used; a high score predicts more intense and disabling pain. It says nothing about the cause of pain: hurting does not mean imagining it."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Douleur chronique",
+          "url": "https://fr.wikipedia.org/wiki/Douleur_chronique"
+        },
+        {
+          "label": "Inserm — Douleur",
+          "url": "https://www.inserm.fr/dossier/douleur/"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Pain catastrophizing",
+          "url": "https://en.wikipedia.org/wiki/Pain_catastrophizing"
+        },
+        {
+          "label": "Shirley Ryan AbilityLab — Pain Catastrophizing Scale",
+          "url": "https://www.sralab.org/rehabilitation-measures/pain-catastrophizing-scale"
+        }
+      ]
+    }
+  },
+  "pps": {
+    "summary": {
+      "fr": "Le PPS mesure la tendance à reporter sans bonne raison : décider tard, agir tard ou manquer les échéances. Les douze items cotés de 1 à 5 donnent un total de 12 à 60, sans seuil diagnostique consensuel : l'interprétation reste dimensionnelle, et des consultants pour procrastination obtiennent environ 49. Tout retard n'est pas de la procrastination ; le score décrit une habitude, pas un diagnostic.",
+      "en": "The PPS measures the tendency to delay without good reason, whether deciding, acting or meeting deadlines. Twelve items rated 1 to 5 give a total from 12 to 60, with no agreed diagnostic cut-off: interpretation is dimensional, and people seeking help for procrastination score around 49 on average. Not every delay is procrastination; the score describes a habit, not a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Procrastination",
+          "url": "https://fr.wikipedia.org/wiki/Procrastination"
+        },
+        {
+          "label": "Inserm — Dans le cerveau des procrastinateurs",
+          "url": "https://presse.inserm.fr/dans-le-cerveau-des-procrastinateurs/65745/"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Procrastination",
+          "url": "https://en.wikipedia.org/wiki/Procrastination"
+        },
+        {
+          "label": "Procrastinus — About the Measure (Piers Steel)",
+          "url": "https://procrastinus.com/piers-steel/about-the-measure/"
+        }
+      ]
+    }
+  },
+  "scsc": {
+    "summary": {
+      "fr": "L'échelle d'auto-compassion de Neff mesure six facettes, dont la bienveillance envers soi et la pleine conscience, face au jugement et à l'isolement. Les vingt-six items cotés de 1 à 5 donnent une moyenne de 1 à 5, sans norme officielle ; à titre informel, moins de 2,5 est faible, 2,5 à 3,5 modéré, plus de 3,5 élevé. Ce score décrit une habitude, pas un diagnostic.",
+      "en": "Neff's Self-Compassion Scale measures six facets, including self-kindness and mindfulness, alongside self-judgment and isolation. Twenty-six items rated 1 to 5 yield a score from 1 to 5, with no official norms; informally, below 2.5 is low, 2.5 to 3.5 moderate and above 3.5 high. This score describes a habit, not a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Compassion",
+          "url": "https://fr.wikipedia.org/wiki/Compassion"
+        },
+        {
+          "label": "Wikipédia — Pleine conscience",
+          "url": "https://fr.wikipedia.org/wiki/Pleine_conscience"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Self-compassion",
+          "url": "https://en.wikipedia.org/wiki/Self-compassion"
+        },
+        {
+          "label": "Kristin Neff — Self-Compassion Scales",
+          "url": "https://self-compassion.org/self-compassion-scales-for-researchers/"
+        }
+      ]
+    }
+  },
+  "sir": {
+    "summary": {
+      "fr": "Le SI-R mesure trois dimensions du hoarding sur les sept derniers jours : l'encombrement, la difficulté à jeter et l'acquisition compulsive. Les vingt-trois items cotés de 0 à 4 donnent un total de 0 à 92, avec un seuil de 41 évoquant un hoarding clinique. Accumuler n'est pas en soi un trouble : ce qui compte, c'est l'encombrement des espaces de vie et la détresse ressentie.",
+      "en": "The SI-R measures three hoarding dimensions over the past seven days: clutter, difficulty discarding and compulsive acquisition. Twenty-three items rated 0 to 4 give a total from 0 to 92, with a cut-off of 41 suggesting clinical hoarding. Collecting things is not a disorder in itself: what matters is cluttered living space and the distress it causes."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Syllogomanie",
+          "url": "https://fr.wikipedia.org/wiki/Syllogomanie"
+        },
+        {
+          "label": "Wikipédia — Trouble obsessionnel compulsif",
+          "url": "https://fr.wikipedia.org/wiki/Trouble_obsessionnel_compulsif"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Hoarding disorder",
+          "url": "https://en.wikipedia.org/wiki/Compulsive_hoarding"
+        },
+        {
+          "label": "NHS — Hoarding disorder",
+          "url": "https://www.nhs.uk/mental-health/conditions/hoarding-disorder/"
+        }
+      ]
+    }
+  },
+  "tai": {
+    "summary": {
+      "fr": "Le TAI mesure l'anxiété ressentie avant ou pendant un examen, en deux dimensions : l'inquiétude (pensées négatives) et l'émotionnalité (réactions physiques). Les vingt items cotés de 1 à 4 donnent un total de 20 à 80, à lire de façon descriptive car le test ne mesure pas vos connaissances. Une certaine nervosité est normale et peut même aider ; ce score n'est pas un diagnostic.",
+      "en": "The TAI measures anxiety felt before or during an exam in two dimensions: worry (negative thoughts) and emotionality (physical reactions). Twenty items rated 1 to 4 give a total from 20 to 80, read descriptively since the test does not measure your knowledge. Some nervousness is normal and can even help; this score is not a diagnosis."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Anxiété de performance",
+          "url": "https://fr.wikipedia.org/wiki/Anxi%C3%A9t%C3%A9_de_performance"
+        },
+        {
+          "label": "Inserm — Troubles anxieux",
+          "url": "https://www.inserm.fr/dossier/troubles-anxieux/"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Test anxiety",
+          "url": "https://en.wikipedia.org/wiki/Test_anxiety"
+        },
+        {
+          "label": "NHS — Generalised anxiety disorder",
+          "url": "https://www.nhs.uk/mental-health/conditions/generalised-anxiety-disorder-gad/"
+        }
+      ]
+    }
+  },
+  "zbi12": {
+    "summary": {
+      "fr": "Le ZBI-12 mesure le fardeau ressenti par une personne qui aide un proche malade ou dépendant. Les douze items cotés de 0 à 4 donnent un total de 0 à 48 ; le seuil de 17 de Bédard évoque un fardeau cliniquement significatif, mais d'autres études proposent 10, 12 ou 13, sans consensus. Ce score ne juge pas votre engagement.",
+      "en": "The ZBI-12 measures the burden felt by someone caring for a sick or dependent relative. Twelve items rated 0 to 4 give a total from 0 to 48; Bédard's cut-off of 17 suggests clinically significant burden, but other studies propose 10, 12 or 13, with no universal threshold. This score does not judge your commitment."
+    },
+    "links": {
+      "fr": [
+        {
+          "label": "Wikipédia — Aidant",
+          "url": "https://fr.wikipedia.org/wiki/Aidant"
+        },
+        {
+          "label": "HAS — Les aidants",
+          "url": "https://www.has-sante.fr/jcms/p_3105498/fr/les-aidants"
+        }
+      ],
+      "en": [
+        {
+          "label": "Wikipedia — Caregiver burden",
+          "url": "https://en.wikipedia.org/wiki/Caregiver_burden"
+        },
+        {
+          "label": "Alzheimer's Association — Caregiver support",
+          "url": "https://www.alz.org/help-support/caregiving"
+        }
+      ]
+    }
+  }
+}
