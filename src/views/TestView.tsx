@@ -66,6 +66,7 @@ export function TestView({ testId, onBack }: Props) {
   }
 
   const infoOnly = test.items.length === 0
+  const referenceOnly = infoOnly && test.restricted === true
 
   const choose = (i: number, j: number) => {
     setAnswers((prev) => prev.map((v, k) => (k === i ? j : v)))
@@ -111,10 +112,10 @@ export function TestView({ testId, onBack }: Props) {
       <header className="mb-6">
         <div className="mb-2 flex flex-wrap items-center gap-2">
           <Badge variant="secondary">{categoryName(test.cat, lang)}</Badge>
-          {infoOnly && <Badge variant="outline">{t('common.info')}</Badge>}
+          {infoOnly && !test.restricted && <Badge variant="outline">{t('common.info')}</Badge>}
           {test.restricted && (
             <Badge variant="outline" className="border-amber-300 bg-amber-50 text-amber-800">
-              {t('test.localOnly')}
+              {infoOnly ? t('home.referenceBadge') : t('test.localOnly')}
             </Badge>
           )}
           {!infoOnly && (
@@ -141,9 +142,12 @@ export function TestView({ testId, onBack }: Props) {
       {infoOnly ? (
         <Card>
           <CardHeader>
-            <CardTitle className="text-base">{t('test.noScoring')}</CardTitle>
+            <CardTitle className="text-base">
+              {referenceOnly ? t('test.referenceTitle') : t('test.noScoring')}
+            </CardTitle>
           </CardHeader>
           <CardContent className="space-y-4 text-sm leading-relaxed">
+            {referenceOnly && <p className="rounded-lg border bg-muted/30 p-3">{t('test.notReproduced')}</p>}
             {summary && <Section title={t('test.summary')} body={summary.summary[lang]} />}
             <p>{txt(test.desc, lang)}</p>
             <Separator />

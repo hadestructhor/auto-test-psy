@@ -125,7 +125,8 @@ NHS, NIMH, OMS, sources officielles…). Ils s'affichent sur la fiche du test
 et sont repris dans `docs/test-summaries.md`.
 
 Pour le NSS court (9 items, test public officiel de Craig Malkin) et le NSS
-complet (30 items, local uniquement), la fiche affiche aussi le guide du spectre
+complet (30 items, fiche de référence publique sans items, interactif en local),
+la fiche affiche aussi le guide du spectre
 narcissique (`src/data/nss-guide.json`) : trois sous-échelles — **ND**
 (déficits de narcissisme / échoïsme), **HN** (narcissisme sain), **EN**
 (narcissisme extrême) — et les degrés du spectre 0–10 (abstinence, habitude,
@@ -139,23 +140,36 @@ citation requise, domaine public, etc.).
 
 Les tests dont les items ne peuvent pas être diffusés publiquement (copyright,
 autorisation requise, usage recherche/clinique seulement) portent
-`restricted: true` : **25 tests** aujourd'hui, dont le NSS complet (30 items),
+`restricted: true` : **22 tests** aujourd'hui, dont le NSS complet (30 items),
 l'AQ-10/AQ-50, l'EQ-10/EQ-40, le TEIQue-SF, le BPAQ, le PCS, le TAI, le SIR, etc.
+
+Dans le build public, ces tests restent **référencés** : ils apparaissent comme
+**fiches de référence** (description, résumé, limites, mentions de droits et
+liens vers les formulaires officiels), **sans aucun item reproduit**. En local,
+`bun dev` affiche le questionnaire interactif complet.
+
+Trois tests initialement restreints ont été vérifiés comme réutilisables
+publiquement avec attribution et sont donc redevenus interactifs :
+**SAS-SV** (Kwon et al. 2013, PLOS ONE, CC BY 4.0), **Échelle d'indécision**
+(Bratko & Cetina 2021, CC BY-NC-SA 4.0) et **FTND** (reproduction autorisée sans
+permission avec citation, selon le NIDA CTN Library).
 
 Le build est piloté par un feature flag, `VITE_SHOW_RESTRICTED_TESTS` :
 
 | Commande | Tests restreints |
 | --- | --- |
-| `bun dev` | inclus (défaut en développement) |
-| `bun run build` | **exclus** du bundle public (défaut en production) |
-| `VITE_SHOW_RESTRICTED_TESTS=false bun dev` | masqués aussi en local |
-| `VITE_SHOW_RESTRICTED_TESTS=true bun run build` | inclus dans un build de test local |
+| `bun dev` | questionnaire interactif complet (défaut en développement) |
+| `bun run build` | fiches de référence publiques, sans items (défaut en production) |
+| `VITE_SHOW_RESTRICTED_TESTS=false bun dev` | fiches de référence aussi en local |
+| `VITE_SHOW_RESTRICTED_TESTS=true bun run build` | questionnaire complet dans un build de test local |
 
-Le plugin Vite (`vite.config.ts`) filtre `tests.json` au chargement : les items
-restreints ne sont pas seulement masqués, ils sont absents du JavaScript de
-`dist/`. `bun run check`, `bun run docs` et le test de fumée travaillent sur le
-catalogue complet ; le test de fumée vérifie que le build public contient
-**65 tests** (90 − 25) et que le NSS 30 items est bien absent.
+Le plugin Vite (`vite.config.ts`) réécrit `tests.json` au chargement : en
+production, les items des tests restreints sont remplacés par des tableaux vides
+et ne sont donc pas dans le JavaScript de `dist/`. `bun run check`,
+`bun run docs` et le test de fumée travaillent sur le catalogue complet ; le
+test de fumée vérifie que le build public contient **90 fiches** (58 tests
+interactifs, 10 fiches d'information et 22 fiches de référence) et que le NSS
+30 items ne reproduit aucun item.
 
 ## Profils et stockage
 
@@ -202,14 +216,24 @@ bun run build
 - **Publication directe** : `bunx gh-pages -d dist` (pousse le dossier construit
   sur la branche `gh-pages`), puis choisir cette branche dans Settings → Pages.
 
-> **Droits et diffusion publique** : les 25 tests `restricted` (items sous
+> **Droits et diffusion publique** : les 22 tests `restricted` (items sous
 > copyright ou soumis à autorisation, dont le NSS complet 30 items) sont
-> automatiquement exclus du build de production ; leurs items ne sont pas dans
-> `dist/`. Les 65 tests publics restent disponibles avec leurs mentions
-> (`credit`). Avant de rendre le dépôt public, vérifie aussi les fiches sans
-> items qui citent des instruments protégés (BPI, PANAS, PG-13, CDS, MISS…) :
-> elles ne reproduisent aucun item, mais leur texte de limite mentionne les
-> conditions d'utilisation. Le détail est dans `docs/test-summaries.md`.
+> automatiquement transformés en fiches de référence dans le build de
+> production : aucun item n'est dans `dist/`. Les 90 tests restent donc
+> consultables publiquement (58 interactifs, 10 fiches d'information, 22 fiches
+> de référence), chacun avec sa mention `credit`. Les fiches sans items qui citent des instruments protégés (BPI,
+> PANAS, PG-13, CDS, MISS…) ne reproduisent aucun item ; leur texte de limite
+> mentionne les conditions d'utilisation. Le détail est dans
+> `docs/test-summaries.md`.
+>
+> **Point d'attention** : le NSS court (9 items, `nss9`) est le test public
+> officiel de Craig Malkin, mais son site indique seulement « © Dr. Craig
+> Malkin » sans licence de réutilisation explicite. La mention de copyright ne
+> remplace pas une autorisation : pour une mise en ligne publique, il est
+> recommandé de demander l'accord de l'auteur (ou de basculer `nss9` en fiche de
+> référence). De même, `credit` documente les licences vérifiées (CC BY, CC
+> BY-NC-SA, reproduction autorisée avec citation) ; ce n'est pas un avis
+> juridique.
 
 Les profils et résultats sont stockés par origine dans le `localStorage` :
 changer d'adresse (local → GitHub Pages) ne les transfère pas. Exportez-les en
@@ -219,6 +243,7 @@ JSON puis réimportez-les depuis **À propos → Importer des résultats**.
 
 - Page d'origine conservée : `/home/hades/auto-test.html`.
 - Les questionnaires citent leurs auteurs et des sources ; 45 tests portent une
-  mention `credit` (dont 25 `restricted` visibles uniquement en local) et les
-  autres sont libres ou du domaine public (voir chaque fiche dans l'application).
+  mention `credit` (dont 22 `restricted`, référencés sans items dans le build
+  public) et les autres sont libres ou du domaine public (voir chaque fiche dans
+  l'application).
 - Aucune donnée n'est transmise : les profils et résultats restent sur la machine.

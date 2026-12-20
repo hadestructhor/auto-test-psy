@@ -60,6 +60,7 @@ export const strings = {
   'home.start': { fr: 'Commencer', en: 'Start' },
   'home.read': { fr: 'Lire', en: 'Read' },
   'home.doneBadge': { fr: 'Déjà fait', en: 'Done' },
+  'home.referenceBadge': { fr: 'Fiche de référence', en: 'Reference sheet' },
   'home.categories': { fr: 'Thèmes', en: 'Themes' },
   'home.showing': { fr: 'test(s) affiché(s)', en: 'test(s) shown' },
 
@@ -92,6 +93,14 @@ export const strings = {
   'test.noScoring': {
     fr: 'Ce test est une fiche d\'information : il n\'y a pas de score à calculer.',
     en: 'This is an information sheet: there is no score to calculate.',
+  },
+  'test.referenceTitle': {
+    fr: 'Fiche de référence : items non reproduits',
+    en: 'Reference sheet: items not reproduced',
+  },
+  'test.notReproduced': {
+    fr: 'Les items de ce test sont protégés par le droit d\'auteur ou soumis à autorisation : ils ne sont pas reproduits dans la version publique. Utilisez les liens ci-dessous pour accéder au formulaire officiel. Le questionnaire interactif reste disponible en local avec bun dev.',
+    en: 'The items of this test are copyrighted or subject to permission: they are not reproduced in the public build. Use the links below to open the official form. The interactive questionnaire remains available locally with bun dev.',
   },
   'test.option': { fr: 'Réponse', en: 'Answer' },
 

@@ -15,8 +15,14 @@ const ROOT = new URL('..', import.meta.url).pathname
 const PORT = 4173
 const BASE = `http://localhost:${PORT}/`
 const CHROME = process.env.CHROME_PATH ?? '/usr/bin/google-chrome'
-const ALL_TESTS = JSON.parse(readFileSync(`${ROOT}src/data/tests.json`, 'utf8')) as { restricted?: boolean }[]
-const PUBLIC_COUNT = ALL_TESTS.filter((t) => !t.restricted).length
+const ALL_TESTS = JSON.parse(readFileSync(`${ROOT}src/data/tests.json`, 'utf8')) as {
+  id: string
+  restricted?: boolean
+  items: { text: string; textFr: string }[]
+}
+const TOTAL_COUNT = ALL_TESTS.length
+const INTERACTIVE_COUNT = ALL_TESTS.filter((t) => !t.restricted && t.items.length > 0).length
+const REFERENCE_COUNT = ALL_TESTS.filter((t) => t.restricted).length
 
 const server = Bun.spawn(['bunx', 'vite', 'preview', '--port', String(PORT), '--strictPort'], {
   cwd: ROOT,
@@ -65,7 +71,13 @@ try {
   await page.goto(BASE)
   await page.waitForSelector('[data-slot=card]')
   const cards = await page.locator('[data-slot=card]').count()
-  check(`home shows ${PUBLIC_COUNT} public test cards (got ${cards})`, cards === PUBLIC_COUNT)
+  check(`home shows all ${TOTAL_COUNT} test cards (got ${cards})`, cards === TOTAL_COUNT)
+  const startButtons = await page.getByRole('button', { name: /Commencer/ }).count()
+  check(`home shows ${INTERACTIVE_COUNT} interactive tests (got ${startButtons})`, startButtons === INTERACTIVE_COUNT)
+  const readButtons = await page.getByRole('button', { name: /Lire/ }).count()
+  const infoSheets = ALL_TESTS.filter((t) => t.restricted || t.items.length === 0).length
+  check(`home shows ${infoSheets} reference/info sheets (got ${readButtons})`, readButtons === infoSheets)
+  check(`catalogue has ${REFERENCE_COUNT} restricted tests as public reference sheets`, REFERENCE_COUNT === 22)
 
   // 2. Search + open the PHQ-9, answer everything, score
   await page.getByPlaceholder(/Rechercher/).fill('PHQ-9')
@@ -110,14 +122,28 @@ try {
   check('export JSON contains 1 result with a score', payload.length === 1 && typeof payload[0].score === 'number')
   check('export JSON has test name and band', Boolean(payload[0].test.fr) && Boolean(payload[0].band.fr))
 
-  // 5b. Restricted tests stay out of the public build
+  // 5b. Restricted NSS is a reference sheet: credit + links, no reproduced items
+  const nss = ALL_TESTS.find((t) => t.id === 'nss')!
   await page.goto(BASE)
   await page.getByPlaceholder(/Rechercher/).fill('NSS — Spectre narcissique')
   await page.waitForTimeout(150)
   const restrictedCards = await page.locator('[data-slot=card]').count()
-  check(`restricted 30-item NSS hidden from public build (got ${restrictedCards})`, restrictedCards === 0)
+  check(`restricted 30-item NSS shown as one public reference card (got ${restrictedCards})`, restrictedCards === 1)
+  const nssCard = page.locator('[data-slot=card]').filter({ hasText: 'NSS — Spectre narcissique' }).first()
+  check('restricted NSS card is a reference sheet', (await nssCard.innerText()).includes('Fiche de référence'))
+  await nssCard.getByRole('button', { name: /Lire/ }).click()
+  await page.getByText('ne sont pas reproduits dans la version publique').waitFor()
+  check('restricted NSS shows the not-reproduced notice', true)
+  check('restricted NSS shows its credit', (await page.getByText('Mentions et droits').count()) > 0)
+  const nssBody = await page.locator('body').innerText()
+  check(
+    `restricted NSS reproduces no items (got ${nss.items.length} to check)`,
+    !nssBody.includes(nss.items[0].text) && !nssBody.includes(nss.items[0].textFr),
+  )
+  check('restricted NSS has no questions', (await page.locator('[role=radiogroup]').count()) === 0)
 
   // 5c. The public NSS short form shows its summary, credit, further reading and guide
+  await page.goto(BASE)
   await page.getByPlaceholder(/Rechercher/).fill('NSS court')
   await page.waitForTimeout(150)
   await page.locator('[data-slot=card]').filter({ hasText: 'NSS court' }).first().getByRole('button', { name: /Commencer/ }).click()

@@ -54,9 +54,9 @@ push(
   '',
   '## Mentions et droits / Credits and permissions',
   '',
-  '### Tests réservés à l\'usage local / Local-only tests',
+  '### Tests protégés : fiches de référence publiques / Restricted tests: public reference sheets',
   '',
-  'Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont disponibles avec `bun dev` (et `VITE_SHOW_RESTRICTED_TESTS=true`), mais exclus du build public pour GitHub Pages. / These tests reproduce copyrighted or permission-only items. They are available in `bun dev` (and `VITE_SHOW_RESTRICTED_TESTS=true`) but excluded from the public GitHub Pages build.',
+  'Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le build public (GitHub Pages), ils restent référencés en fiches de référence (description, résumé, mentions, liens officiels) mais **aucun item n\'est reproduit**. Le questionnaire interactif complet est disponible en local avec `bun dev` (et `VITE_SHOW_RESTRICTED_TESTS=true`). / These tests reproduce copyrighted or permission-only items. In the public build (GitHub Pages) they remain listed as reference sheets (description, summary, credits, official links) with **no items reproduced**. The full interactive questionnaire is available locally with `bun dev` (and `VITE_SHOW_RESTRICTED_TESTS=true`).',
   '',
   ...tests
     .filter((t) => t.restricted)
@@ -84,7 +84,7 @@ for (const category of categories) {
       `#### ${txt(test.name, 'fr')} / ${txt(test.name, 'en')}`,
       '',
       `\`${test.id}\` · ${test.items.length ? `${test.items.length} items` : 'fiche / information sheet'}${
-        test.restricted ? ' · **local uniquement / local only**' : ''
+        test.restricted ? ' · **fiche de référence publique sans items / public reference sheet, no items**' : ''
       }`,
       '',
       `**FR —** ${s?.summary.fr ?? ''}`,

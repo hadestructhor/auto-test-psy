@@ -27,10 +27,10 @@ export function TestCard({ test, done, onStart }: Props) {
               <CheckCircle2 className="size-3" /> {t('home.doneBadge')}
             </Badge>
           )}
-          {isInfo && <Badge variant="outline" className="font-normal">{t('common.info')}</Badge>}
+          {isInfo && !test.restricted && <Badge variant="outline" className="font-normal">{t('common.info')}</Badge>}
           {test.restricted && (
             <Badge variant="outline" className="border-amber-300 bg-amber-50 font-normal text-amber-800">
-              {t('test.localOnly')}
+              {isInfo ? t('home.referenceBadge') : t('test.localOnly')}
             </Badge>
           )}
         </div>

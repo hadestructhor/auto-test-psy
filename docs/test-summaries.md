@@ -52,9 +52,9 @@
 
 ## Mentions et droits / Credits and permissions
 
-### Tests réservés à l'usage local / Local-only tests
+### Tests protégés : fiches de référence publiques / Restricted tests: public reference sheets
 
-Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont disponibles avec `bun dev` (et `VITE_SHOW_RESTRICTED_TESTS=true`), mais exclus du build public pour GitHub Pages. / These tests reproduce copyrighted or permission-only items. They are available in `bun dev` (and `VITE_SHOW_RESTRICTED_TESTS=true`) but excluded from the public GitHub Pages build.
+Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le build public (GitHub Pages), ils restent référencés en fiches de référence (description, résumé, mentions, liens officiels) mais **aucun item n'est reproduit**. Le questionnaire interactif complet est disponible en local avec `bun dev` (et `VITE_SHOW_RESTRICTED_TESTS=true`). / These tests reproduce copyrighted or permission-only items. In the public build (GitHub Pages) they remain listed as reference sheets (description, summary, credits, official links) with **no items reproduced**. The full interactive questionnaire is available locally with `bun dev` (and `VITE_SHOW_RESTRICTED_TESTS=true`).
 
 - `aq10` — AQ-10 — Dépistage autisme : © Autism Research Centre, Université de Cambridge — AQ-10 (Baron-Cohen et al., 2012). Usage libre pour la recherche non commerciale avec attribution ; reproduction publique non autorisée, retiré de la version publique.
 - `aq50` — AQ-50 — Quotient du spectre autistique : © Autism Research Centre, Université de Cambridge — AQ-50 (Baron-Cohen et al., 2001). Usage libre pour la recherche non commerciale avec attribution ; reproduction publique non autorisée, retiré de la version publique.
@@ -62,13 +62,11 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont 
 - `cfq11` — CFQ-11 — Échelle de fatigue de Chalder : © Cella & Chalder 2010 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
 - `cpq` — CPQ-12 — Perfectionnisme clinique : © Fairburn, Cooper & Shafran 2003 — échelle de recherche sans licence formelle ; reproduction publique non autorisée, retirée de la version publique.
 - `dar5` — DAR-5 — Colère et agressivité : © Forbes et al. 2014 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
-- `ftnd` — FTND — Dépendance à la nicotine : © Heatherton et al. 1991 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
 - `igds9sf` — IGDS9-SF — Trouble du jeu vidéo : © Pontes & Griffiths 2017 — items diffusés gratuitement pour un usage non commercial ; reproduction publique non autorisée, retirés de la version publique.
 - `pdsssr` — PDSS-SR — Sévérité du trouble panique : © M. Katherine Shear — reproduction autorisée aux cliniciens et chercheurs uniquement ; retirée de la version publique.
 - `shai` — SHAI-18 — Anxiété de santé : © Salkovskis et al. 2002 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
 - `eq10` — EQ-10 — Quotient d'empathie (court) : © Autism Research Centre, Université de Cambridge — EQ-10 (Baron-Cohen & Wheelwright, 2004). Usage libre pour la recherche non commerciale avec attribution ; reproduction publique non autorisée, retiré de la version publique.
 - `mlq` — MLQ — Sens de la vie : © University of Minnesota — MLQ. Usage gratuit en recherche et en clinique non commerciale après contact de l'auteur ; pas d'usage commercial. Reproduction publique non couverte, retirée de la version publique.
-- `sassv` — SAS-SV — Usage problématique du smartphone : © Kwon et al. 2013 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
 - `crt` — CRT — Test de réflexion cognitive : © Shane Frederick 2005 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
 - `eq40` — EQ-40 — Quotient d'empathie complet : © Baron-Cohen & Wheelwright 2004 / Autism Research Centre, Université de Cambridge — EQ-40. Usage libre pour la recherche non commerciale avec attribution ; reproduction publique non autorisée, retiré de la version publique.
 - `teiquesf` — TEIQue-SF — Intelligence émotionnelle (trait) : © K. V. Petrides — TEIQue-SF. Tout usage commercial ou œuvre dérivée est interdit sans autorisation ; reproduction publique des items non autorisée, retirés de la version publique.
@@ -76,7 +74,6 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont 
 - `bpaq` — BPAQ — Agressivité : © Buss & Perry 1992 — items protégés par copyright ; reproduction publique non autorisée, retirés de la version publique.
 - `bsq8` — BSQ-8C — Préoccupation de la silhouette : © Cooper, Taylor, Cooper & Fairburn 1987 — reproduction inchangée autorisée à but non lucratif, traduction soumise à autorisation écrite ; reproduction publique non autorisée, retirée de la version publique.
 - `eds21` — EDS-21 — Dépendance à l'exercice : © 2002 Hausenblas & Symons Downs — EDS-21. Formulaire PhenX gratuit, autorisation à confirmer pour une reproduction publique ; retiré de la version publique par prudence.
-- `indecision` — Échelle d'indécision : © Bratko & Cetina 2021 — items publiés en accès ouvert sous licence CC BY-NC-SA (attribution, non commercial, partage à l'identique) ; retirés de la version publique par prudence.
 - `pcs` — PCS — Catastrophisation de la douleur : © 1995 Michael J. L. Sullivan — diffusion via Mapi Research Trust, autorisation requise pour toute reproduction ; items retirés de la version publique.
 - `sir` — SI-R — Thésaurisation / hoarding : © Frost, Steketee & Grisham 2004 — items protégés par copyright ; reproduction publique non autorisée, retirés de la version publique.
 - `tai` — TAI — Anxiété face aux examens : © 1980 Charles D. Spielberger — échelle diffusée par Mind Garden sous licence ; reproduction publique non autorisée, items retirés de la version publique.
@@ -93,14 +90,17 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont 
 - `rses` — RSES — Estime de soi : Domaine public — Rosenberg Self-Esteem Scale (Rosenberg, 1965).
 - `nss9` — NSS court — Test du spectre narcissique (9 items) : © Dr. Craig Malkin — version courte publique du Narcissism Spectrum Scale (test officiel sur drcraigmalkin.com).
 - `catq` — CAT-Q — Masquage autistique : © Hull et al. 2019 — CAT-Q, distribué sous licence Creative Commons CC BY ; attribution requise.
+- `ftnd` — FTND — Dépendance à la nicotine : © Taylor & Francis Ltd. — FTND (Heatherton et al., 1991) ; reproduction autorisée sans permission, avec citation de la source.
 - `scs` — SCS — Compulsivité sexuelle : Domaine public — Sexual Compulsivity Scale (Kalichman & Rompa, 2001).
 - `bfi10` — BFI-10 — Les cinq grands traits de personnalité : © Rammstedt & John 2007 — BFI-10. Items reproduits à des fins d'information.
 - `cuditr` — CUDIT-R — Consommation de cannabis : Domaine public — CUDIT-R (Adamson et al., 2010).
+- `sassv` — SAS-SV — Usage problématique du smartphone : © 2013 Kwon et al. — SAS-SV, publié dans PLOS ONE sous licence Creative Commons CC BY 4.0 (attribution requise, adaptation autorisée).
 - `csi4` — CSI-4 — Satisfaction de couple : © Funk & Rogge 2007 — l'échelle CSI-4 n'est pas protégée par copyright selon les auteurs (l'article source est sous copyright APA).
 - `ecrr` — ECR-R — Attachement dans les relations : © Fraley, Waller & Brennan 2000 — ECR-R, publié pour un usage public non commercial.
 - `gq6` — GQ-6 — Gratitude : © McCullough, Emmons & Tsang 2002 — GQ-6. Usage non commercial autorisé par l'auteur avec citation.
 - `hfs` — HFS — Pardon : © Laura Y. Thompson & C. R. Snyder — HFS. Usage non commercial autorisé selon le site officiel.
 - `hope` — Hope Scale — Espoir et projets : © 1991 American Psychological Association — Adult Hope Scale (Snyder et al.). Copies gratuites diffusées par l'Université de Pennsylvanie ; usage non commercial avec citation.
+- `indecision` — Échelle d'indécision : © Bratko & Cetina 2021 — items publiés en accès ouvert sous licence CC BY-NC-SA 4.0 ; adaptation française partagée sous les mêmes conditions (attribution, non commercial, partage à l'identique).
 - `pbi` — PBI — Liens parentaux dans l'enfance : Échelle non protégée par copyright — Parental Bonding Instrument (Parker, Tupling & Brown, 1979).
 - `pps` — PPS — Procrastination pure : Usage libre autorisé par l'auteur (Piers Steel) à des fins de recherche ou cliniques — Pure Procrastination Scale.
 - `scsc` — SCS — Auto-compassion : © Kristin Neff / Self-Compassion LLC — SCS. Utilisation autorisée avec citation (Neff, 2003).
@@ -143,7 +143,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont 
 
 #### EQ-10 — Quotient d'empathie (court) / EQ-10 — Empathy Quotient (short)
 
-`eq10` · 10 items · **local uniquement / local only**
+`eq10` · 10 items · **fiche de référence publique sans items / public reference sheet, no items**
 
 **FR —** L'EQ-10, version courte officielle de l'Empathy Quotient, mesure l'empathie déclarée : capacité à lire les émotions d'autrui et à y répondre. Chaque réponse est cotée de 0 à 2 (total 0–20) ; aucun seuil validé pour cette version, à ne pas comparer à celui de l'EQ-40. Ce score reflète votre perception de vous-même, pas un diagnostic : un score bas ne signifie pas l'autisme.
 
@@ -162,7 +162,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont 
 
 #### EQ-40 — Quotient d'empathie complet / EQ-40 — Full Empathy Quotient
 
-`eq40` · 40 items · **local uniquement / local only**
+`eq40` · 40 items · **fiche de référence publique sans items / public reference sheet, no items**
 
 **FR —** L'EQ-40 mesure l'empathie par auto-évaluation sur 40 items cotés (total de 0 à 80), répartis entre accord et désaccord avec des affirmations sur la compréhension et la sensibilité aux émotions d'autrui. Les auteurs proposent des repères comme un seuil ≤30 ou un score ≥62 pour une empathie très élevée. Ce n'est pas un test de dépistage : un score bas ne constitue pas un diagnostic.
 
@@ -219,7 +219,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont 
 
 #### ZBI-12 — Fardeau de l'aidant / ZBI-12 — Caregiver burden
 
-`zbi12` · 12 items · **local uniquement / local only**
+`zbi12` · 12 items · **fiche de référence publique sans items / public reference sheet, no items**
 
 **FR —** Le ZBI-12 mesure le fardeau ressenti par une personne qui aide un proche malade ou dépendant. Les douze items cotés de 0 à 4 donnent un total de 0 à 48 ; le seuil de 17 de Bédard évoque un fardeau cliniquement significatif, mais d'autres études proposent 10, 12 ou 13, sans consensus. Ce score ne juge pas votre engagement.
 
@@ -302,7 +302,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont 
 
 #### Échelle d'indécision / Indecisiveness Scale
 
-`indecision` · 15 items · **local uniquement / local only**
+`indecision` · 15 items
 
 **FR —** Cette échelle mesure la difficulté à trancher et à assumer ses décisions, et l'anxiété qui l'accompagne, une tendance proche mais distincte de la procrastination. Les quinze items cotés de 1 à 5 donnent un total de 15 à 75, à lire de façon dimensionnelle car aucun seuil diagnostique n'est publié. Hésiter peut être prudent : c'est une tendance générale, pas un défaut ni un diagnostic.
 
@@ -312,9 +312,9 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont 
 
 **Limit (EN) —** Hesitating can be prudent depending on the stakes; this score measures a general tendency, not a flaw.
 
-**Mentions (FR) —** © Bratko & Cetina 2021 — items publiés en accès ouvert sous licence CC BY-NC-SA (attribution, non commercial, partage à l'identique) ; retirés de la version publique par prudence.
+**Mentions (FR) —** © Bratko & Cetina 2021 — items publiés en accès ouvert sous licence CC BY-NC-SA 4.0 ; adaptation française partagée sous les mêmes conditions (attribution, non commercial, partage à l'identique).
 
-**Credits (EN) —** © Bratko & Cetina 2021 — items published open access under CC BY-NC-SA (attribution, non-commercial, share-alike); removed from the public build as a precaution.
+**Credits (EN) —** © Bratko & Cetina 2021 — items published open access under CC BY-NC-SA 4.0; French adaptation shared under the same terms (attribution, non-commercial, share-alike).
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Décision](https://fr.wikipedia.org/wiki/D%C3%A9cision) · [Inserm — Nos choix sont souvent irrationnels, même financièrement](https://www.inserm.fr/actualite/nos-choix-sont-souvent-irrationnels-meme-financierement/)
 - **Further reading (EN):** [Wikipedia — Analysis paralysis](https://en.wikipedia.org/wiki/Analysis_paralysis) · [Wikipedia — Decision-making](https://en.wikipedia.org/wiki/Decision-making)
@@ -421,7 +421,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont 
 
 #### MLQ — Sens de la vie / MLQ — Meaning in life
 
-`mlq` · 10 items · **local uniquement / local only**
+`mlq` · 10 items · **fiche de référence publique sans items / public reference sheet, no items**
 
 **FR —** Le MLQ mesure le sens de la vie sur deux dimensions : présence de sens et recherche active. Chaque item est coté de 1 à 7 ; deux scores séparés de 5 à 35 en résultent, à ne pas additionner, sans seuil clinique (moyennes ≈23,5 et ≈23,1). C'est un ressenti subjectif, pas un diagnostic : présence basse et recherche élevée sont fréquentes en période de transition ou de dépression.
 
@@ -610,7 +610,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont 
 
 #### FTND — Dépendance à la nicotine / FTND — Nicotine dependence
 
-`ftnd` · 6 items · **local uniquement / local only**
+`ftnd` · 6 items
 
 **FR —** Ce court questionnaire mesure la dépendance physique à la nicotine chez les fumeurs quotidiens : consommation, besoin de fumer au réveil, difficulté à s'abstenir. Le total, de 0 à 10, est un indice de dépendance, pas un diagnostic, et ne prédit pas à lui seul l'arrêt. Il ne concerne ni les fumeurs occasionnels ni les anciens fumeurs.
 
@@ -620,16 +620,16 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont 
 
 **Limit (EN) —** This test does not apply to occasional smokers or those who have already quit. It measures dependence, not tobacco-related disease, and alone does not predict whether you can quit.
 
-**Mentions (FR) —** © Heatherton et al. 1991 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
+**Mentions (FR) —** © Taylor & Francis Ltd. — FTND (Heatherton et al., 1991) ; reproduction autorisée sans permission, avec citation de la source.
 
-**Credits (EN) —** © Heatherton et al. 1991 — items not licensed for public reproduction; removed from the public build.
+**Credits (EN) —** © Taylor & Francis Ltd. — FTND (Heatherton et al., 1991); may be reproduced without permission, with citation of the source.
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Test de Fagerström](https://fr.wikipedia.org/wiki/Test_de_Fagerstr%C3%B6m) · [Tabac Info Service — aide à l'arrêt du tabac](https://www.tabac-info-service.fr/)
 - **Further reading (EN):** [Wikipedia — Fagerström Test for Nicotine Dependence](https://en.wikipedia.org/wiki/Fagerstr%C3%B6m_test) · [NHS — Quit smoking](https://www.nhs.uk/live-well/quit-smoking/)
 
 #### IGDS9-SF — Trouble du jeu vidéo / IGDS9-SF — Internet gaming disorder
 
-`igds9sf` · 9 items · **local uniquement / local only**
+`igds9sf` · 9 items · **fiche de référence publique sans items / public reference sheet, no items**
 
 **FR —** Ce questionnaire de 9 items reprend les critères du trouble du jeu vidéo sur les 12 derniers mois. On additionne les réponses (9 à 45) ; plusieurs seuils (21, 32, 36) coexistent selon les populations. Un score élevé évoque une possible perte de contrôle, pas un diagnostic : ce sont les conséquences et l'incapacité à arrêter qui comptent, pas le temps de jeu.
 
@@ -686,7 +686,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont 
 
 #### SAS-SV — Usage problématique du smartphone / SAS-SV — Problematic smartphone use
 
-`sassv` · 10 items · **local uniquement / local only**
+`sassv` · 10 items
 
 **FR —** Le SAS-SV est la version courte (10 items) de l'échelle de dépendance au smartphone : il explore la difficulté à s'en passer, la vérification compulsive et les conséquences au quotidien. Le total, coté de 1 à 6 par item, se lit par rapport à des seuils indicatifs (≥31 chez les hommes, ≥33 chez les femmes) issus d'adolescents coréens. Il mesure une dépendance ressentie, pas le temps d'écran, et n'est pas un diagnostic.
 
@@ -696,16 +696,16 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont 
 
 **Limit (EN) —** This scale measures felt dependence, not screen time: heavy use may be harmless, and vice versa. The cut-offs do not apply directly to adults.
 
-**Mentions (FR) —** © Kwon et al. 2013 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
+**Mentions (FR) —** © 2013 Kwon et al. — SAS-SV, publié dans PLOS ONE sous licence Creative Commons CC BY 4.0 (attribution requise, adaptation autorisée).
 
-**Credits (EN) —** © Kwon et al. 2013 — items not licensed for public reproduction; removed from the public build.
+**Credits (EN) —** © 2013 Kwon et al. — SAS-SV, published in PLOS ONE under Creative Commons CC BY 4.0 (attribution required, adaptation permitted).
 
 - **Pour aller plus loin (FR) :** [Dépendance au smartphone — Wikipédia](https://fr.wikipedia.org/wiki/D%C3%A9pendance_au_smartphone) · [Nomophobie — Wikipédia](https://fr.wikipedia.org/wiki/Nomophobie)
 - **Further reading (EN):** [Problematic smartphone use — Wikipedia](https://en.wikipedia.org/wiki/Problematic_smartphone_use) · [Kwon et al. (2013): SAS-SV validation — PubMed](https://pubmed.ncbi.nlm.nih.gov/24391787/)
 
 #### EDS-21 — Dépendance à l'exercice / EDS-21 — Exercise dependence
 
-`eds21` · 21 items · **local uniquement / local only**
+`eds21` · 21 items · **fiche de référence publique sans items / public reference sheet, no items**
 
 **FR —** L'EDS-21 mesure la dépendance à l'exercice sur trois mois à travers sept facettes : sevrage, tolérance, perte de contrôle, poursuite malgré les problèmes, etc. Chaque sous-échelle se lit de 6 à 18 : 15–18 signale une plage de dépendance, et au moins trois sous-échelles dans cette plage suggèrent une dépendance. Faire beaucoup de sport n'est pas une dépendance ; ce n'est pas un diagnostic.
 
@@ -803,7 +803,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont 
 
 #### PDSS-SR — Sévérité du trouble panique / PDSS-SR — Panic disorder severity
 
-`pdsssr` · 7 items · **local uniquement / local only**
+`pdsssr` · 7 items · **fiche de référence publique sans items / public reference sheet, no items**
 
 **FR —** Ce questionnaire de 7 items mesure la sévérité du trouble panique sur les 7 derniers jours : crises, anxiété d'anticipation, évitement, retentissement sur la vie quotidienne. Chaque réponse vaut 0 à 4 ; total de 0 à 28, indice = total ÷ 7. Sans seuil validé pour cette version auto-administrée, un score élevé ne remplace pas un entretien ni ne pose de diagnostic.
 
@@ -822,7 +822,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont 
 
 #### SHAI-18 — Anxiété de santé / SHAI-18 — Health anxiety
 
-`shai` · 18 items · **local uniquement / local only**
+`shai` · 18 items · **fiche de référence publique sans items / public reference sheet, no items**
 
 **FR —** Ce questionnaire de 18 items évalue l'anxiété liée à la santé : inquiétudes, conscience des sensations corporelles, peur d'une maladie grave et conséquences imaginées. Chaque item vaut 0 à 3 (total 0–54), avec deux sous-échelles : inquiétude et conséquences négatives. Les seuils varient beaucoup selon les populations ; ce score ne pose pas de diagnostic et ne dit pas si une maladie est présente.
 
@@ -841,7 +841,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont 
 
 #### SI-R — Thésaurisation / hoarding / SI-R — Hoarding
 
-`sir` · 23 items · **local uniquement / local only**
+`sir` · 23 items · **fiche de référence publique sans items / public reference sheet, no items**
 
 **FR —** Le SI-R mesure trois dimensions du hoarding sur les sept derniers jours : l'encombrement, la difficulté à jeter et l'acquisition compulsive. Les vingt-trois items cotés de 0 à 4 donnent un total de 0 à 92, avec un seuil de 41 évoquant un hoarding clinique. Accumuler n'est pas en soi un trouble : ce qui compte, c'est l'encombrement des espaces de vie et la détresse ressentie.
 
@@ -860,7 +860,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont 
 
 #### TAI — Anxiété face aux examens / TAI — Test anxiety
 
-`tai` · 20 items · **local uniquement / local only**
+`tai` · 20 items · **fiche de référence publique sans items / public reference sheet, no items**
 
 **FR —** Le TAI mesure l'anxiété ressentie avant ou pendant un examen, en deux dimensions : l'inquiétude (pensées négatives) et l'émotionnalité (réactions physiques). Les vingt items cotés de 1 à 4 donnent un total de 20 à 80, à lire de façon descriptive car le test ne mesure pas vos connaissances. Une certaine nervosité est normale et peut même aider ; ce score n'est pas un diagnostic.
 
@@ -1058,7 +1058,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont 
 
 #### BSQ-8C — Préoccupation de la silhouette / BSQ-8C — Body shape concern
 
-`bsq8` · 8 items · **local uniquement / local only**
+`bsq8` · 8 items · **fiche de référence publique sans items / public reference sheet, no items**
 
 **FR —** Le BSQ-8C mesure la préoccupation concernant sa silhouette sur les quatre dernières semaines : peur de grossir, comparaison, gêne sociale. Le total va de 8 à 48 et se lit avec des repères indicatifs (faible, léger, modéré, marqué), non officiels et variables selon les cultures. Une préoccupation pour la silhouette n'est pas un trouble alimentaire : ce n'est pas un diagnostic.
 
@@ -1134,7 +1134,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont 
 
 #### AQ-10 — Dépistage autisme / AQ-10 — Autism screening
 
-`aq10` · 10 items · **local uniquement / local only**
+`aq10` · 10 items · **fiche de référence publique sans items / public reference sheet, no items**
 
 **FR —** L'AQ-10 est la version courte du quotient du spectre autistique, utilisée par le NICE pour orienter vers une évaluation spécialisée. Un point est accordé par réponse « autistique » (accord aux items 1, 7, 8, 10 ; désaccord aux items 2–6 et 9) ; le seuil est de 6. Sa fiabilité test-retest est discutée : c'est un signal, pas une conclusion.
 
@@ -1153,7 +1153,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont 
 
 #### AQ-50 — Quotient du spectre autistique / AQ-50 — Autism Spectrum Quotient
 
-`aq50` · 50 items · **local uniquement / local only**
+`aq50` · 50 items · **fiche de référence publique sans items / public reference sheet, no items**
 
 **FR —** L'AQ-50 est le questionnaire complet de 50 items du quotient du spectre autistique, couvrant cinq domaines (social, attention, détails, communication, imagination). Chaque réponse « autistique » rapporte 1 point, soit un score de 0 à 50 : 32 ou plus indique des traits cliniquement significatifs. C'est un outil de repérage, pas un diagnostic.
 
@@ -1297,7 +1297,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont 
 
 #### NSS — Spectre narcissique (30 items) / NSS — Narcissism spectrum (30 items)
 
-`nss` · 30 items · **local uniquement / local only**
+`nss` · 30 items · **fiche de référence publique sans items / public reference sheet, no items**
 
 **FR —** Le NSS (Narcissism Spectrum Scale) est une auto-évaluation de 30 items cotés de 1 à 5, en trois sous-échelles : déficit/échoïsme, narcissisme sain et narcissisme extrême. Les repères situent le score sur un spectre de 0 à 10 (35 ou plus en Déficit évoque l'échoïsme) ; c'est un outil éducatif, pas un diagnostic de trouble de la personnalité.
 
@@ -1386,7 +1386,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont 
 
 #### CFQ-11 — Échelle de fatigue de Chalder / CFQ-11 — Chalder Fatigue Scale
 
-`cfq11` · 11 items · **local uniquement / local only**
+`cfq11` · 11 items · **fiche de référence publique sans items / public reference sheet, no items**
 
 **FR —** L'échelle de fatigue de Chalder mesure la fatigue physique et mentale des quatre dernières semaines, comparée à l'état habituel. Onze items se cotent de façon bimodale (0–11, seuil ≥4) ou Likert (0–33). La fatigue a de nombreuses causes — sommeil, dépression, hypothyroïdie, anémie, infection, médicaments, SFC/EM — qu'un score élevé ne distingue pas : ce n'est pas un diagnostic.
 
@@ -1407,7 +1407,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont 
 
 #### DAR-5 — Colère et agressivité / DAR-5 — Anger and aggression
 
-`dar5` · 5 items · **local uniquement / local only**
+`dar5` · 5 items · **fiche de référence publique sans items / public reference sheet, no items**
 
 **FR —** Le DAR-5 mesure la colère des quatre dernières semaines : fréquence, intensité, durée, envie d'agresser et effet sur les relations. Les 5 réponses cotées de 1 à 5 donnent 5 à 25 ; au-delà de 12, une prise en charge peut se discuter. Il décrit une colère ressentie, pas un trouble ni un danger, et le seuil varie selon les populations.
 
@@ -1426,7 +1426,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont 
 
 #### BPAQ — Agressivité / BPAQ — Aggression
 
-`bpaq` · 29 items · **local uniquement / local only**
+`bpaq` · 29 items · **fiche de référence publique sans items / public reference sheet, no items**
 
 **FR —** Le BPAQ évalue les tendances agressives selon quatre dimensions : agression physique, agression verbale, colère et hostilité. Le score total va de 29 à 145 et s'interprète par comparaison à des normes d'âge et de sexe, sans seuil diagnostique. Il décrit des tendances, pas un danger ni un diagnostic.
 
@@ -1447,7 +1447,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont 
 
 #### CPQ-12 — Perfectionnisme clinique / CPQ-12 — Clinical perfectionism
 
-`cpq` · 12 items · **local uniquement / local only**
+`cpq` · 12 items · **fiche de référence publique sans items / public reference sheet, no items**
 
 **FR —** Le CPQ mesure le perfectionnisme clinique : efforts extrêmes vers des standards élevés, autodévaluation après un échec et évitement des situations d'échec. Ses 12 items cotés de 1 à 4 (deux inversés) donnent 12 à 48 ; un seuil de 30 sert de repère de recherche. Viser l'excellence n'est pas un trouble : ce qui compte est la souffrance et l'évitement.
 
@@ -1502,7 +1502,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont 
 
 #### PCS — Catastrophisation de la douleur / PCS — Pain catastrophizing
 
-`pcs` · 13 items · **local uniquement / local only**
+`pcs` · 13 items · **fiche de référence publique sans items / public reference sheet, no items**
 
 **FR —** Le PCS mesure les pensées qui amplifient la douleur, réparties en rumination, amplification et impuissance. Les treize items cotés de 0 à 4 donnent un total de 0 à 52, avec un seuil de 30 souvent utilisé ; un score élevé prédit une douleur plus intense et plus invalidante. Il ne dit rien de la cause de la douleur : souffrir n'est pas imaginer.
 
@@ -1572,7 +1572,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont 
 
 #### CRT — Test de réflexion cognitive / CRT — Cognitive Reflection Test
 
-`crt` · 3 items · **local uniquement / local only**
+`crt` · 3 items · **fiche de référence publique sans items / public reference sheet, no items**
 
 **FR —** Le CRT (Frederick, 2005) évalue la tendance à remettre en question une réponse intuitive en trois problèmes dont la réponse spontanée est fausse. Le score va de 0 à 3 ; un score élevé suggère une pensée plus réfléchie. Très court, il est sensible à la familiarité (beaucoup de personnes connaissent déjà les réponses) et comporte une part de numératie : ce n'est ni un test de QI ni un diagnostic.
 
@@ -1636,7 +1636,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont 
 
 #### TEIQue-SF — Intelligence émotionnelle (trait) / TEIQue-SF — Trait emotional intelligence
 
-`teiquesf` · 30 items · **local uniquement / local only**
+`teiquesf` · 30 items · **fiche de référence publique sans items / public reference sheet, no items**
 
 **FR —** Le TEIQue-SF est la version courte (30 items) du questionnaire d'intelligence émotionnelle trait de Petrides, qui mesure la perception que l'on a de ses propres compétences émotionnelles. Chaque item est coté de 1 à 7, certains inversés, et le score global est la moyenne des 30 items ; la version courte ne donnerait qu'un score global fiable. C'est une auto-perception, pas une aptitude objective : ce n'est pas un diagnostic et ce score ne se confond pas avec un test d'aptitude comme le MSCEIT.
 
@@ -1655,7 +1655,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont 
 
 #### WLEIS — Intelligence émotionnelle au travail / WLEIS — Emotional intelligence at work
 
-`wleis` · 16 items · **local uniquement / local only**
+`wleis` · 16 items · **fiche de référence publique sans items / public reference sheet, no items**
 
 **FR —** Le WLEIS évalue l'intelligence émotionnelle au travail en quatre dimensions : percevoir ses émotions et celles des autres, les utiliser et les réguler. Chaque dimension est cotée de 4 à 20, et le score affiché est la moyenne des 16 items (1 à 5). Sans seuil clinique, ce test mesure une auto-perception, pas une aptitude : ce n'est pas un diagnostic.
 
