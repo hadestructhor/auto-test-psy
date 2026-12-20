@@ -7,7 +7,7 @@
  * band ordering, metadata, links, and that every scored test produces a
  * finite score with a maximum answer key.
  */
-import { categoriesById, meanings, nssGuide, summaries, tests, time } from '../src/lib/data.ts'
+import { categoriesById, meanings, nssGuide, officialLinks, summaries, tests, time } from '../src/lib/data.ts'
 import { computeScore } from '../src/lib/scoring.ts'
 
 const issues: string[] = []
@@ -57,6 +57,27 @@ for (const test of tests) {
   if (test.restricted) {
     if (test.items.length === 0) fail(`${test.id}: info-only sheets should not be restricted`)
     if (!test.credit) fail(`${test.id}: restricted test needs a credit/permission notice`)
+    const links = officialLinks[test.id]
+    if (!links) fail(`${test.id}: restricted test needs official FR/EN links`)
+    else {
+      for (const lang of ['fr', 'en'] as const) {
+        const list = links[lang]
+        if (!Array.isArray(list) || list.length === 0) {
+          fail(`${test.id}: no ${lang} official test link`)
+        } else {
+          for (const link of list) {
+            if (!link.label?.trim()) fail(`${test.id}: empty ${lang} official link label`)
+            if (!/^https?:\/\//.test(link.url ?? '')) fail(`${test.id}: bad ${lang} official link ${link.url}`)
+            if (!['official-online', 'official-pdf', 'free-online', 'free-pdf', 'paid-info'].includes(link.kind)) {
+              fail(`${test.id}: bad ${lang} official link kind ${link.kind}`)
+            }
+          }
+        }
+      }
+      if (links.note && (!links.note.fr?.trim() || !links.note.en?.trim())) {
+        fail(`${test.id}: official-links note must be bilingual`)
+      }
+    }
   }
   if (test.items.length > 0 && !test.credit) {
     const rights = JSON.stringify({ limit: test.limit, desc: test.desc, source: test.source ?? '' })
@@ -107,6 +128,11 @@ for (const test of tests) {
 
 for (const id of Object.keys(summaries)) {
   if (!ids.has(id)) fail(`summary for unknown test id: ${id}`)
+}
+for (const id of Object.keys(officialLinks)) {
+  if (!ids.has(id)) fail(`official links for unknown test id: ${id}`)
+  const test = tests.find((t) => t.id === id)
+  if (test && !test.restricted) fail(`${id}: official links are only used for restricted reference sheets`)
 }
 if (!nssGuide?.types?.length || !nssGuide?.degrees?.length) fail('nss guide is incomplete')
 

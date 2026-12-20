@@ -1,6 +1,7 @@
 import categoriesJson from '@/data/categories.json'
 import meaningsJson from '@/data/meanings.json'
 import nssGuideJson from '@/data/nss-guide.json'
+import officialLinksJson from '@/data/official-links.json'
 import summariesJson from '@/data/summaries.json'
 import testsJson from '@/data/tests.json'
 import timeJson from '@/data/time.json'
@@ -10,6 +11,7 @@ import type {
   Lang,
   Localized,
   Meaning,
+  OfficialLinks,
   SpectrumGuide,
   Summaries,
   Test,
@@ -24,6 +26,7 @@ export const meanings = meaningsJson as unknown as Record<string, Meaning>
 export const ui = uiJson as UiStrings
 export const summaries = summariesJson as Summaries
 export const nssGuide = nssGuideJson as SpectrumGuide
+export const officialLinks = officialLinksJson as OfficialLinks
 
 export function summaryFor(id: string): TestSummary | undefined {
   return summaries[id]

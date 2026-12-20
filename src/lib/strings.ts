@@ -102,6 +102,19 @@ export const strings = {
     fr: 'Les items de ce test sont protégés par le droit d\'auteur ou soumis à autorisation : ils ne sont pas reproduits dans la version publique. Utilisez les liens ci-dessous pour accéder au formulaire officiel. Le questionnaire interactif reste disponible en local avec bun dev.',
     en: 'The items of this test are copyrighted or subject to permission: they are not reproduced in the public build. Use the links below to open the official form. The interactive questionnaire remains available locally with bun dev.',
   },
+  'test.officialTitle': {
+    fr: 'Passer le test (officiel ou gratuit)',
+    en: 'Take the test (official or free)',
+  },
+  'test.officialHint': {
+    fr: 'Liens externes vers l\'auteur ou l\'éditeur ; les items ne sont pas reproduits ici.',
+    en: 'External links to the author or publisher; items are not reproduced here.',
+  },
+  'official.kind.official-online': { fr: 'En ligne, officiel', en: 'Official online' },
+  'official.kind.official-pdf': { fr: 'Document officiel', en: 'Official document' },
+  'official.kind.free-online': { fr: 'En ligne, gratuit', en: 'Free online' },
+  'official.kind.free-pdf': { fr: 'Document gratuit', en: 'Free document' },
+  'official.kind.paid-info': { fr: 'Payant / sous licence', en: 'Paid / licensed' },
   'test.option': { fr: 'Réponse', en: 'Answer' },
 
   'results.title': { fr: 'Mes résultats', en: 'My results' },

@@ -12,6 +12,7 @@ import {
   itemText,
   meanings,
   nssGuide,
+  officialLinks,
   optionsForLang,
   summaries,
   testsById,
@@ -20,7 +21,7 @@ import {
 } from '@/lib/data'
 import { bandFor } from '@/lib/export'
 import { computeScore, type ScoreResult } from '@/lib/scoring'
-import type { Lang, LinkItem, SpectrumGuide } from '@/lib/types'
+import type { Lang, LinkItem, SpectrumGuide, TestOfficialLinks } from '@/lib/types'
 import { cn } from '@/lib/utils'
 
 interface Props {
@@ -52,6 +53,7 @@ export function TestView({ testId, onBack }: Props) {
   )
   const meaning = test ? meanings[test.id] : undefined
   const summary = test ? summaries[test.id] : undefined
+  const official = test ? officialLinks[test.id] : undefined
   const guide = test && (test.id === 'nss' || test.id === 'nss9') ? nssGuide : undefined
 
   if (!test) {
@@ -147,7 +149,21 @@ export function TestView({ testId, onBack }: Props) {
             </CardTitle>
           </CardHeader>
           <CardContent className="space-y-4 text-sm leading-relaxed">
-            {referenceOnly && <p className="rounded-lg border bg-muted/30 p-3">{t('test.notReproduced')}</p>}
+            {referenceOnly && (
+              <div className="rounded-lg border border-primary/25 bg-primary/5 p-3">
+                <p>{t('test.notReproduced')}</p>
+                {official && (
+                  <div className="mt-3">
+                    <h3 className="mb-1 text-xs font-semibold tracking-wide uppercase">{t('test.officialTitle')}</h3>
+                    <p className="mb-2 text-xs text-muted-foreground">{t('test.officialHint')}</p>
+                    <OfficialLinkList entry={official} lang={lang} />
+                    {official.note && (
+                      <p className="mt-2 text-xs text-muted-foreground">{txt(official.note, lang)}</p>
+                    )}
+                  </div>
+                )}
+              </div>
+            )}
             {summary && <Section title={t('test.summary')} body={summary.summary[lang]} />}
             <p>{txt(test.desc, lang)}</p>
             <Separator />
@@ -315,6 +331,29 @@ function Section({ title, body }: { title: string; body: string }) {
       <h3 className="mb-1 text-xs font-semibold tracking-wide text-foreground uppercase">{title}</h3>
       <p className="text-muted-foreground">{body}</p>
     </div>
+  )
+}
+
+function OfficialLinkList({ entry, lang }: { entry: TestOfficialLinks; lang: Lang }) {
+  const { t } = useApp()
+  return (
+    <ul className="space-y-2">
+      {entry[lang].map(({ label, url, kind }) => (
+        <li key={url} className="flex flex-wrap items-center gap-x-2 gap-y-1">
+          <a
+            href={url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1 font-medium text-primary underline-offset-4 hover:underline"
+          >
+            <ExternalLink className="size-3.5 shrink-0" /> {label}
+          </a>
+          <Badge variant="outline" className="font-normal text-[10px]">
+            {t(`official.kind.${kind}`)}
+          </Badge>
+        </li>
+      ))}
+    </ul>
   )
 }
 

@@ -135,6 +135,7 @@ try {
   await page.getByText('ne sont pas reproduits dans la version publique').waitFor()
   check('restricted NSS shows the not-reproduced notice', true)
   check('restricted NSS shows its credit', (await page.getByText('Mentions et droits').count()) > 0)
+  check('restricted NSS shows official/free test links', (await page.getByText('Passer le test (officiel ou gratuit)').count()) > 0)
   const nssBody = await page.locator('body').innerText()
   check(
     `restricted NSS reproduces no items (got ${nss.items.length} to check)`,

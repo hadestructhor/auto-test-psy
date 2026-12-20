@@ -95,6 +95,19 @@ export interface SpectrumGuide {
 /** [French text, English text] */
 export type Meaning = [string, string]
 
+/** Where and how to take a restricted test without reproducing its items. */
+export interface OfficialLink extends LinkItem {
+  kind: 'official-online' | 'official-pdf' | 'free-online' | 'free-pdf' | 'paid-info'
+}
+
+export interface TestOfficialLinks {
+  fr: OfficialLink[]
+  en: OfficialLink[]
+  note?: { fr: string; en: string }
+}
+
+export type OfficialLinks = Record<string, TestOfficialLinks>
+
 export type UiStrings = Record<string, Localized>
 
 export interface Profile {

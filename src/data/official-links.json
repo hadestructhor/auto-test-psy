@@ -1,0 +1,507 @@
+{
+  "aq10": {
+    "fr": [
+      {
+        "label": "AQ-10 officiel en français (PDF, ARC Cambridge)",
+        "url": "https://autismresearchcentre.com/content/uploads/2024/11/AQ10-Adult_French.pdf",
+        "kind": "official-pdf"
+      }
+    ],
+    "en": [
+      {
+        "label": "Official AQ-10 form (Cambridge ARC, PDF)",
+        "url": "https://www.autismresearchcentre.com/content/uploads/2024/11/AQ10.pdf",
+        "kind": "official-pdf"
+      },
+      {
+        "label": "Free online AQ-10 (PsyTests)",
+        "url": "https://psytests.org/arc/aq10en.html",
+        "kind": "free-online"
+      }
+    ],
+    "note": {
+      "fr": "Formulaire officiel français (adaptation L. Weiner / P. Schneider), téléchargeable sans compte.",
+      "en": "Official Cambridge ARC PDF and a free anonymous online version."
+    }
+  },
+  "aq50": {
+    "fr": [
+      {
+        "label": "AQ-50 officiel en français (DOC, ARC Cambridge)",
+        "url": "https://docs.autismresearchcentre.com/tests/AQ_French.doc",
+        "kind": "official-pdf"
+      }
+    ],
+    "en": [
+      {
+        "label": "Official AQ-50 paper with items and key (PDF)",
+        "url": "https://docs.autismresearchcentre.com/papers/2001_BCetal_AQ.pdf",
+        "kind": "official-pdf"
+      },
+      {
+        "label": "Free online AQ-50 (PsyTests)",
+        "url": "https://psytests.org/arc/aqen.html",
+        "kind": "free-online"
+      }
+    ],
+    "note": {
+      "fr": "Formulaire officiel ARC (adaptation S. Braun et C. Kempenaers), fichier Word.",
+      "en": "Full 50 items and scoring key are in the official paper appendix."
+    }
+  },
+  "nss": {
+    "fr": [
+      {
+        "label": "NSS en anglais (test gratuit et anonyme, psytests.org)",
+        "url": "https://psytests.org/quiz/ntmen.html",
+        "kind": "free-online"
+      }
+    ],
+    "en": [
+      {
+        "label": "Free online Narcissism Spectrum Scale (PsyTests)",
+        "url": "https://psytests.org/quiz/ntmen.html",
+        "kind": "free-online"
+      }
+    ],
+    "note": {
+      "fr": "Aucune version française gratuite trouvée : cette version anglaise gratuite reprend l'échelle complète. Le test officiel de Craig Malkin est la version courte à 9 items (nss9).",
+      "en": "No free French version found: this free English third-party version covers the full scale. Craig Malkin's official test is the 9-item short form (nss9)."
+    }
+  },
+  "cfq11": {
+    "fr": [
+      {
+        "label": "CFQ-11 en français (formulaire ARS, DOCX)",
+        "url": "https://www.auvergne-rhone-alpes.paps.sante.fr/media/96055/download?inline",
+        "kind": "official-pdf"
+      }
+    ],
+    "en": [
+      {
+        "label": "Free online CFQ-11 (PsyTests)",
+        "url": "https://psytests.org/stress/cfq11en.html",
+        "kind": "free-online"
+      }
+    ],
+    "note": {
+      "fr": "Formulaire français 11 items de l'ARS Auvergne-Rhône-Alpes (document Word).",
+      "en": "No open official PDF form found; free anonymous online version."
+    }
+  },
+  "cpq": {
+    "fr": [
+      {
+        "label": "CPQ officiel en anglais (DOCX, site des auteurs)",
+        "url": "https://overcomingperfectionism.com/_files/ugd/4ae068_d778e4cd9fa746b8bc4ede57864508fc.docx?dn=Clinical%20Perfectionism%20Questionnaire.docx",
+        "kind": "official-pdf"
+      }
+    ],
+    "en": [
+      {
+        "label": "Official CPQ form (DOCX, free)",
+        "url": "https://www.overcomingperfectionism.com/_files/ugd/4ae068_d778e4cd9fa746b8bc4ede57864508fc.docx",
+        "kind": "official-pdf"
+      },
+      {
+        "label": "Free online CPQ (PsyTests)",
+        "url": "https://psytests.org/trait/cpqen.html",
+        "kind": "free-online"
+      }
+    ],
+    "note": {
+      "fr": "Formulaire officiel gratuit en anglais (DOCX) ; aucune version française publiée librement trouvée. Version en ligne gratuite sur PsyTests.",
+      "en": "Official form is a free Word (DOCX) download, not a PDF; free anonymous online version on PsyTests."
+    }
+  },
+  "dar5": {
+    "fr": [
+      {
+        "label": "DAR-5 en français (test en ligne, Sessio)",
+        "url": "https://sessio.health/fr/tests/test-de-colere/",
+        "kind": "free-online"
+      },
+      {
+        "label": "DAR-5-F : items français validés en annexe (PMC)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7067169/",
+        "kind": "free-online"
+      }
+    ],
+    "en": [
+      {
+        "label": "Official DAR-5 form (Phoenix Australia, PDF)",
+        "url": "https://www.phoenixaustralia.org/wp-content/uploads/2022/08/Questionnaire-DAR-5-Dimensions-of-Anger-Reactions.pdf",
+        "kind": "official-pdf"
+      },
+      {
+        "label": "Free online DAR-5 (PsyTests)",
+        "url": "https://psytests.org/confl/dar5en.html",
+        "kind": "free-online"
+      }
+    ],
+    "note": {
+      "fr": "Test français gratuit de Sessio (traduction non officielle) ; l'annexe de l'article de validation donne la version française validée.",
+      "en": "Official PDF includes scoring and interpretation notes."
+    }
+  },
+  "igds9sf": {
+    "fr": [
+      {
+        "label": "IGDS9-SF en français (PDF, MédecinGeek)",
+        "url": "https://medecingeek.com/wp-content/uploads/2025/03/Questionnaire-IGDS9-SF.pdf",
+        "kind": "free-pdf"
+      },
+      {
+        "label": "IGDS9-SF en français (test en ligne, Health Scorer)",
+        "url": "https://healthscorer.com/fr/tests/test-trouble-jeu-video-igds9",
+        "kind": "free-online"
+      }
+    ],
+    "en": [
+      {
+        "label": "Official IGDS9-SF form (OSF PDF)",
+        "url": "https://osf.io/download/cz4vu/",
+        "kind": "official-pdf"
+      },
+      {
+        "label": "Free online IGDS9-SF (PsyTests)",
+        "url": "https://psytests.org/cyber/igds9sfen.html",
+        "kind": "free-online"
+      }
+    ],
+    "note": {
+      "fr": "Questionnaire français 9 items (PDF) et version en ligne gratuite ; traduction française non validée officiellement à ce jour.",
+      "en": "Author-hosted English PDF and a free anonymous online version (PsyTests)."
+    }
+  },
+  "pdsssr": {
+    "fr": [
+      {
+        "label": "PDSS-SR en français (test anonyme, Université de Regina)",
+        "url": "https://ax1.ptsslab.ca/list?lang=fr",
+        "kind": "free-online"
+      }
+    ],
+    "en": [
+      {
+        "label": "Official PDSS-SR form (McGill PDF)",
+        "url": "https://www.mcgill.ca/psy/files/psy/pdss.pdf",
+        "kind": "free-pdf"
+      },
+      {
+        "label": "Free online PDSS-SR (PsyTests)",
+        "url": "https://psytests.org/diag/pdssen.html",
+        "kind": "free-online"
+      }
+    ],
+    "note": {
+      "fr": "Choisir « Trouble de panique (PDSS-SR) » dans la liste ; gratuit, anonyme, sans e-mail.",
+      "en": "Official McGill PDF form and free anonymous online version (PsyTests)."
+    }
+  },
+  "shai": {
+    "fr": [
+      {
+        "label": "SHAI-18 en français (test en ligne, Sessio)",
+        "url": "https://sessio.health/fr/tests/anxiete-de-sante/",
+        "kind": "free-online"
+      }
+    ],
+    "en": [
+      {
+        "label": "Free online SHAI-18 (PsyTests)",
+        "url": "https://psytests.org/diag/shai18en.html",
+        "kind": "free-online"
+      }
+    ],
+    "note": {
+      "fr": "Test français complet 18 items, gratuit et sans inscription (traduction Sessio non officielle).",
+      "en": "No open official PDF form found; free anonymous online version of the 18-item SHAI."
+    }
+  },
+  "eq10": {
+    "fr": [
+      {
+        "label": "EQ-10 officiel en français (DOCX, ARC Cambridge)",
+        "url": "https://docs.autismresearchcentre.com/tests/QE-10Francais.docx",
+        "kind": "official-pdf"
+      }
+    ],
+    "en": [
+      {
+        "label": "Official EQ-10 form (Cambridge ARC, PDF)",
+        "url": "https://docs.autismresearchcentre.com/tests/EQ10-Adult.pdf",
+        "kind": "official-pdf"
+      }
+    ],
+    "note": {
+      "fr": "Formulaire officiel français (Béatrice Millêtre).",
+      "en": "Official Cambridge ARC PDF form."
+    }
+  },
+  "mlq": {
+    "fr": [
+      {
+        "label": "MLQ en français (test en ligne, IDRlabs)",
+        "url": "https://www.idrlabs.com/fr/purpose/test.php",
+        "kind": "free-online"
+      },
+      {
+        "label": "MLQ officiel en anglais (PDF, University of Pennsylvania)",
+        "url": "https://ppc.sas.upenn.edu/sites/default/files/meaninginlife.pdf",
+        "kind": "official-pdf"
+      }
+    ],
+    "en": [
+      {
+        "label": "Official MLQ form (UPenn, PDF)",
+        "url": "https://ppc.sas.upenn.edu/sites/default/files/meaninginlife.pdf",
+        "kind": "official-pdf"
+      },
+      {
+        "label": "Free online MLQ (PsyTests)",
+        "url": "https://psytests.org/life/mlqen.html",
+        "kind": "free-online"
+      }
+    ],
+    "note": {
+      "fr": "Test français en ligne gratuit, sans inscription (IDRlabs, non affilié) ; formulaire officiel anglais en complément.",
+      "en": "Official UPenn PDF form and free anonymous online version (PsyTests)."
+    }
+  },
+  "crt": {
+    "fr": [
+      {
+        "label": "CRT en français (test en ligne, IDRlabs)",
+        "url": "https://www.idrlabs.com/fr/cognitive-reflection/test.php",
+        "kind": "free-online"
+      }
+    ],
+    "en": [
+      {
+        "label": "Free online CRT (PsyTests)",
+        "url": "https://psytests.org/iq/crtfen.html",
+        "kind": "free-online"
+      }
+    ],
+    "note": {
+      "fr": "Adaptation française en ligne gratuite, sans inscription (IDRlabs, non officielle).",
+      "en": "Original 3-item Cognitive Reflection Test, free and anonymous."
+    }
+  },
+  "eq40": {
+    "fr": [
+      {
+        "label": "Quotient d'empathie officiel en français (PDF, ARC Cambridge)",
+        "url": "https://docs.autismresearchcentre.com/tests/EQ_Fran%C3%A7ais_BerthozGrezes.pdf",
+        "kind": "official-pdf"
+      }
+    ],
+    "en": [
+      {
+        "label": "Official EQ paper with 60 items and key (PDF)",
+        "url": "https://docs.autismresearchcentre.com/papers/2004_BCandSW_EQ.pdf",
+        "kind": "official-pdf"
+      },
+      {
+        "label": "Free online EQ (PsyTests)",
+        "url": "https://psytests.org/arc/eqen.html",
+        "kind": "free-online"
+      }
+    ],
+    "note": {
+      "fr": "Version officielle française à 60 items (40 items cotés + 20 items neutres ; traduction Berthoz & Grèzes).",
+      "en": "Official paper appendix gives the full 60-item instrument (40 scored items plus 20 filler items)."
+    }
+  },
+  "teiquesf": {
+    "fr": [
+      {
+        "label": "TEIQue-SF : traductions et licence (London Psychometric Laboratory)",
+        "url": "https://psychometriclab.com/translations-of-teique/",
+        "kind": "paid-info"
+      }
+    ],
+    "en": [
+      {
+        "label": "Official TEIQue access information (LPL)",
+        "url": "https://psychometriclab.com/choose-your-research-plan/",
+        "kind": "paid-info"
+      }
+    ],
+    "note": {
+      "fr": "Outil sous licence ; version française (Mikolajczak & Luminet) référencée mais accessible après connexion/accord, usage commercial interdit sans licence.",
+      "en": "TEIQue-SF access requires registration for research use; commercial use is paid; no open free test."
+    }
+  },
+  "wleis": {
+    "fr": [
+      {
+        "label": "WLEIS en anglais (test en ligne gratuit, MatchyMatch)",
+        "url": "https://www.matchymatch.co.uk/emotional-intelligence-test/test",
+        "kind": "free-online"
+      }
+    ],
+    "en": [
+      {
+        "label": "Free online WLEIS (PsyTests)",
+        "url": "https://psytests.org/eq/wleisen.html",
+        "kind": "free-online"
+      }
+    ],
+    "note": {
+      "fr": "Aucune version française publique trouvée ; test anglais gratuit, anonyme, 16 items (MatchyMatch), et version en ligne gratuite sur PsyTests.",
+      "en": "No open official form found; free anonymous online version (PsyTests)."
+    }
+  },
+  "bpaq": {
+    "fr": [
+      {
+        "label": "BPAQ en français (test en ligne, IDRlabs)",
+        "url": "https://www.idrlabs.com/fr/buss-perry-aggression-questionnaire/test.php",
+        "kind": "free-online"
+      }
+    ],
+    "en": [
+      {
+        "label": "Free BPAQ form (UNC Wilmington, PDF)",
+        "url": "https://people.uncw.edu/hakanr/documents/aggressbussandPerry.pdf",
+        "kind": "free-pdf"
+      },
+      {
+        "label": "Free online BPAQ (PsyTests)",
+        "url": "https://psytests.org/confl/bpaqen.html",
+        "kind": "free-online"
+      }
+    ],
+    "note": {
+      "fr": "Adaptation française en ligne gratuite, sans inscription (IDRlabs, non officielle ; 29 items).",
+      "en": "Free PDF form (UNC Wilmington) and free anonymous online version (PsyTests)."
+    }
+  },
+  "bsq8": {
+    "fr": [
+      {
+        "label": "BSQ-8C : informations officielles et licence (Mapi/ePROVIDE)",
+        "url": "https://eprovide.mapi-trust.org/instruments/body-shape-questionnaire-8-item-version-c",
+        "kind": "paid-info"
+      }
+    ],
+    "en": [
+      {
+        "label": "Official BSQ-8C information (Mapi ePROVIDE)",
+        "url": "https://eprovide.mapi-trust.org/instruments/body-shape-questionnaire-8-item-version-c",
+        "kind": "paid-info"
+      }
+    ],
+    "note": {
+      "fr": "Traductions françaises (France/Suisse) disponibles uniquement via Mapi ; compte gratuit pour usage non commercial, autorisation requise pour diffusion publique.",
+      "en": "BSQ-8C is managed by Mapi; free registration is required to download for non-commercial use; no open online test."
+    }
+  },
+  "eds21": {
+    "fr": [
+      {
+        "label": "EDS-21 officiel en anglais (PDF, PhenX Toolkit)",
+        "url": "https://phenxtoolkit.org/toolkit_content/PDF/PX650201.pdf",
+        "kind": "official-pdf"
+      }
+    ],
+    "en": [
+      {
+        "label": "Official EDS-21 form (PhenX, PDF)",
+        "url": "https://phenxtoolkit.org/toolkit_content/PDF/PX650201.pdf",
+        "kind": "official-pdf"
+      }
+    ],
+    "note": {
+      "fr": "Formulaire officiel PhenX en anglais, téléchargeable gratuitement ; une version française validée (EDS-R, Kern 2007) existe mais n'est pas diffusée librement.",
+      "en": "Official PhenX PDF form, free to download. A validated French version (EDS-R, Kern 2007) exists but is not freely distributed."
+    }
+  },
+  "pcs": {
+    "fr": [
+      {
+        "label": "PCS : informations officielles et licence (Mapi/ePROVIDE)",
+        "url": "https://eprovide.mapi-trust.org/instruments/pain-catastrophizing-scale",
+        "kind": "paid-info"
+      }
+    ],
+    "en": [
+      {
+        "label": "Official PCS information (Mapi ePROVIDE)",
+        "url": "https://eprovide.mapi-trust.org/instruments/pain-catastrophizing-scale",
+        "kind": "paid-info"
+      }
+    ],
+    "note": {
+      "fr": "Échelle sous licence Mapi ; autorisation requise pour toute reproduction, y compris la version française.",
+      "en": "PCS is licensed and distributed by Mapi Research Trust; permission required; no open free version."
+    }
+  },
+  "sir": {
+    "fr": [
+      {
+        "label": "SI-R en français (test en ligne, Psychomédia)",
+        "url": "https://www.psychomedia.qc.ca/tests/inventaire-d-accumulation",
+        "kind": "free-online"
+      }
+    ],
+    "en": [
+      {
+        "label": "Free SI-R form (PsychDB PDF)",
+        "url": "https://www.psychdb.com/_media/ocd/saving-inventory-revised.pdf",
+        "kind": "free-pdf"
+      }
+    ],
+    "note": {
+      "fr": "Test français gratuit sans inscription (23 items, Psychomédia) ; traduction non validée de Psychomédia.",
+      "en": "Free 23-item PDF version (PsychDB mirror); copyrighted items, so the form is only linked. A French online version is available on Psychomédia."
+    }
+  },
+  "tai": {
+    "fr": [
+      {
+        "label": "TAI : licence officielle (Mind Garden)",
+        "url": "https://www.mindgarden.com/150-test-anxiety-inventory",
+        "kind": "paid-info"
+      }
+    ],
+    "en": [
+      {
+        "label": "Official TAI information (Mind Garden)",
+        "url": "https://www.mindgarden.com/150-test-anxiety-inventory",
+        "kind": "paid-info"
+      }
+    ],
+    "note": {
+      "fr": "Échelle sous licence Mind Garden, payante ; pas de version gratuite officielle en français.",
+      "en": "TAI is licensed by Mind Garden; purchase required; no free official version."
+    }
+  },
+  "zbi12": {
+    "fr": [
+      {
+        "label": "ZBI-12 : informations officielles et licence (Mapi/ePROVIDE)",
+        "url": "https://eprovide.mapi-trust.org/instruments/zarit-burden-interview",
+        "kind": "paid-info"
+      }
+    ],
+    "en": [
+      {
+        "label": "Free ZBI-12 form (CGA Toolkit, PDF)",
+        "url": "https://www.cgakit.com/_files/ugd/2a1cfa_1511c0ef857142ccae1762d245713333.pdf",
+        "kind": "free-pdf"
+      },
+      {
+        "label": "Official ZBI information (Mapi ePROVIDE)",
+        "url": "https://eprovide.mapi-trust.org/instruments/zarit-burden-interview",
+        "kind": "paid-info"
+      }
+    ],
+    "note": {
+      "fr": "ZBI-12 sous licence Mapi ; usage gratuit pour cliniciens et recherche non financée, autorisation requise pour une diffusion publique.",
+      "en": "ZBI-12 is copyrighted; free for clinicians and non-funded research, other uses require Mapi permission."
+    }
+  }
+}

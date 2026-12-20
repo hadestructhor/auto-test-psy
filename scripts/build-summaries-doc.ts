@@ -5,7 +5,7 @@
  *   bun run docs
  */
 import { mkdirSync, writeFileSync } from 'node:fs'
-import { categories, nssGuide, summaries, tests, txt } from '../src/lib/data.ts'
+import { categories, nssGuide, officialLinks, summaries, tests, txt } from '../src/lib/data.ts'
 
 const lines: string[] = []
 const push = (...s: string[]) => lines.push(...s)
@@ -60,7 +60,14 @@ push(
   '',
   ...tests
     .filter((t) => t.restricted)
-    .map((t) => `- \`${t.id}\` — ${txt(t.name, 'fr')} : ${txt(t.credit, 'fr')}`),
+    .map((t) => {
+      const o = officialLinks[t.id]
+      const linkText = (lang: 'fr' | 'en') =>
+        (o?.[lang] ?? []).map((l) => `[${l.label}](${l.url})`).join(' · ')
+      return `- \`${t.id}\` — ${txt(t.name, 'fr')} : ${txt(t.credit, 'fr')}\n  - **Lien de test (FR) :** ${linkText('fr')}\n  - **Test link (EN):** ${linkText('en')}${
+        o?.note ? `\n  - **Note :** ${o.note.fr} / ${o.note.en}` : ''
+      }`
+    }),
   '',
   '### Tests publics avec mention / Public tests with a credit notice',
   '',
@@ -98,6 +105,19 @@ for (const category of categories) {
     )
     if (test.credit) {
       push(`**Mentions (FR) —** ${txt(test.credit, 'fr')}`, '', `**Credits (EN) —** ${txt(test.credit, 'en')}`, '')
+    }
+    if (test.restricted) {
+      const o = officialLinks[test.id]
+      if (o) {
+        push(
+          '- **Passer le test (FR) :** ' +
+            o.fr.map((l) => `[${l.label}](${l.url})`).join(' · '),
+          '- **Take the test (EN):** ' +
+            o.en.map((l) => `[${l.label}](${l.url})`).join(' · '),
+          ...(o.note ? [`- **Note :** ${o.note.fr} / ${o.note.en}`] : []),
+          '',
+        )
+      }
     }
     if (s) {
       push(

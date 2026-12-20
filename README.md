@@ -48,6 +48,7 @@ src/
     meanings.json       « Ce que ça veut dire » par test
     summaries.json      Résumé FR/EN + liens « pour aller plus loin » FR/EN par test
     nss-guide.json      Explication du spectre narcissique (ND / HN / EN, degrés 0–10)
+    official-links.json Liens officiels FR/EN pour passer les tests restreints (sans items)
     time.json           Durée estimée par test
     ui.json             Textes de la page d'origine (avertissement, crise…)
   lib/
@@ -144,9 +145,14 @@ autorisation requise, usage recherche/clinique seulement) portent
 l'AQ-10/AQ-50, l'EQ-10/EQ-40, le TEIQue-SF, le BPAQ, le PCS, le TAI, le SIR, etc.
 
 Dans le build public, ces tests restent **référencés** : ils apparaissent comme
-**fiches de référence** (description, résumé, limites, mentions de droits et
-liens vers les formulaires officiels), **sans aucun item reproduit**. En local,
-`bun dev` affiche le questionnaire interactif complet.
+**fiches de référence** (description, résumé, limites, mentions de droits,
+liens vers les formulaires officiels), **sans aucun item reproduit**. Un bloc
+**« Passer le test (officiel ou gratuit) »** propose dans chaque langue un lien
+officiel gratuit (test en ligne ou PDF) ; quand le test est payant ou sous
+licence, il pointe vers la page d'information officielle et le signale (badge
+« Payant / sous licence »). Les liens sont dans
+`src/data/official-links.json`. En local, `bun dev` affiche le questionnaire
+interactif complet.
 
 Trois tests initialement restreints ont été vérifiés comme réutilisables
 publiquement avec attribution et sont donc redevenus interactifs :
