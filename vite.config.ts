@@ -7,10 +7,10 @@ import { defineConfig, loadEnv, type Plugin } from 'vite'
 const testsFile = path.resolve(import.meta.dirname, 'src/data/tests.json')
 
 /** Strips restricted items so the test stays available as a reference sheet. */
-function stripRestrictedItems<T extends { restricted?: boolean; items?: unknown[] }>(
+function stripRestrictedItems<T extends { restricted?: boolean; publicAllowed?: boolean; items?: unknown[] }>(
   test: T,
 ): T {
-  if (!test.restricted) return test
+  if (!test.restricted || test.publicAllowed) return test
   return { ...test, items: [], values: [], options: [], optionsFr: [], bands: undefined }
 }
 

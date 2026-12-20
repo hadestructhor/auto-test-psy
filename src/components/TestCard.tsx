@@ -28,7 +28,7 @@ export function TestCard({ test, done, onStart }: Props) {
             </Badge>
           )}
           {isInfo && !test.restricted && <Badge variant="outline" className="font-normal">{t('common.info')}</Badge>}
-          {test.restricted && (
+          {test.restricted && !test.publicAllowed && (
             <Badge variant="outline" className="border-amber-300 bg-amber-50 font-normal text-amber-800">
               {isInfo ? t('home.referenceBadge') : t('test.localOnly')}
             </Badge>

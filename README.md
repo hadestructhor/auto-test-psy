@@ -160,12 +160,21 @@ publiquement avec attribution et sont donc redevenus interactifs :
 (Bratko & Cetina 2021, CC BY-NC-SA 4.0) et **FTND** (reproduction autorisée sans
 permission avec citation, selon le NIDA CTN Library).
 
-Le build est piloté par un feature flag, `VITE_SHOW_RESTRICTED_TESTS` :
+### Activer un test restreint après autorisation / Activating a restricted test after permission
+
+Pour rendre un test restreint interactif dans le build public une fois
+l'autorisation écrite obtenue : ajoutez `"publicAllowed": true` sur son objet
+dans `src/data/tests.json` (à côté de `"restricted": true`), mettez à jour son
+`credit`, puis relancez `bun run check` et `bun run build`. Le test redevient
+alors interactif avec sa mention, sans toucher au code. Sans ce champ, il reste
+en fiche de référence publique et interactif en local uniquement.
+
+Le feature flag `VITE_SHOW_RESTRICTED_TESTS` reste le réglage global :
 
 | Commande | Tests restreints |
 | --- | --- |
 | `bun dev` | questionnaire interactif complet (défaut en développement) |
-| `bun run build` | fiches de référence publiques, sans items (défaut en production) |
+| `bun run build` | fiches de référence publiques, sans items (défaut en production) — sauf tests `publicAllowed: true` |
 | `VITE_SHOW_RESTRICTED_TESTS=false bun dev` | fiches de référence aussi en local |
 | `VITE_SHOW_RESTRICTED_TESTS=true bun run build` | questionnaire complet dans un build de test local |
 

@@ -54,6 +54,9 @@ for (const test of tests) {
       fail(`${test.id}: credit not bilingual`)
     }
   }
+  if (test.publicAllowed && !test.restricted) {
+    fail(`${test.id}: publicAllowed only applies to restricted tests`)
+  }
   if (test.restricted) {
     if (test.items.length === 0) fail(`${test.id}: info-only sheets should not be restricted`)
     if (!test.credit) fail(`${test.id}: restricted test needs a credit/permission notice`)
@@ -142,8 +145,9 @@ if (issues.length) {
   process.exit(1)
 }
 const restricted = tests.filter((t) => t.restricted)
-const interactive = tests.filter((t) => !t.restricted && t.items.length > 0)
+const cleared = restricted.filter((t) => t.publicAllowed)
+const interactive = tests.filter((t) => (t.restricted ? t.publicAllowed : t.items.length > 0))
 const infoSheets = tests.filter((t) => t.items.length === 0 && !t.restricted)
 console.log(
-  `✓ catalogue OK: ${tests.length} tests (${restricted.length} restricted: interactive locally, reference sheets in public build; ${interactive.length} public interactive; ${infoSheets.length} info sheets), ${categoriesById.size} categories, ${Object.keys(summaries).length} summaries`,
+  `✓ catalogue OK: ${tests.length} tests (${restricted.length} restricted: ${cleared.length} authorized public, ${restricted.length - cleared.length} reference sheets; ${interactive.length} public interactive; ${infoSheets.length} info sheets), ${categoriesById.size} categories, ${Object.keys(summaries).length} summaries`,
 )

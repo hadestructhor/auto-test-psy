@@ -91,7 +91,11 @@ for (const category of categories) {
       `#### ${txt(test.name, 'fr')} / ${txt(test.name, 'en')}`,
       '',
       `\`${test.id}\` · ${test.items.length ? `${test.items.length} items` : 'fiche / information sheet'}${
-        test.restricted ? ' · **fiche de référence publique sans items / public reference sheet, no items**' : ''
+        test.restricted
+          ? test.publicAllowed
+            ? ' · **autorisé publiquement / cleared for public build**'
+            : ' · **fiche de référence publique sans items / public reference sheet, no items**'
+          : ''
       }`,
       '',
       `**FR —** ${s?.summary.fr ?? ''}`,

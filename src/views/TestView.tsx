@@ -115,7 +115,7 @@ export function TestView({ testId, onBack }: Props) {
         <div className="mb-2 flex flex-wrap items-center gap-2">
           <Badge variant="secondary">{categoryName(test.cat, lang)}</Badge>
           {infoOnly && !test.restricted && <Badge variant="outline">{t('common.info')}</Badge>}
-          {test.restricted && (
+          {test.restricted && !test.publicAllowed && (
             <Badge variant="outline" className="border-amber-300 bg-amber-50 text-amber-800">
               {infoOnly ? t('home.referenceBadge') : t('test.localOnly')}
             </Badge>

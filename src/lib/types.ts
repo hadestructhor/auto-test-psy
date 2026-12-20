@@ -42,8 +42,13 @@ export interface Test {
   limit: Localized
   /** Legal / attribution notice shown on the test sheet. */
   credit?: Localized
-  /** Copyrighted or permission-only test: hidden from the public build, kept in local dev. */
+  /** Copyrighted or permission-only test: reference sheet in public build, full items kept in local dev. */
   restricted?: boolean
+  /**
+   * Set to true once written permission / a public licence is obtained for a
+   * restricted test: its items then stay interactive in the public build too.
+   */
+  publicAllowed?: boolean
   links: [string, string][]
 }
 
