@@ -122,12 +122,12 @@ export function TestView({ testId, onBack }: Props) {
   }
 
   return (
-    <div className="mx-auto w-full max-w-3xl px-4 py-8">
-      <Button variant="ghost" size="sm" onClick={onBack} className="-ml-2 mb-4 text-muted-foreground">
+    <div className="mx-auto w-full max-w-3xl px-4 pt-4 pb-8 sm:pt-6">
+      <Button variant="ghost" size="sm" onClick={onBack} className="-ml-2 mb-2 text-muted-foreground">
         <ArrowLeft className="size-4" /> {t('test.back')}
       </Button>
 
-      <header className="mb-6">
+      <header className="mb-4">
         <div className="mb-2 flex flex-wrap items-center gap-2">
           <Badge variant="secondary">{categoryName(test.cat, lang)}</Badge>
           {infoOnly && !test.restricted && <Badge variant="outline">{t('common.info')}</Badge>}
@@ -145,17 +145,6 @@ export function TestView({ testId, onBack }: Props) {
         <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">{txt(test.name, lang)}</h1>
         {test.sub && <p className="mt-1 text-sm text-muted-foreground">{txt(test.sub, lang)}</p>}
       </header>
-
-      {summary && !infoOnly && (
-        <Card className="mb-6 border-primary/15 bg-muted/30">
-          <CardContent className="pt-6 text-sm leading-relaxed">
-            <h2 className="mb-1 text-xs font-semibold tracking-wide text-foreground uppercase">
-              {t('test.summary')}
-            </h2>
-            <p className="text-muted-foreground">{summary.summary[lang]}</p>
-          </CardContent>
-        </Card>
-      )}
 
       {infoOnly ? (
         <Card>
@@ -199,78 +188,95 @@ export function TestView({ testId, onBack }: Props) {
         </Card>
       ) : (
         <>
-          <Card className="mb-6">
-            <CardContent className="space-y-3 pt-6">
-              <div className="flex items-center justify-between text-sm">
-                <span className="text-muted-foreground">
-                  <b className="text-foreground">{answered}</b> / {total} {t('test.answered')}
-                </span>
-                {complete ? (
-                  <Button size="sm" onClick={calculate}>
-                    <ListChecks className="size-4" /> {t('test.calculate')}
-                  </Button>
-                ) : (
-                  <span className="text-xs text-muted-foreground">{t('test.needAll')}</span>
-                )}
+          <div className="mb-6">
+            <div className="sticky top-14 z-30 rounded-xl border bg-background/95 shadow-sm backdrop-blur supports-[backdrop-filter]:bg-background/85">
+              <div className="space-y-2.5 p-3 sm:p-4">
+                <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
+                  <div className="flex items-center gap-2">
+                    <span className="text-muted-foreground">
+                      <b className="text-foreground">{answered}</b> / {total} {t('test.answered')}
+                    </span>
+                    <Badge variant="secondary" className="font-mono text-[11px] font-normal">
+                      {Math.round((answered / total) * 100)} %
+                    </Badge>
+                  </div>
+                  {complete ? (
+                    <Button size="sm" onClick={calculate}>
+                      <ListChecks className="size-4" /> {t('test.calculate')}
+                    </Button>
+                  ) : (
+                    <span className="text-xs text-muted-foreground">{t('test.needAll')}</span>
+                  )}
+                </div>
+                <Progress value={(100 * answered) / total} />
               </div>
-              <Progress value={(100 * answered) / total} />
-            </CardContent>
-          </Card>
+            </div>
 
-          <div className="space-y-4">
-            {test.items.map((item, i) => {
-              const opts = optionsForLang(test, i, lang)
-              return (
-                <Card key={i} id={`q-${i}`} className={cn(answers[i] !== null && 'border-muted-foreground/20')}>
-                  <CardHeader className="gap-2 pb-3">
-                    <div className="flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
-                      <span className="font-mono">{i + 1} / {total}</span>
-                      {item.section && <Badge variant="outline" className="font-normal">{item.section}</Badge>}
-                      {item.group && <Badge variant="secondary" className="font-normal">{item.group}</Badge>}
-                    </div>
-                    <CardTitle id={`q-${i}-label`} className="text-base leading-relaxed font-medium">
-                      {itemText(test, i, lang)}
-                    </CardTitle>
-                  </CardHeader>
-                  <CardContent>
-                    <div role="radiogroup" aria-labelledby={`q-${i}-label`} className="grid gap-2">
-                      {opts.map((opt, j) => {
-                        const checked = answers[i] === j
-                        return (
-                          <button
-                            key={j}
-                            type="button"
-                            role="radio"
-                            aria-checked={checked}
-                            onClick={() => choose(i, j)}
-                            className={cn(
-                              'flex w-full items-start gap-3 rounded-lg border p-3 text-left text-sm transition-colors hover:bg-muted/60',
-                              checked && 'border-primary bg-primary/5 ring-1 ring-primary/30',
-                            )}
-                          >
-                            <span
+            <div
+              data-testid="questions-scroll"
+              className="mt-3 max-h-[calc(100dvh-17rem)] min-h-[280px] space-y-3 overflow-y-auto overscroll-contain rounded-xl border bg-muted/20 p-3 sm:space-y-4 sm:p-4"
+            >
+              {test.items.map((item, i) => {
+                const opts = optionsForLang(test, i, lang)
+                return (
+                  <Card
+                    key={i}
+                    id={`q-${i}`}
+                    className={cn(
+                      'scroll-mt-28 shadow-none',
+                      answers[i] !== null && 'border-primary/25 bg-background',
+                    )}
+                  >
+                    <CardHeader className="gap-2 pb-3">
+                      <div className="flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
+                        <span className="font-mono">{i + 1} / {total}</span>
+                        {item.section && <Badge variant="outline" className="font-normal">{item.section}</Badge>}
+                        {item.group && <Badge variant="secondary" className="font-normal">{item.group}</Badge>}
+                      </div>
+                      <CardTitle id={`q-${i}-label`} className="text-base leading-relaxed font-medium">
+                        {itemText(test, i, lang)}
+                      </CardTitle>
+                    </CardHeader>
+                    <CardContent>
+                      <div role="radiogroup" aria-labelledby={`q-${i}-label`} className="grid gap-2">
+                        {opts.map((opt, j) => {
+                          const checked = answers[i] === j
+                          return (
+                            <button
+                              key={j}
+                              type="button"
+                              role="radio"
+                              aria-checked={checked}
+                              onClick={() => choose(i, j)}
                               className={cn(
-                                'mt-0.5 flex size-4 shrink-0 items-center justify-center rounded-full border',
-                                checked && 'border-primary',
+                                'flex w-full items-start gap-3 rounded-lg border p-3 text-left text-sm transition-colors hover:bg-muted/60',
+                                checked && 'border-primary bg-primary/5 ring-1 ring-primary/30',
                               )}
                             >
-                              {checked && <span className="size-2 rounded-full bg-primary" />}
-                            </span>
-                            <span>{opt}</span>
-                          </button>
-                        )
-                      })}
-                    </div>
-                  </CardContent>
-                </Card>
-              )
-            })}
-          </div>
+                              <span
+                                className={cn(
+                                  'mt-0.5 flex size-4 shrink-0 items-center justify-center rounded-full border',
+                                  checked && 'border-primary',
+                                )}
+                              >
+                                {checked && <span className="size-2 rounded-full bg-primary" />}
+                              </span>
+                              <span>{opt}</span>
+                            </button>
+                          )
+                        })}
+                      </div>
+                    </CardContent>
+                  </Card>
+                )
+              })}
 
-          <div className="mt-6 flex justify-center">
-            <Button size="lg" onClick={calculate} disabled={!complete}>
-              <ListChecks className="size-4" /> {t('test.calculate')}
-            </Button>
+              <div className="flex justify-center pt-2 pb-1">
+                <Button size="lg" onClick={calculate} disabled={!complete}>
+                  <ListChecks className="size-4" /> {t('test.calculate')}
+                </Button>
+              </div>
+            </div>
           </div>
 
           {result && (
@@ -392,6 +398,7 @@ export function TestView({ testId, onBack }: Props) {
       <Card className="mt-8">
         <CardContent className="space-y-4 pt-6 text-sm leading-relaxed">
           {guide && <SpectrumGuide guide={guide} lang={lang} />}
+          {summary && !infoOnly && <Section title={t('test.summary')} body={summary.summary[lang]} />}
           <Section title={t('test.about')} body={txt(test.desc, lang)} />
           <Section title={t('test.howItWorks')} body={txt(test.what, lang)} />
           <Section title={t('test.limits')} body={txt(test.limit, lang)} />
