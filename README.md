@@ -13,6 +13,7 @@ aucune donnée n'est envoyée à un serveur.
 - **Vite 8** + **React 19** + **TypeScript**
 - **Tailwind CSS v4**
 - **[shadcn/ui](https://ui.shadcn.com)** (style `radix-nova`, icônes Lucide)
+- **pdfmake** pour l’export PDF côté client (mobile compris)
 - **Playwright** pour le test de fumée de bout en bout
 
 ## Démarrage
@@ -58,6 +59,7 @@ src/
     storage.ts          localStorage (profils, résultats, langue)
     app-context.tsx     État global React (profils, résultats, langue)
     export.ts           Exports JSON/CSV (catalogue, résultats, questions+réponses)
+    pdf.ts              Export PDF côté client (pdfmake, import dynamique)
     share-codec.ts      Codec binaire réversible des résultats pour URL (v2)
     share-url.ts        Construction / lecture des liens `#/r/...`
     history.ts          Regroupement et tri des tentatives (dernier par test)
@@ -83,11 +85,11 @@ docs/
 
 ## Données
 
-Les 90 questionnaires et leurs textes bilingues ont été **extraits de
-`/home/hades/auto-test.html`**, qui reste inchangé et sert de source de vérité.
-`scoring.ts` est un portage fidèle de la fonction de score de cette page,
-vérifié par comparaison automatique (1280 cas aléatoires sur les 90 tests, en
-français et en anglais : 0 écart).
+Les 90 questionnaires et leurs textes bilingues sont embarqués dans
+`src/data/tests.json`, source de vérité de l'application. `scoring.ts` est un
+portage fidèle de la fonction de score d'origine, vérifié par comparaison
+automatique (1280 cas aléatoires sur les 90 tests, en français et en anglais :
+0 écart).
 
 ### Modèle d'un test
 
@@ -225,9 +227,9 @@ profil supprime ses résultats. Vider les données du site efface tout :
 Depuis l'onglet **Résultats** (filtres appliqués) :
 
 - **Tous les tests + questions** (JSON ou CSV) : catalogue complet, résumé et liens FR/EN, options FR/EN et clé de score.
+- **Exporter PDF** : PDF généré côté client avec `pdfmake` (texte sélectionnable, accents français, pagination, en-tête/pied de page), sans serveur ni dialogue d'impression — fonctionne aussi sur mobile. Le PDF contient la synthèse et le détail par test (score, interprétation, repère).
 - **Résultats filtrés** (JSON ou CSV) : date, profil, test, score, interprétation.
 - **Questions + réponses + scores** (JSON ou CSV) : chaque réponse donnée, question par question.
-- **Imprimer** (via la boîte de dialogue du navigateur).
 
 Le JSON des résultats peut être réimporté dans **À propos → Importer des résultats**,
 y compris sur une autre machine.
@@ -266,8 +268,9 @@ https://<user>.github.io/auto-test-psy/#/r/all/<code>?name=Sophie%20Martinez
   générée en direct avec compteur de caractères et bouton copier.
 - **Page de décodage** : `#/r/...` affiche une page lecture seule (nom ou
   « Résultat anonyme », date, score, bande, interprétation, résumé), avec
-  impression/PDF et import dans les résultats locaux. Un code invalide affiche
-  un message propre. Mention : résultat déclaré, non certifié.
+  avec export PDF côté client (`pdfmake`) et import dans les résultats locaux.
+  Un code invalide affiche un message propre. Mention : résultat déclaré, non
+  certifié.
 - **Codec binaire v2** (`src/lib/share-codec.ts`) : version 2 bits, mode 2 bits
   (single / liste / bitmap / tous), date optionnelle, index de test 7 bits
   (80 tests partageables), score sur `ceil(log2(max+1))` bits par test, date en
@@ -279,6 +282,24 @@ https://<user>.github.io/auto-test-psy/#/r/all/<code>?name=Sophie%20Martinez
   `atp_results` (date ISO avec secondes). La fiche d'un test et l'onglet
   **Résultats** (groupés par test, en accordéon) affichent le résultat le plus
   récent en premier et permettent de dérouler/choisir les anciennes tentatives.
+
+## UI, responsive et accessibilité
+
+- Palette sobre teal/surface claire inspirée de Material Design 3 (hiérarchie,
+  cartes, surfaces tonales, états actifs visibles), sans surcharge décorative.
+- **Mobile** : navigation principale en barre inférieure fixe (4 onglets avec
+  labels), en-tête compact (profil + langue), filtres en grille 2 colonnes,
+  cibles tactiles agrandies (`h-10`/`h-11`), listes en accordéons.
+- **Tablette / ordinateur** : navigation supérieure complète, grilles 2/3
+  colonnes, résultats groupés par test avec historique dépliable.
+- **Passage de test** : barre de progression collante en haut et panneau de
+  questions défilant seul (`max-height` adapté au viewport), options tactiles
+  de 44 px minimum.
+- Accessibilité : labels `aria-label` sur les contrôles icônes, `aria-current`
+  sur la navigation, `aria-pressed` sur les filtres, focus visible, contrastes
+  renforcés, `lang` du document mis à jour avec la langue, titres de page
+  dynamiques, textes d'alerte lisibles, dialogues limités en hauteur avec
+  défilement. Aucune information critique n'est portée par la couleur seule.
 
 ## Déploiement GitHub Pages
 
@@ -324,7 +345,8 @@ JSON puis réimportez-les depuis **À propos → Importer des résultats**.
 
 ## Provenance et limites
 
-- Page d'origine conservée : `/home/hades/auto-test.html`.
+- Catalogue figé dans `src/data/tests.json` (90 tests, 32 thèmes), sans
+  dépendance à une page externe à l’exécution.
 - Les questionnaires citent leurs auteurs et des sources ; 45 tests portent une
   mention `credit` et les autres sont libres ou du domaine public (voir chaque
   fiche dans l'application).

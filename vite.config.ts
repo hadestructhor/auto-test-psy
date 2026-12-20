@@ -52,7 +52,7 @@ export default defineConfig(({ command, mode }) => {
     build: {
       // The 90-test catalogue (bilingual items) dominates the bundle on purpose:
       // it ships as static data so the app works offline and without a server.
-      chunkSizeWarningLimit: 1200,
+      chunkSizeWarningLimit: 1300,
     },
   }
 })

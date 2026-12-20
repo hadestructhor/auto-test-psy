@@ -50,13 +50,13 @@ export function ProfilesView() {
   }
 
   return (
-    <div className="mx-auto w-full max-w-6xl px-4 py-8">
-      <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
+    <div className="mx-auto w-full max-w-6xl px-4 pt-5 pb-8 sm:pt-8">
+      <div className="mb-5 flex flex-col gap-3 sm:mb-6 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">{t('nav.profiles')}</h1>
           <p className="mt-1 text-sm text-muted-foreground">{t('profile.savedOnDevice')}</p>
         </div>
-        <Button onClick={() => { setEditing(null); setDialogOpen(true) }}>
+        <Button className="h-10 w-full sm:w-auto" onClick={() => { setEditing(null); setDialogOpen(true) }}>
           <Plus className="size-4" /> {t('profile.create')}
         </Button>
       </div>
@@ -66,7 +66,7 @@ export function ProfilesView() {
       ) : (
         <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {profiles.map((p) => (
-            <Card key={p.id} className={p.id === activeProfileId ? 'border-primary/60 shadow-sm' : ''}>
+            <Card key={p.id} className={`rounded-2xl shadow-sm ${p.id === activeProfileId ? 'border-primary/40 ring-primary/25' : ''}`}>
               <CardHeader className="pb-2">
                 <CardTitle className="flex items-center gap-2 text-base">
                   <span className="flex size-8 items-center justify-center rounded-full bg-secondary">
@@ -86,24 +86,25 @@ export function ProfilesView() {
                 </p>
               </CardContent>
               <Separator />
-              <CardFooter className="flex flex-wrap gap-2 pt-3">
+              <CardFooter className="flex flex-wrap gap-2 bg-muted/30 pt-3">
                 <Button
                   size="sm"
                   variant={p.id === activeProfileId ? 'secondary' : 'default'}
                   disabled={p.id === activeProfileId}
                   onClick={() => setActiveProfile(p.id)}
+                  className="h-9 flex-1 sm:flex-none"
                 >
                   <Check className="size-4" /> {t('profile.setActive')}
                 </Button>
-                <Button size="sm" variant="outline" onClick={() => { setEditing(p); setDialogOpen(true) }}>
+                <Button size="sm" variant="outline" className="size-9" onClick={() => { setEditing(p); setDialogOpen(true) }} aria-label={t('profile.rename')}>
                   <Pencil className="size-4" />
                 </Button>
                 <Button
                   size="sm"
                   variant="ghost"
-                  className="text-destructive hover:text-destructive"
+                  className="size-9 text-destructive hover:text-destructive"
                   onClick={() => setToDelete(p)}
-                  aria-label={t('profile.delete')}
+                  aria-label={`${t('profile.delete')} — ${p.name}`}
                 >
                   <Trash2 className="size-4" />
                 </Button>
@@ -115,13 +116,13 @@ export function ProfilesView() {
 
       <ProfileDialog open={dialogOpen} onOpenChange={setDialogOpen} profile={editing} />
 
-      <Card className="mt-6">
+      <Card className="mt-6 rounded-2xl bg-muted/30 shadow-none sm:mt-8">
         <CardHeader className="pb-3">
           <CardTitle className="text-base">{t('backup.title')}</CardTitle>
-          <p className="text-sm text-muted-foreground">{t('backup.hint')}</p>
+          <p className="text-xs leading-relaxed text-muted-foreground sm:text-sm">{t('backup.hint')}</p>
         </CardHeader>
-        <CardContent className="flex flex-wrap items-center gap-2">
-          <Button variant="outline" onClick={exportAll}>
+        <CardContent className="flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:items-center">
+          <Button variant="outline" onClick={exportAll} className="h-10 w-full sm:w-auto">
             <Download className="size-4" /> {t('backup.export')}
           </Button>
           <input
@@ -131,10 +132,10 @@ export function ProfilesView() {
             className="hidden"
             onChange={(e) => onImportFile(e.target.files?.[0])}
           />
-          <Button variant="outline" onClick={() => importRef.current?.click()}>
+          <Button variant="outline" onClick={() => importRef.current?.click()} className="h-10 w-full sm:w-auto">
             <FileUp className="size-4" /> {t('backup.import')}
           </Button>
-          <span className="text-xs text-muted-foreground">{t('backup.formatHint')}</span>
+          <span className="text-xs text-muted-foreground sm:ml-1">{t('backup.formatHint')}</span>
         </CardContent>
       </Card>
 

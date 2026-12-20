@@ -4,11 +4,13 @@ import {
   ChevronDown,
   Download,
   Eye,
-  Printer,
+  FileDown,
+  Loader2,
   Search,
   Share2,
   Trash2,
 } from 'lucide-react'
+import { toast } from 'sonner'
 import { ShareDialog } from '@/components/ShareDialog'
 import {
   AlertDialog,
@@ -58,6 +60,7 @@ import {
   exportResultsJson,
 } from '@/lib/export'
 import { groupHistory } from '@/lib/history'
+import { exportPdf } from '@/lib/pdf'
 import type { ShareResult } from '@/lib/share-codec'
 import type { SavedResult } from '@/lib/types'
 
@@ -72,6 +75,7 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
   const [confirmDeleteAll, setConfirmDeleteAll] = useState(false)
   const [selectedByTest, setSelectedByTest] = useState<Record<string, string>>({})
   const [shareTargets, setShareTargets] = useState<ShareResult[] | null>(null)
+  const [pdfBusy, setPdfBusy] = useState(false)
 
   const profileName = (id: string) => profiles.find((p) => p.id === id)?.name ?? '?'
 
@@ -123,27 +127,55 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
     return { testId: r.testId, score: r.score, date: r.date }
   })
 
+  const exportFilteredPdf = async () => {
+    if (!filtered.length) return
+    setPdfBusy(true)
+    try {
+      const profileIds = new Set(filtered.map((r) => r.profileId))
+      const singleProfile = profileIds.size === 1 ? profiles.find((p) => p.id === [...profileIds][0]) : undefined
+      await exportPdf({
+        entries: filtered.map((r) => ({
+          testId: r.testId,
+          score: r.score,
+          date: r.date,
+          profileName: profileName(r.profileId),
+        })),
+        lang,
+        title: t('results.title'),
+        name: singleProfile?.name,
+        showProfiles: profileIds.size > 1,
+        filename: 'auto-test-psy-resultats',
+      })
+    } catch {
+      toast.error(t('results.pdfError'))
+    } finally {
+      setPdfBusy(false)
+    }
+  }
+
   return (
-    <div className="mx-auto w-full max-w-6xl px-4 py-8">
-      <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
+    <div className="mx-auto w-full max-w-6xl px-4 pt-5 pb-8 sm:pt-8">
+      <div className="mb-5 flex flex-col gap-4 sm:mb-6 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">{t('results.title')}</h1>
           <p className="mt-1 text-sm text-muted-foreground">{t('results.subtitle')}</p>
         </div>
-        <div className="flex flex-wrap items-center gap-2">
+        <div className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:items-center">
           <Button
             variant="outline"
             disabled={!filtered.length}
             onClick={() => setShareTargets(selectedResults)}
+            className="h-10 sm:h-9"
           >
             <Share2 className="size-4" /> {t('results.share')}
           </Button>
-          <Button variant="outline" onClick={() => window.print()}>
-            <Printer className="size-4" /> {t('results.exportPrint')}
+          <Button variant="outline" onClick={exportFilteredPdf} disabled={!filtered.length || pdfBusy} className="h-10 sm:h-9">
+            {pdfBusy ? <Loader2 className="size-4 animate-spin" /> : <FileDown className="size-4" />}
+            <span className="truncate">{pdfBusy ? t('pdf.exporting') : t('results.pdf')}</span>
           </Button>
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
-              <Button>
+              <Button className="col-span-2 h-10 sm:col-span-1 sm:h-9">
                 <Download className="size-4" /> {t('results.export')}
               </Button>
             </DropdownMenuTrigger>
@@ -172,10 +204,10 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
         </div>
       </div>
 
-      <Card className="mb-5">
-        <CardContent className="grid gap-2 pt-6 sm:grid-cols-2 lg:grid-cols-5">
+      <Card className="mb-5 rounded-2xl shadow-sm">
+        <CardContent className="grid grid-cols-2 gap-2.5 p-3 sm:p-4 lg:grid-cols-5">
           <Select value={profileFilter} onValueChange={setProfileFilter}>
-            <SelectTrigger aria-label={t('results.filterProfile')}>
+            <SelectTrigger aria-label={t('results.filterProfile')} className="w-full">
               <SelectValue placeholder={t('results.filterProfile')} />
             </SelectTrigger>
             <SelectContent>
@@ -186,7 +218,7 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
             </SelectContent>
           </Select>
           <Select value={categoryFilter} onValueChange={setCategoryFilter}>
-            <SelectTrigger aria-label={t('results.filterCategory')}>
+            <SelectTrigger aria-label={t('results.filterCategory')} className="w-full">
               <SelectValue placeholder={t('results.filterCategory')} />
             </SelectTrigger>
             <SelectContent>
@@ -197,7 +229,7 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
             </SelectContent>
           </Select>
           <Select value={testFilter} onValueChange={setTestFilter}>
-            <SelectTrigger aria-label={t('results.filterTest')}>
+            <SelectTrigger aria-label={t('results.filterTest')} className="col-span-2 w-full lg:col-span-1">
               <SelectValue placeholder={t('results.filterTest')} />
             </SelectTrigger>
             <SelectContent>
@@ -207,13 +239,14 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
               ))}
             </SelectContent>
           </Select>
-          <div className="relative lg:col-span-2">
+          <div className="relative col-span-2 min-w-0 lg:col-span-2">
             <Search className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground" />
             <Input
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder={t('results.search')}
-              className="pl-9"
+              className="h-11 pl-9 sm:h-10"
+              aria-label={t('results.search')}
             />
           </div>
         </CardContent>
@@ -240,9 +273,14 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
       </div>
 
       {filtered.length === 0 ? (
-        <div className="rounded-lg border border-dashed p-10 text-center">
+        <div className="rounded-2xl border border-dashed bg-card/60 p-10 text-center">
           <p className="font-medium">{t('results.empty')}</p>
           <p className="mt-1 text-sm text-muted-foreground">{t('results.emptyHint')}</p>
+          {hasFilters && (
+            <Button variant="outline" size="sm" onClick={reset} className="mt-4">
+              {t('common.clear')}
+            </Button>
+          )}
         </div>
       ) : (
         <div className="space-y-3">
@@ -255,13 +293,15 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
               <details
                 key={group.testId}
                 open={groupIndex === 0}
-                className="group rounded-xl border bg-card shadow-sm"
+                className="group overflow-hidden rounded-2xl border bg-card shadow-sm"
               >
-                <summary className="flex cursor-pointer list-none flex-wrap items-center gap-3 p-4 [&::-webkit-details-marker]:hidden">
-                  <ChevronDown className="size-4 shrink-0 text-muted-foreground transition-transform group-open:rotate-180" />
+                <summary className="flex cursor-pointer list-none items-start gap-2.5 p-3.5 outline-none focus-visible:ring-2 focus-visible:ring-ring/40 sm:gap-3 sm:p-4 [&::-webkit-details-marker]:hidden">
+                  <ChevronDown className="mt-0.5 size-4 shrink-0 text-muted-foreground transition-transform group-open:rotate-180" />
                   <div className="min-w-0 flex-1">
-                    <div className="flex flex-wrap items-center gap-2">
-                      <span className="font-medium">{test ? txt(test.name, lang) : group.testId}</span>
+                    <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
+                      <span className="text-[15px] font-semibold sm:text-base">
+                        {test ? txt(test.name, lang) : group.testId}
+                      </span>
                       {test && (
                         <Badge variant="secondary" className="font-normal">
                           {categoryName(test.cat, lang)}
@@ -271,7 +311,7 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
                         {group.attempts.length} {t('results.attempts')}
                       </Badge>
                     </div>
-                    <div className="mt-1 flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
+                    <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-muted-foreground">
                       <span>{t('history.latest')} : {fmtDate(latest.date)}</span>
                       <span className="text-foreground">
                         <b>{latest.score}</b> / {latest.max}
@@ -282,20 +322,22 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
                   <Button
                     variant="outline"
                     size="sm"
+                    className="size-9 shrink-0 px-0 sm:h-8 sm:w-auto sm:px-3"
+                    aria-label={t('share.shareLatest')}
                     onClick={(e) => {
                       e.preventDefault()
                       setShareTargets([{ testId: selected.testId, score: selected.score, date: selected.date }])
                     }}
                   >
-                    <Share2 className="size-3.5" /> {t('share.shareLatest')}
+                    <Share2 className="size-3.5" /> <span className="hidden sm:inline">{t('share.shareLatest')}</span>
                   </Button>
                 </summary>
 
                 <Separator />
-                <div className="space-y-2 p-4">
-                  <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-muted-foreground">
+                <div className="space-y-2.5 bg-muted/20 p-3 sm:p-4">
+                  <div className="flex flex-wrap items-center justify-between gap-1.5 text-xs text-muted-foreground">
                     <span>{t('history.hint')}</span>
-                    <span>{t('history.selectHint')}</span>
+                    <span className="hidden sm:inline">{t('history.selectHint')}</span>
                   </div>
                   {group.attempts.map((attempt, index) => {
                     const isSelected = selected.id === attempt.id
@@ -310,7 +352,7 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
                           <Button
                             variant={isSelected ? 'default' : 'outline'}
                             size="sm"
-                            className="h-7 gap-1 px-2 text-xs"
+                            className="h-8 gap-1 px-2.5 text-xs"
                             onClick={() =>
                               setSelectedByTest((prev) => ({ ...prev, [group.testId]: attempt.id }))
                             }
@@ -334,13 +376,13 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
                             {fmtDate(attempt.date)}
                           </span>
                         </div>
-                        <div className="mt-2 flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
-                          <span>{profileName(attempt.profileId)}</span>
-                          <div className="ml-auto flex gap-1">
+                        <div className="mt-2 flex flex-wrap items-center gap-x-2 gap-y-1.5 text-xs text-muted-foreground">
+                          <span className="mr-auto">{profileName(attempt.profileId)}</span>
+                          <div className="flex flex-wrap gap-1">
                             <Button
                               variant="ghost"
                               size="sm"
-                              className="h-7 px-2 text-xs"
+                              className="h-8 px-2 text-xs"
                               onClick={() => setDetail(attempt)}
                             >
                               <Eye className="size-3.5" /> {t('results.view')}
@@ -348,7 +390,7 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
                             <Button
                               variant="ghost"
                               size="sm"
-                              className="h-7 px-2 text-xs"
+                              className="h-8 px-2 text-xs"
                               onClick={() =>
                                 setShareTargets([
                                   { testId: attempt.testId, score: attempt.score, date: attempt.date },
@@ -360,7 +402,7 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
                             <Button
                               variant="ghost"
                               size="sm"
-                              className="h-7 px-2 text-xs text-destructive hover:text-destructive"
+                              className="h-8 px-2 text-xs text-destructive hover:text-destructive"
                               onClick={() => setToDelete(attempt)}
                             >
                               <Trash2 className="size-3.5" /> {t('results.delete')}

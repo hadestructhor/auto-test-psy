@@ -1,5 +1,13 @@
-import { useMemo } from 'react'
-import { ArrowLeft, CalendarDays, Download, Printer, ShieldAlert, UserRound } from 'lucide-react'
+import { useMemo, useState } from 'react'
+import {
+  ArrowLeft,
+  CalendarDays,
+  Download,
+  FileDown,
+  Loader2,
+  ShieldAlert,
+  UserRound,
+} from 'lucide-react'
 import { toast } from 'sonner'
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert'
 import { Badge } from '@/components/ui/badge'
@@ -9,6 +17,7 @@ import { Separator } from '@/components/ui/separator'
 import { useApp } from '@/lib/app-context'
 import { meanings, summaries, testsById, txt, ui } from '@/lib/data'
 import { bandFor } from '@/lib/export'
+import { exportPdf } from '@/lib/pdf'
 import { decodeShareRoute, type ShareRoute } from '@/lib/share-url'
 import type { Lang, SavedResult } from '@/lib/types'
 
@@ -19,6 +28,7 @@ interface Props {
 
 export function SharedResultView({ route, onLeave }: Props) {
   const { t, lang, activeProfileId, importResults } = useApp()
+  const [pdfBusy, setPdfBusy] = useState(false)
 
   const decoded = useMemo(() => {
     try {
@@ -63,13 +73,32 @@ export function SharedResultView({ route, onLeave }: Props) {
     else toast.error(t('shared.importError'))
   }
 
+  const exportSharedPdf = async () => {
+    if (!decoded.ok) return
+    setPdfBusy(true)
+    try {
+      await exportPdf({
+        entries: decoded.results.map((r) => ({ testId: r.testId, score: r.score, date: r.date })),
+        lang,
+        title: t('shared.pdfTitle'),
+        name: route.name,
+        subtitle: t('shared.pdfSubtitle'),
+        filename: 'auto-test-psy-resultats-partages',
+      })
+    } catch {
+      toast.error(t('results.pdfError'))
+    } finally {
+      setPdfBusy(false)
+    }
+  }
+
   return (
-    <div className="mx-auto w-full max-w-3xl px-4 py-8">
+    <div className="mx-auto w-full max-w-3xl px-4 pt-5 pb-8 sm:pt-8">
       <Button variant="ghost" size="sm" onClick={onLeave} className="-ml-2 mb-4 text-muted-foreground">
         <ArrowLeft className="size-4" /> {t('shared.backApp')}
       </Button>
 
-      <div className="mb-5 flex flex-wrap items-start justify-between gap-3">
+      <div className="mb-5 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-start sm:justify-between">
         <div>
           <div className="mb-1 flex flex-wrap items-center gap-2">
             <Badge variant="secondary">{t('shared.badge')}</Badge>
@@ -85,9 +114,10 @@ export function SharedResultView({ route, onLeave }: Props) {
           <p className="mt-1 text-sm text-muted-foreground">{t('shared.subtitle')}</p>
         </div>
         {decoded.ok && (
-          <div className="flex flex-wrap gap-2 print:hidden">
-            <Button variant="outline" onClick={() => window.print()}>
-              <Printer className="size-4" /> {t('results.exportPrint')}
+          <div className="grid w-full grid-cols-2 gap-2 print:hidden sm:flex sm:w-auto sm:flex-wrap">
+            <Button variant="outline" onClick={exportSharedPdf} disabled={pdfBusy}>
+              {pdfBusy ? <Loader2 className="size-4 animate-spin" /> : <FileDown className="size-4" />}
+              {pdfBusy ? t('pdf.exporting') : t('results.pdf')}
             </Button>
             <Button onClick={importIntoApp}>
               <Download className="size-4" /> {t('shared.import')}

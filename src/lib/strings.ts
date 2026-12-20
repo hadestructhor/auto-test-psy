@@ -14,6 +14,8 @@ export const strings = {
   'nav.results': { fr: 'Résultats', en: 'Results' },
   'nav.profiles': { fr: 'Profils', en: 'Profiles' },
   'nav.about': { fr: 'À propos', en: 'About' },
+  'nav.main': { fr: 'Navigation principale', en: 'Main navigation' },
+  'app.skipToContent': { fr: 'Aller au contenu', en: 'Skip to content' },
 
   'lang.fr': { fr: 'FR', en: 'FR' },
   'lang.en': { fr: 'EN', en: 'EN' },
@@ -44,6 +46,11 @@ export const strings = {
   },
 
   'home.title': { fr: 'Quel test voulez-vous explorer ?', en: 'Which test would you like to explore?' },
+  'home.eyebrow': {
+    fr: 'Auto-évaluations · FR / EN · 100 % local',
+    en: 'Self-assessments · EN / FR · 100% local',
+  },
+  'home.infoMeta': { fr: "Fiche d'information", en: 'Information sheet' },
   'home.subtitle': {
     fr: 'Choisissez un thème ou cherchez un test. Les résultats sont enregistrés dans le profil actif.',
     en: 'Pick a theme or search for a test. Results are saved to the active profile.',
@@ -168,8 +175,18 @@ export const strings = {
   },
   'results.startTest': { fr: 'Refaire le test', en: 'Retake the test' },
   'results.share': { fr: 'Partager', en: 'Share' },
+  'results.pdf': { fr: 'Exporter PDF', en: 'Export PDF' },
+  'results.pdfError': { fr: 'Impossible de générer le PDF.', en: 'Could not generate the PDF.' },
   'results.tests': { fr: 'test(s)', en: 'test(s)' },
   'results.attempts': { fr: 'tentative(s)', en: 'attempt(s)' },
+  'pdf.exporting': { fr: 'Génération du PDF…', en: 'Generating PDF…' },
+  'test.pdf': { fr: 'PDF', en: 'PDF' },
+  'test.resultSubtitle': { fr: 'Résultat d’auto-évaluation', en: 'Self-assessment result' },
+  'shared.pdfTitle': { fr: 'Résultats partagés', en: 'Shared results' },
+  'shared.pdfSubtitle': {
+    fr: 'Lien de résultat auto-déclaré, non certifié.',
+    en: 'Self-declared result link, not certified.',
+  },
 
   'history.title': { fr: 'Historique de ce test', en: 'History of this test' },
   'history.hint': {
@@ -277,6 +294,7 @@ export const strings = {
     fr: 'Les questionnaires sont cités avec leurs auteurs et des sources dans chaque test. Plusieurs sont protégés par copyright : voir les conditions dans chaque fiche.',
     en: 'Questionnaires are credited with their authors and sources in each test. Several are copyrighted: see the conditions in each entry.',
   },
+  'about.sources': { fr: 'Sources et droits', en: 'Sources and rights' },
   'about.import': { fr: 'Importer des résultats', en: 'Import results' },
   'about.importHint': {
     fr: 'Importez un export JSON de résultats (même depuis une autre machine).',

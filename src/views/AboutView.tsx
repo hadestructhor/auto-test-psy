@@ -33,26 +33,29 @@ export function AboutView() {
   }
 
   return (
-    <div className="mx-auto w-full max-w-3xl px-4 py-8">
+    <div className="mx-auto w-full max-w-3xl px-4 pt-5 pb-8 sm:pt-8">
       <h1 className="mb-1 text-2xl font-semibold tracking-tight sm:text-3xl">{t('about.title')}</h1>
       <p className="mb-6 text-sm text-muted-foreground">{t('tagline')}</p>
 
       <div className="mb-5 space-y-3">
-        <Alert>
+        <Alert className="bg-card p-3 sm:p-4">
           <Info className="size-4" />
-          <AlertTitle>{t('test.disclaimer')}</AlertTitle>
-          <AlertDescription>{txt(ui.disclaimer, lang)}</AlertDescription>
+          <AlertTitle className="text-xs sm:text-sm">{t('test.disclaimer')}</AlertTitle>
+          <AlertDescription className="text-xs sm:text-sm">{txt(ui.disclaimer, lang)}</AlertDescription>
         </Alert>
-        <Alert className="border-destructive/30 bg-destructive/5 text-destructive [&>svg]:text-destructive">
+        <Alert className="border-destructive/30 bg-destructive/5 p-3 text-destructive sm:p-4 [&>svg]:text-destructive">
           <AlertTriangle className="size-4" />
-          <AlertDescription className="text-destructive">{txt(ui.crisis, lang)}</AlertDescription>
+          <AlertDescription className="text-xs text-destructive sm:text-sm">{txt(ui.crisis, lang)}</AlertDescription>
         </Alert>
       </div>
 
       <Card className="mb-4">
         <CardHeader>
           <CardTitle className="flex items-center gap-2 text-base">
-            <Info className="size-4" /> {t('about.title')}
+            <span className="flex size-8 items-center justify-center rounded-lg bg-primary/10 text-primary">
+              <Info className="size-4" />
+            </span>
+            {t('about.title')}
           </CardTitle>
         </CardHeader>
         <CardContent className="text-sm leading-relaxed text-muted-foreground">
@@ -63,14 +66,17 @@ export function AboutView() {
       <Card className="mb-4">
         <CardHeader>
           <CardTitle className="flex items-center gap-2 text-base">
-            <ShieldCheck className="size-4" /> {t('about.data')}
+            <span className="flex size-8 items-center justify-center rounded-lg bg-primary/10 text-primary">
+              <ShieldCheck className="size-4" />
+            </span>
+            {t('about.data')}
           </CardTitle>
         </CardHeader>
         <CardContent className="space-y-4 text-sm leading-relaxed text-muted-foreground">
           <p>{t('about.dataBody')}</p>
-          <div>
-            <p className="mb-2 font-medium text-foreground">{t('about.import')}</p>
-            <p className="mb-2">{t('about.importHint')}</p>
+          <div className="rounded-xl border bg-muted/30 p-3 sm:p-4">
+            <p className="mb-1 font-medium text-foreground">{t('about.import')}</p>
+            <p className="mb-3 text-xs sm:text-sm">{t('about.importHint')}</p>
             <input
               ref={fileRef}
               type="file"
@@ -88,14 +94,18 @@ export function AboutView() {
       <Card>
         <CardHeader>
           <CardTitle className="flex items-center gap-2 text-base">
-            <Database className="size-4" /> {t('about.credit')}
+            <span className="flex size-8 items-center justify-center rounded-lg bg-primary/10 text-primary">
+              <Database className="size-4" />
+            </span>
+            {t('about.sources')}
           </CardTitle>
         </CardHeader>
-        <CardContent className="text-sm leading-relaxed text-muted-foreground">
+        <CardContent className="space-y-2 text-sm leading-relaxed text-muted-foreground">
+          <p>{t('about.credit')}</p>
           <p>
             {lang === 'fr'
-              ? 'Les 90 auto-évaluations et leurs textes bilingues proviennent de la page auto-test.html, elle-même compilée à partir des questionnaires publiés. Cette application ne modifie pas cette page source.'
-              : 'The 90 self-assessments and their bilingual texts come from auto-test.html, itself compiled from published questionnaires. This app does not modify that source page.'}
+              ? 'Les 90 fiches précisent l’auteur, la source originale et les conditions d’utilisation. Les tests sont proposés à titre éducatif, sans but commercial.'
+              : 'Each of the 90 entries lists the author, original source and usage conditions. The tests are provided for educational purposes only, non-commercial.'}
           </p>
         </CardContent>
       </Card>

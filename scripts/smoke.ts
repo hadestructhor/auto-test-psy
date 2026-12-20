@@ -125,7 +125,7 @@ try {
   const [download] = await Promise.all([
     page.waitForEvent('download'),
     (async () => {
-      await page.getByRole('button', { name: 'Exporter' }).click()
+      await page.getByRole('button', { name: 'Exporter', exact: true }).click()
       await page.getByRole('menuitem', { name: 'Résultats filtrés (JSON)' }).click()
     })(),
   ])
@@ -133,6 +133,15 @@ try {
   const payload = JSON.parse(await Bun.file(file!).text())
   check('export JSON contains 2 results with scores', payload.length === 2 && typeof payload[0].score === 'number')
   check('export JSON has test name and band', Boolean(payload[0].test.fr) && Boolean(payload[0].band.fr))
+
+  // 5a-pdf. Client-side PDF export (pdfmake) produces a real PDF file
+  const [pdfDownload] = await Promise.all([
+    page.waitForEvent('download'),
+    page.getByRole('button', { name: /Exporter PDF/ }).click(),
+  ])
+  const pdfPath = await pdfDownload.path()
+  const pdfHead = new TextDecoder().decode(new Uint8Array(await Bun.file(pdfPath!).arrayBuffer()).slice(0, 5))
+  check(`PDF export downloads a valid PDF (${pdfDownload.suggestedFilename()})`, pdfHead === '%PDF-')
 
   // 5a. Share modal -> shared URL -> decoded read-only page
   await page.getByRole('button', { name: 'Partager', exact: true }).first().click()

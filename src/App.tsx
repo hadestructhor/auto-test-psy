@@ -13,9 +13,27 @@ import { TestView } from '@/views/TestView'
 type View = { name: ViewName } | { name: 'test'; testId: string }
 
 export default function App() {
-  const { t } = useApp()
+  const { t, lang } = useApp()
   const [view, setView] = useState<View>({ name: 'home' })
   const [shareRoute, setShareRoute] = useState<ShareRoute | null>(() => parseShareHash(window.location.hash))
+
+  useEffect(() => {
+    document.documentElement.lang = lang
+  }, [lang])
+
+  useEffect(() => {
+    if (shareRoute) {
+      document.title = `${t('shared.badge')} · ${t('appName')}`
+      return
+    }
+    const titleKey =
+      view.name === 'test'
+        ? 'nav.tests'
+        : ({ home: 'nav.tests', results: 'nav.results', profiles: 'nav.profiles', about: 'nav.about' } as const)[
+            view.name
+          ]
+    document.title = `${t(titleKey)} · ${t('appName')}`
+  }, [view, shareRoute, lang, t])
 
   useEffect(() => {
     const onHash = () => setShareRoute(parseShareHash(window.location.hash))
@@ -45,8 +63,14 @@ export default function App() {
 
   return (
     <div className="flex min-h-dvh flex-col bg-background">
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:rounded-lg focus:bg-primary focus:px-3 focus:py-2 focus:text-sm focus:text-primary-foreground"
+      >
+        {t('app.skipToContent')}
+      </a>
       <AppHeader view={view.name === 'test' ? 'home' : view.name} onNavigate={navigate} />
-      <main className="flex-1">
+      <main id="main-content" className="flex-1">
         {shareRoute ? (
           <SharedResultView route={shareRoute} onLeave={() => navigate('home')} />
         ) : (
@@ -61,8 +85,8 @@ export default function App() {
           </>
         )}
       </main>
-      <footer className="border-t py-6">
-        <div className="mx-auto max-w-6xl px-4 text-xs text-muted-foreground">
+      <footer className="border-t py-5 pb-24 md:pb-6">
+        <div className="mx-auto max-w-6xl px-4 text-center text-xs text-muted-foreground sm:text-left">
           <p>{t('footer.notice')}</p>
         </div>
       </footer>

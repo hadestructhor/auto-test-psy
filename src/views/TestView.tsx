@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { ArrowLeft, CheckCircle2, ChevronDown, Clock, ExternalLink, ListChecks, RotateCcw, Save, Share2 } from 'lucide-react'
+import { ArrowLeft, CheckCircle2, ChevronDown, Clock, ExternalLink, FileDown, ListChecks, Loader2, RotateCcw, Save, Share2 } from 'lucide-react'
 import { toast } from 'sonner'
 import { ShareDialog } from '@/components/ShareDialog'
 import { Badge } from '@/components/ui/badge'
@@ -22,6 +22,7 @@ import {
 } from '@/lib/data'
 import { bandFor } from '@/lib/export'
 import { byNewest } from '@/lib/history'
+import { exportPdf } from '@/lib/pdf'
 import { computeScore, type ScoreResult } from '@/lib/scoring'
 import type { ShareResult } from '@/lib/share-codec'
 import type { Lang, LinkItem, SpectrumGuide, TestOfficialLinks } from '@/lib/types'
@@ -41,6 +42,7 @@ export function TestView({ testId, onBack }: Props) {
   const [result, setResult] = useState<ScoreResult | null>(null)
   const [saved, setSaved] = useState(false)
   const [shareTargets, setShareTargets] = useState<ShareResult[] | null>(null)
+  const [pdfBusy, setPdfBusy] = useState(false)
   const resultRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
@@ -121,6 +123,25 @@ export function TestView({ testId, onBack }: Props) {
     window.scrollTo({ top: 0, behavior: 'smooth' })
   }
 
+  const exportCurrentPdf = async () => {
+    if (!result) return
+    setPdfBusy(true)
+    try {
+      await exportPdf({
+        entries: [{ testId: test.id, score: result.score, date: new Date().toISOString() }],
+        lang,
+        title: txt(test.name, lang),
+        name: activeProfile?.name,
+        subtitle: t('test.resultSubtitle'),
+        filename: `auto-test-psy-${test.id}`,
+      })
+    } catch {
+      toast.error(t('results.pdfError'))
+    } finally {
+      setPdfBusy(false)
+    }
+  }
+
   return (
     <div className="mx-auto w-full max-w-3xl px-4 pt-4 pb-8 sm:pt-6">
       <Button variant="ghost" size="sm" onClick={onBack} className="-ml-2 mb-2 text-muted-foreground">
@@ -142,7 +163,7 @@ export function TestView({ testId, onBack }: Props) {
             </Badge>
           )}
         </div>
-        <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">{txt(test.name, lang)}</h1>
+        <h1 className="text-xl font-semibold tracking-tight sm:text-3xl">{txt(test.name, lang)}</h1>
         {test.sub && <p className="mt-1 text-sm text-muted-foreground">{txt(test.sub, lang)}</p>}
       </header>
 
@@ -192,7 +213,7 @@ export function TestView({ testId, onBack }: Props) {
             <div className="sticky top-14 z-30 rounded-xl border bg-background/95 shadow-sm backdrop-blur supports-[backdrop-filter]:bg-background/85">
               <div className="space-y-2.5 p-3 sm:p-4">
                 <div className="flex flex-wrap items-center justify-between gap-2 text-sm">
-                  <div className="flex items-center gap-2">
+                  <div className="flex items-center gap-2" aria-live="polite">
                     <span className="text-muted-foreground">
                       <b className="text-foreground">{answered}</b> / {total} {t('test.answered')}
                     </span>
@@ -214,7 +235,7 @@ export function TestView({ testId, onBack }: Props) {
 
             <div
               data-testid="questions-scroll"
-              className="mt-3 max-h-[calc(100dvh-17rem)] min-h-[280px] space-y-3 overflow-y-auto overscroll-contain rounded-xl border bg-muted/20 p-3 sm:space-y-4 sm:p-4"
+              className="mt-3 max-h-[calc(100dvh-24rem)] min-h-[240px] space-y-3 overflow-y-auto overscroll-contain rounded-2xl border bg-muted/30 p-3 sm:max-h-[calc(100dvh-21rem)] sm:space-y-4 sm:p-4"
             >
               {test.items.map((item, i) => {
                 const opts = optionsForLang(test, i, lang)
@@ -247,19 +268,29 @@ export function TestView({ testId, onBack }: Props) {
                               type="button"
                               role="radio"
                               aria-checked={checked}
+                              tabIndex={checked || (answers[i] === null && j === 0) ? 0 : -1}
                               onClick={() => choose(i, j)}
+                              onKeyDown={(e) => {
+                                if (!['ArrowDown', 'ArrowRight', 'ArrowUp', 'ArrowLeft'].includes(e.key)) return
+                                e.preventDefault()
+                                const dir = e.key === 'ArrowDown' || e.key === 'ArrowRight' ? 1 : -1
+                                const next = (j + dir + opts.length) % opts.length
+                                choose(i, next)
+                                const sibling = e.currentTarget.parentElement?.children[next] as HTMLElement | undefined
+                                sibling?.focus()
+                              }}
                               className={cn(
-                                'flex w-full items-start gap-3 rounded-lg border p-3 text-left text-sm transition-colors hover:bg-muted/60',
+                                'flex min-h-11 w-full items-start gap-3 rounded-xl border bg-card p-3.5 text-left text-sm transition-colors outline-none hover:bg-muted/60 focus-visible:ring-2 focus-visible:ring-ring/40 sm:p-3',
                                 checked && 'border-primary bg-primary/5 ring-1 ring-primary/30',
                               )}
                             >
                               <span
                                 className={cn(
-                                  'mt-0.5 flex size-4 shrink-0 items-center justify-center rounded-full border',
+                                  'mt-0.5 flex size-5 shrink-0 items-center justify-center rounded-full border bg-background',
                                   checked && 'border-primary',
                                 )}
                               >
-                                {checked && <span className="size-2 rounded-full bg-primary" />}
+                                {checked && <span className="size-2.5 rounded-full bg-primary" />}
                               </span>
                               <span>{opt}</span>
                             </button>
@@ -324,6 +355,10 @@ export function TestView({ testId, onBack }: Props) {
                     >
                       <Share2 className="size-4" /> {t('share.shareResult')}
                     </Button>
+                    <Button variant="outline" onClick={exportCurrentPdf} disabled={pdfBusy}>
+                      {pdfBusy ? <Loader2 className="size-4 animate-spin" /> : <FileDown className="size-4" />}
+                      {pdfBusy ? t('pdf.exporting') : t('test.pdf')}
+                    </Button>
                     <span className="text-xs text-muted-foreground">
                       {t('test.savedTo')} : <b>{activeProfile?.name}</b>
                     </span>
@@ -355,7 +390,7 @@ export function TestView({ testId, onBack }: Props) {
                   open={index === 0}
                   className="group rounded-lg border bg-background"
                 >
-                  <summary className="flex cursor-pointer list-none flex-wrap items-center gap-2 p-3 text-sm [&::-webkit-details-marker]:hidden">
+                  <summary className="flex cursor-pointer list-none flex-wrap items-center gap-2 rounded-lg p-3 text-sm outline-none focus-visible:ring-2 focus-visible:ring-ring/40 sm:p-3.5 [&::-webkit-details-marker]:hidden">
                     <ChevronDown className="size-4 shrink-0 text-muted-foreground transition-transform group-open:rotate-180" />
                     <span className="font-mono text-xs text-muted-foreground">
                       {fmtDateTime(attempt.date)}
