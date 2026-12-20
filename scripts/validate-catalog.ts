@@ -60,8 +60,10 @@ for (const test of tests) {
   if (test.restricted) {
     if (test.items.length === 0) fail(`${test.id}: info-only sheets should not be restricted`)
     if (!test.credit) fail(`${test.id}: restricted test needs a credit/permission notice`)
+  }
+  if (test.restricted && !test.publicAllowed) {
     const links = officialLinks[test.id]
-    if (!links) fail(`${test.id}: restricted test needs official FR/EN links`)
+    if (!links) fail(`${test.id}: reference sheet needs official FR/EN links`)
     else {
       for (const lang of ['fr', 'en'] as const) {
         const list = links[lang]
@@ -135,7 +137,7 @@ for (const id of Object.keys(summaries)) {
 for (const id of Object.keys(officialLinks)) {
   if (!ids.has(id)) fail(`official links for unknown test id: ${id}`)
   const test = tests.find((t) => t.id === id)
-  if (test && !test.restricted) fail(`${id}: official links are only used for restricted reference sheets`)
+  if (test && !test.restricted) fail(`${id}: official links are only used for restricted tests`)
 }
 if (!nssGuide?.types?.length || !nssGuide?.degrees?.length) fail('nss guide is incomplete')
 

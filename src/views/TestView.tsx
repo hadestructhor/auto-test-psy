@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { ArrowLeft, CheckCircle2, Clock, ExternalLink, ListChecks, RotateCcw, Save } from 'lucide-react'
+import { ArrowLeft, CheckCircle2, ChevronDown, Clock, ExternalLink, ListChecks, RotateCcw, Save, Share2 } from 'lucide-react'
 import { toast } from 'sonner'
+import { ShareDialog } from '@/components/ShareDialog'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
@@ -20,7 +21,9 @@ import {
   txt,
 } from '@/lib/data'
 import { bandFor } from '@/lib/export'
+import { byNewest } from '@/lib/history'
 import { computeScore, type ScoreResult } from '@/lib/scoring'
+import type { ShareResult } from '@/lib/share-codec'
 import type { Lang, LinkItem, SpectrumGuide, TestOfficialLinks } from '@/lib/types'
 import { cn } from '@/lib/utils'
 
@@ -30,13 +33,14 @@ interface Props {
 }
 
 export function TestView({ testId, onBack }: Props) {
-  const { t, lang, activeProfile, addResult } = useApp()
+  const { t, lang, activeProfile, addResult, results } = useApp()
   const test = testsById.get(testId)
   const [answers, setAnswers] = useState<(number | null)[]>(() =>
     Array(test?.items.length ?? 0).fill(null),
   )
   const [result, setResult] = useState<ScoreResult | null>(null)
   const [saved, setSaved] = useState(false)
+  const [shareTargets, setShareTargets] = useState<ShareResult[] | null>(null)
   const resultRef = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
@@ -55,6 +59,18 @@ export function TestView({ testId, onBack }: Props) {
   const summary = test ? summaries[test.id] : undefined
   const official = test ? officialLinks[test.id] : undefined
   const guide = test && (test.id === 'nss' || test.id === 'nss9') ? nssGuide : undefined
+  const attempts = useMemo(
+    () =>
+      results
+        .filter((r) => r.testId === testId && r.profileId === activeProfile?.id)
+        .sort(byNewest),
+    [results, testId, activeProfile?.id],
+  )
+  const fmtDateTime = (date: string) =>
+    new Date(date).toLocaleString(lang === 'fr' ? 'fr-FR' : 'en-GB', {
+      dateStyle: 'medium',
+      timeStyle: 'short',
+    })
 
   if (!test) {
     return (
@@ -292,6 +308,16 @@ export function TestView({ testId, onBack }: Props) {
                     <Button variant="outline" onClick={reset}>
                       <RotateCcw className="size-4" /> {t('test.restart')}
                     </Button>
+                    <Button
+                      variant="outline"
+                      onClick={() =>
+                        setShareTargets([
+                          { testId: test.id, score: result.score, date: new Date().toISOString() },
+                        ])
+                      }
+                    >
+                      <Share2 className="size-4" /> {t('share.shareResult')}
+                    </Button>
                     <span className="text-xs text-muted-foreground">
                       {t('test.savedTo')} : <b>{activeProfile?.name}</b>
                     </span>
@@ -303,6 +329,66 @@ export function TestView({ testId, onBack }: Props) {
         </>
       )}
 
+      {!infoOnly && attempts.length > 0 && (
+        <Card className="mt-6">
+          <CardHeader className="pb-3">
+            <CardTitle className="flex items-center gap-2 text-base">
+              {t('history.title')}
+              <Badge variant="secondary" className="font-normal">
+                {attempts.length}
+              </Badge>
+            </CardTitle>
+            <p className="text-xs text-muted-foreground">{t('history.hint')}</p>
+          </CardHeader>
+          <CardContent className="space-y-2">
+            {attempts.map((attempt, index) => {
+              const attemptBand = bandFor(attempt.score, test.bands, lang)
+              return (
+                <details
+                  key={attempt.id}
+                  open={index === 0}
+                  className="group rounded-lg border bg-background"
+                >
+                  <summary className="flex cursor-pointer list-none flex-wrap items-center gap-2 p-3 text-sm [&::-webkit-details-marker]:hidden">
+                    <ChevronDown className="size-4 shrink-0 text-muted-foreground transition-transform group-open:rotate-180" />
+                    <span className="font-mono text-xs text-muted-foreground">
+                      {fmtDateTime(attempt.date)}
+                    </span>
+                    <Badge variant="outline" className="font-mono text-xs">
+                      {attempt.score} / {attempt.max}
+                    </Badge>
+                    <span className="text-muted-foreground">
+                      {lang === 'fr' ? attempt.bandLabelFr : attempt.bandLabelEn}
+                    </span>
+                    {index === 0 && (
+                      <Badge variant="secondary" className="ml-auto">
+                        {t('history.latest')}
+                      </Badge>
+                    )}
+                  </summary>
+                  <div className="space-y-2 border-t px-3 py-3 text-sm">
+                    {attemptBand.text && (
+                      <p className="text-muted-foreground">{attemptBand.text}</p>
+                    )}
+                    <Button
+                      size="sm"
+                      variant="outline"
+                      onClick={() =>
+                        setShareTargets([
+                          { testId: test.id, score: attempt.score, date: attempt.date },
+                        ])
+                      }
+                    >
+                      <Share2 className="size-3.5" /> {t('share.shareThis')}
+                    </Button>
+                  </div>
+                </details>
+              )
+            })}
+          </CardContent>
+        </Card>
+      )}
+
       <Card className="mt-8">
         <CardContent className="space-y-4 pt-6 text-sm leading-relaxed">
           {guide && <SpectrumGuide guide={guide} lang={lang} />}
@@ -310,6 +396,7 @@ export function TestView({ testId, onBack }: Props) {
           <Section title={t('test.howItWorks')} body={txt(test.what, lang)} />
           <Section title={t('test.limits')} body={txt(test.limit, lang)} />
           {test.credit && <Section title={t('test.credits')} body={txt(test.credit, lang)} />}
+          <Section title={t('test.digitalized')} body={t('test.digitalizedBody')} />
           {summary && (
             <FurtherReading
               links={summary.links}
@@ -321,6 +408,14 @@ export function TestView({ testId, onBack }: Props) {
           <Links links={test.links} title={t('test.links')} />
         </CardContent>
       </Card>
+
+      <ShareDialog
+        open={!!shareTargets}
+        onOpenChange={(open) => {
+          if (!open) setShareTargets(null)
+        }}
+        results={shareTargets ?? []}
+      />
     </div>
   )
 }

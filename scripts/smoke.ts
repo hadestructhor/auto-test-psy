@@ -18,11 +18,13 @@ const CHROME = process.env.CHROME_PATH ?? '/usr/bin/google-chrome'
 const ALL_TESTS = JSON.parse(readFileSync(`${ROOT}src/data/tests.json`, 'utf8')) as {
   id: string
   restricted?: boolean
+  publicAllowed?: boolean
   items: { text: string; textFr: string }[]
-}
+}[]
 const TOTAL_COUNT = ALL_TESTS.length
-const INTERACTIVE_COUNT = ALL_TESTS.filter((t) => !t.restricted && t.items.length > 0).length
-const REFERENCE_COUNT = ALL_TESTS.filter((t) => t.restricted).length
+const isReference = (t: (typeof ALL_TESTS)[number]) => !!t.restricted && !t.publicAllowed
+const INTERACTIVE_COUNT = ALL_TESTS.filter((t) => t.items.length > 0 && !isReference(t)).length
+const REFERENCE_COUNT = ALL_TESTS.filter(isReference).length
 
 const server = Bun.spawn(['bunx', 'vite', 'preview', '--port', String(PORT), '--strictPort'], {
   cwd: ROOT,
@@ -75,9 +77,9 @@ try {
   const startButtons = await page.getByRole('button', { name: /Commencer/ }).count()
   check(`home shows ${INTERACTIVE_COUNT} interactive tests (got ${startButtons})`, startButtons === INTERACTIVE_COUNT)
   const readButtons = await page.getByRole('button', { name: /Lire/ }).count()
-  const infoSheets = ALL_TESTS.filter((t) => t.restricted || t.items.length === 0).length
+  const infoSheets = ALL_TESTS.filter((t) => t.items.length === 0 || isReference(t)).length
   check(`home shows ${infoSheets} reference/info sheets (got ${readButtons})`, readButtons === infoSheets)
-  check(`catalogue has ${REFERENCE_COUNT} restricted tests as public reference sheets`, REFERENCE_COUNT === 22)
+  check(`catalogue has ${REFERENCE_COUNT} restricted reference sheets`, REFERENCE_COUNT === 11)
 
   // 2. Search + open the PHQ-9, answer everything, score
   await page.getByPlaceholder(/Rechercher/).fill('PHQ-9')
@@ -91,13 +93,23 @@ try {
   check('result panel shown', await page.getByText('Votre résultat').isVisible())
   check('meaning box shown', (await page.getByText('Ce que ça veut dire', { exact: false }).count()) > 0)
 
-  // 3. Save and check it lands in Results
+  // 3. Save, take it again, save a second attempt and check history + Results grouping
   await page.getByRole('button', { name: /Enregistrer ce résultat/ }).click()
+  await page.getByRole('button', { name: /Recommencer/ }).click()
+  await answerAll(page)
+  await page.getByRole('button', { name: /Calculer mon score/ }).first().click()
+  await page.getByText('Votre résultat').waitFor()
+  await page.getByRole('button', { name: /Enregistrer ce résultat/ }).click()
+  await page.getByText('Historique de ce test').waitFor()
+  const historyDetails = page.locator('details').filter({ hasText: '/ 27' })
+  const attempts = await historyDetails.count()
+  check(`test history shows 2 attempts (got ${attempts})`, attempts === 2)
+  check('latest attempt is first', (await historyDetails.first().innerText()).includes('Dernier'))
+
   await page.getByRole('button', { name: 'Résultats', exact: true }).click()
-  await page.locator('tbody tr').first().waitFor()
-  const rows = await page.locator('tbody tr').count()
-  check(`results table has the saved result (rows: ${rows})`, rows === 1)
-  check('saved row is PHQ-9', (await page.locator('tbody tr').first().innerText()).includes('PHQ-9'))
+  await page.getByText('PHQ-9').first().waitFor()
+  check('results grouped view shows PHQ-9', (await page.getByText('PHQ-9').count()) > 0)
+  check('results grouped view shows 2 attempts', (await page.getByText('2 tentative(s)').count()) > 0)
 
   // 4. Create a second profile
   await page.getByRole('button', { name: 'Profils', exact: true }).click()
@@ -119,8 +131,22 @@ try {
   ])
   const file = await download.path()
   const payload = JSON.parse(await Bun.file(file!).text())
-  check('export JSON contains 1 result with a score', payload.length === 1 && typeof payload[0].score === 'number')
+  check('export JSON contains 2 results with scores', payload.length === 2 && typeof payload[0].score === 'number')
   check('export JSON has test name and band', Boolean(payload[0].test.fr) && Boolean(payload[0].band.fr))
+
+  // 5a. Share modal -> shared URL -> decoded read-only page
+  await page.getByRole('button', { name: 'Partager', exact: true }).first().click()
+  const shareDialog = page.getByRole('dialog')
+  await shareDialog.getByLabel(/Nom affiché/).fill('Sophie Martinez')
+  const sharedUrl = await shareDialog.locator('#share-url').inputValue()
+  check('share URL uses hash route and name', sharedUrl.includes('#/r/phq9/') && sharedUrl.includes('name=Sophie%20Martinez'))
+  check(`share URL is compact (${sharedUrl.length} chars)`, sharedUrl.length < 130)
+  await page.goto(sharedUrl)
+  await page.getByText('Résultats de Sophie Martinez').waitFor()
+  const sharedBody = await page.locator('body').innerText()
+  check('shared page shows shared badge', sharedBody.includes('Résultat partagé'))
+  check('shared page shows PHQ-9 result', sharedBody.includes('PHQ-9'))
+  await page.getByRole('button', { name: /Retour à l’application/ }).first().click()
 
   // 5b. Restricted NSS is a reference sheet: credit + links, no reproduced items
   const nss = ALL_TESTS.find((t) => t.id === 'nss')!
@@ -158,6 +184,28 @@ try {
       (await page.getByText('Les degrés du spectre').count()) > 0 &&
       (await page.getByText('Addiction').count()) > 0,
   )
+
+  // 5d. Complete backup export + import dialog
+  await page.goto(BASE)
+  await page.getByRole('button', { name: 'Profils', exact: true }).click()
+  const [backupDownload] = await Promise.all([
+    page.waitForEvent('download'),
+    page.getByRole('button', { name: /Exporter profils \+ résultats/ }).click(),
+  ])
+  const backupFile = await backupDownload.path()
+  const backupJson = JSON.parse(await Bun.file(backupFile!).text())
+  check(
+    'backup export is a single JSON with profiles + results',
+    backupJson.format === 'auto-test-psy-backup' &&
+      backupJson.profiles.length === 2 &&
+      backupJson.results.length === 2,
+  )
+  await page.locator('input[type=file]').setInputFiles(backupFile!)
+  await page.getByText('Importer une sauvegarde').last().waitFor()
+  check('backup import conflict dialog shown', (await page.getByText('Conflit').count()) > 0)
+  await page.getByRole('button', { name: 'Importer', exact: true }).click()
+  await page.getByRole('dialog').waitFor({ state: 'hidden' })
+  check('backup re-import completes', (await page.getByText('Test E2E').count()) > 0)
 
   // 6. No runtime errors
   check(`no console/page errors (${errors.length})`, errors.length === 0)

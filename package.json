@@ -9,7 +9,7 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "smoke": "bun scripts/smoke.ts",
-    "check": "bun scripts/validate-catalog.ts",
+    "check": "bun scripts/validate-catalog.ts && bun scripts/test-share-codec.ts && bun scripts/test-backup.ts",
     "docs": "bun scripts/build-summaries-doc.ts"
   },
   "dependencies": {

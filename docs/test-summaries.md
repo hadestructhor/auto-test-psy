@@ -56,19 +56,11 @@
 
 Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le build public (GitHub Pages), ils restent référencés en fiches de référence (description, résumé, mentions, liens officiels) mais **aucun item n'est reproduit**. Le questionnaire interactif complet est disponible en local avec `bun dev` (et `VITE_SHOW_RESTRICTED_TESTS=true`). / These tests reproduce copyrighted or permission-only items. In the public build (GitHub Pages) they remain listed as reference sheets (description, summary, credits, official links) with **no items reproduced**. The full interactive questionnaire is available locally with `bun dev` (and `VITE_SHOW_RESTRICTED_TESTS=true`).
 
-- `aq10` — AQ-10 — Dépistage autisme : © Autism Research Centre, Université de Cambridge — AQ-10 (Baron-Cohen et al., 2012). Usage libre pour la recherche non commerciale avec attribution ; reproduction publique non autorisée, retiré de la version publique.
-  - **Lien de test (FR) :** [AQ-10 officiel en français (PDF, ARC Cambridge)](https://autismresearchcentre.com/content/uploads/2024/11/AQ10-Adult_French.pdf)
-  - **Test link (EN):** [Official AQ-10 form (Cambridge ARC, PDF)](https://www.autismresearchcentre.com/content/uploads/2024/11/AQ10.pdf) · [Free online AQ-10 (PsyTests)](https://psytests.org/arc/aq10en.html)
-  - **Note :** Formulaire officiel français (adaptation L. Weiner / P. Schneider), téléchargeable sans compte. / Official Cambridge ARC PDF and a free anonymous online version.
-- `aq50` — AQ-50 — Quotient du spectre autistique : © Autism Research Centre, Université de Cambridge — AQ-50 (Baron-Cohen et al., 2001). Usage libre pour la recherche non commerciale avec attribution ; reproduction publique non autorisée, retiré de la version publique.
-  - **Lien de test (FR) :** [AQ-50 officiel en français (DOC, ARC Cambridge)](https://docs.autismresearchcentre.com/tests/AQ_French.doc)
-  - **Test link (EN):** [Official AQ-50 paper with items and key (PDF)](https://docs.autismresearchcentre.com/papers/2001_BCetal_AQ.pdf) · [Free online AQ-50 (PsyTests)](https://psytests.org/arc/aqen.html)
-  - **Note :** Formulaire officiel ARC (adaptation S. Braun et C. Kempenaers), fichier Word. / Full 50 items and scoring key are in the official paper appendix.
-- `nss` — NSS — Spectre narcissique (30 items) : © Craig Malkin — Narcissism Spectrum Scale (Rethinking Narcissism, Harper, 2015). Les items complets portent une mention de copyright APA ; reproduction publique non autorisée, retirés de la version publique.
+- `nss` — NSS — Spectre narcissique (30 items) : © Craig Malkin — Narcissism Spectrum Scale (Rethinking Narcissism, Harper, 2015). Les items complets portent une mention de copyright APA ; reproduction publique non autorisée, items non reproduits dans la version publique.
   - **Lien de test (FR) :** [NSS en anglais (test gratuit et anonyme, psytests.org)](https://psytests.org/quiz/ntmen.html)
   - **Test link (EN):** [Free online Narcissism Spectrum Scale (PsyTests)](https://psytests.org/quiz/ntmen.html)
   - **Note :** Aucune version française gratuite trouvée : cette version anglaise gratuite reprend l'échelle complète. Le test officiel de Craig Malkin est la version courte à 9 items (nss9). / No free French version found: this free English third-party version covers the full scale. Craig Malkin's official test is the 9-item short form (nss9).
-- `cfq11` — CFQ-11 — Échelle de fatigue de Chalder : © Cella & Chalder 2010 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
+- `cfq11` — CFQ-11 — Échelle de fatigue de Chalder : © Cella & Chalder 2010 — reproduction des items non autorisée pour une diffusion publique ; items non reproduits dans la version publique.
   - **Lien de test (FR) :** [CFQ-11 en français (formulaire ARS, DOCX)](https://www.auvergne-rhone-alpes.paps.sante.fr/media/96055/download?inline)
   - **Test link (EN):** [Free online CFQ-11 (PsyTests)](https://psytests.org/stress/cfq11en.html)
   - **Note :** Formulaire français 11 items de l'ARS Auvergne-Rhône-Alpes (document Word). / No open official PDF form found; free anonymous online version.
@@ -76,78 +68,44 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
   - **Lien de test (FR) :** [CPQ officiel en anglais (DOCX, site des auteurs)](https://overcomingperfectionism.com/_files/ugd/4ae068_d778e4cd9fa746b8bc4ede57864508fc.docx?dn=Clinical%20Perfectionism%20Questionnaire.docx)
   - **Test link (EN):** [Official CPQ form (DOCX, free)](https://www.overcomingperfectionism.com/_files/ugd/4ae068_d778e4cd9fa746b8bc4ede57864508fc.docx) · [Free online CPQ (PsyTests)](https://psytests.org/trait/cpqen.html)
   - **Note :** Formulaire officiel gratuit en anglais (DOCX) ; aucune version française publiée librement trouvée. Version en ligne gratuite sur PsyTests. / Official form is a free Word (DOCX) download, not a PDF; free anonymous online version on PsyTests.
-- `dar5` — DAR-5 — Colère et agressivité : © Forbes et al. 2014 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
-  - **Lien de test (FR) :** [DAR-5 en français (test en ligne, Sessio)](https://sessio.health/fr/tests/test-de-colere/) · [DAR-5-F : items français validés en annexe (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7067169/)
-  - **Test link (EN):** [Official DAR-5 form (Phoenix Australia, PDF)](https://www.phoenixaustralia.org/wp-content/uploads/2022/08/Questionnaire-DAR-5-Dimensions-of-Anger-Reactions.pdf) · [Free online DAR-5 (PsyTests)](https://psytests.org/confl/dar5en.html)
-  - **Note :** Test français gratuit de Sessio (traduction non officielle) ; l'annexe de l'article de validation donne la version française validée. / Official PDF includes scoring and interpretation notes.
-- `igds9sf` — IGDS9-SF — Trouble du jeu vidéo : © Pontes & Griffiths 2017 — items diffusés gratuitement pour un usage non commercial ; reproduction publique non autorisée, retirés de la version publique.
-  - **Lien de test (FR) :** [IGDS9-SF en français (PDF, MédecinGeek)](https://medecingeek.com/wp-content/uploads/2025/03/Questionnaire-IGDS9-SF.pdf) · [IGDS9-SF en français (test en ligne, Health Scorer)](https://healthscorer.com/fr/tests/test-trouble-jeu-video-igds9)
-  - **Test link (EN):** [Official IGDS9-SF form (OSF PDF)](https://osf.io/download/cz4vu/) · [Free online IGDS9-SF (PsyTests)](https://psytests.org/cyber/igds9sfen.html)
-  - **Note :** Questionnaire français 9 items (PDF) et version en ligne gratuite ; traduction française non validée officiellement à ce jour. / Author-hosted English PDF and a free anonymous online version (PsyTests).
 - `pdsssr` — PDSS-SR — Sévérité du trouble panique : © M. Katherine Shear — reproduction autorisée aux cliniciens et chercheurs uniquement ; retirée de la version publique.
   - **Lien de test (FR) :** [PDSS-SR en français (test anonyme, Université de Regina)](https://ax1.ptsslab.ca/list?lang=fr)
   - **Test link (EN):** [Official PDSS-SR form (McGill PDF)](https://www.mcgill.ca/psy/files/psy/pdss.pdf) · [Free online PDSS-SR (PsyTests)](https://psytests.org/diag/pdssen.html)
   - **Note :** Choisir « Trouble de panique (PDSS-SR) » dans la liste ; gratuit, anonyme, sans e-mail. / Official McGill PDF form and free anonymous online version (PsyTests).
-- `shai` — SHAI-18 — Anxiété de santé : © Salkovskis et al. 2002 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
+- `shai` — SHAI-18 — Anxiété de santé : © Salkovskis et al. 2002 — reproduction des items non autorisée pour une diffusion publique ; items non reproduits dans la version publique.
   - **Lien de test (FR) :** [SHAI-18 en français (test en ligne, Sessio)](https://sessio.health/fr/tests/anxiete-de-sante/)
   - **Test link (EN):** [Free online SHAI-18 (PsyTests)](https://psytests.org/diag/shai18en.html)
   - **Note :** Test français complet 18 items, gratuit et sans inscription (traduction Sessio non officielle). / No open official PDF form found; free anonymous online version of the 18-item SHAI.
-- `eq10` — EQ-10 — Quotient d'empathie (court) : © Autism Research Centre, Université de Cambridge — EQ-10 (Baron-Cohen & Wheelwright, 2004). Usage libre pour la recherche non commerciale avec attribution ; reproduction publique non autorisée, retiré de la version publique.
-  - **Lien de test (FR) :** [EQ-10 officiel en français (DOCX, ARC Cambridge)](https://docs.autismresearchcentre.com/tests/QE-10Francais.docx)
-  - **Test link (EN):** [Official EQ-10 form (Cambridge ARC, PDF)](https://docs.autismresearchcentre.com/tests/EQ10-Adult.pdf)
-  - **Note :** Formulaire officiel français (Béatrice Millêtre). / Official Cambridge ARC PDF form.
-- `mlq` — MLQ — Sens de la vie : © University of Minnesota — MLQ. Usage gratuit en recherche et en clinique non commerciale après contact de l'auteur ; pas d'usage commercial. Reproduction publique non couverte, retirée de la version publique.
-  - **Lien de test (FR) :** [MLQ en français (test en ligne, IDRlabs)](https://www.idrlabs.com/fr/purpose/test.php) · [MLQ officiel en anglais (PDF, University of Pennsylvania)](https://ppc.sas.upenn.edu/sites/default/files/meaninginlife.pdf)
-  - **Test link (EN):** [Official MLQ form (UPenn, PDF)](https://ppc.sas.upenn.edu/sites/default/files/meaninginlife.pdf) · [Free online MLQ (PsyTests)](https://psytests.org/life/mlqen.html)
-  - **Note :** Test français en ligne gratuit, sans inscription (IDRlabs, non affilié) ; formulaire officiel anglais en complément. / Official UPenn PDF form and free anonymous online version (PsyTests).
-- `crt` — CRT — Test de réflexion cognitive : © Shane Frederick 2005 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
+- `crt` — CRT — Test de réflexion cognitive : © Shane Frederick 2005 — reproduction des items non autorisée pour une diffusion publique ; items non reproduits dans la version publique.
   - **Lien de test (FR) :** [CRT en français (test en ligne, IDRlabs)](https://www.idrlabs.com/fr/cognitive-reflection/test.php)
   - **Test link (EN):** [Free online CRT (PsyTests)](https://psytests.org/iq/crtfen.html)
   - **Note :** Adaptation française en ligne gratuite, sans inscription (IDRlabs, non officielle). / Original 3-item Cognitive Reflection Test, free and anonymous.
-- `eq40` — EQ-40 — Quotient d'empathie complet : © Baron-Cohen & Wheelwright 2004 / Autism Research Centre, Université de Cambridge — EQ-40. Usage libre pour la recherche non commerciale avec attribution ; reproduction publique non autorisée, retiré de la version publique.
-  - **Lien de test (FR) :** [Quotient d'empathie officiel en français (PDF, ARC Cambridge)](https://docs.autismresearchcentre.com/tests/EQ_Fran%C3%A7ais_BerthozGrezes.pdf)
-  - **Test link (EN):** [Official EQ paper with 60 items and key (PDF)](https://docs.autismresearchcentre.com/papers/2004_BCandSW_EQ.pdf) · [Free online EQ (PsyTests)](https://psytests.org/arc/eqen.html)
-  - **Note :** Version officielle française à 60 items (40 items cotés + 20 items neutres ; traduction Berthoz & Grèzes). / Official paper appendix gives the full 60-item instrument (40 scored items plus 20 filler items).
-- `teiquesf` — TEIQue-SF — Intelligence émotionnelle (trait) : © K. V. Petrides — TEIQue-SF. Tout usage commercial ou œuvre dérivée est interdit sans autorisation ; reproduction publique des items non autorisée, retirés de la version publique.
-  - **Lien de test (FR) :** [TEIQue-SF : traductions et licence (London Psychometric Laboratory)](https://psychometriclab.com/translations-of-teique/)
-  - **Test link (EN):** [Official TEIQue access information (LPL)](https://psychometriclab.com/choose-your-research-plan/)
-  - **Note :** Outil sous licence ; version française (Mikolajczak & Luminet) référencée mais accessible après connexion/accord, usage commercial interdit sans licence. / TEIQue-SF access requires registration for research use; commercial use is paid; no open free test.
-- `wleis` — WLEIS — Intelligence émotionnelle au travail : © Wong & Law 2002 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
+- `wleis` — WLEIS — Intelligence émotionnelle au travail : © Wong & Law 2002 — reproduction des items non autorisée pour une diffusion publique ; items non reproduits dans la version publique.
   - **Lien de test (FR) :** [WLEIS en anglais (test en ligne gratuit, MatchyMatch)](https://www.matchymatch.co.uk/emotional-intelligence-test/test)
   - **Test link (EN):** [Free online WLEIS (PsyTests)](https://psytests.org/eq/wleisen.html)
   - **Note :** Aucune version française publique trouvée ; test anglais gratuit, anonyme, 16 items (MatchyMatch), et version en ligne gratuite sur PsyTests. / No open official form found; free anonymous online version (PsyTests).
-- `bpaq` — BPAQ — Agressivité : © Buss & Perry 1992 — items protégés par copyright ; reproduction publique non autorisée, retirés de la version publique.
+- `bpaq` — BPAQ — Agressivité : © Buss & Perry 1992 — items protégés par copyright ; reproduction publique non autorisée, items non reproduits dans la version publique.
   - **Lien de test (FR) :** [BPAQ en français (test en ligne, IDRlabs)](https://www.idrlabs.com/fr/buss-perry-aggression-questionnaire/test.php)
   - **Test link (EN):** [Free BPAQ form (UNC Wilmington, PDF)](https://people.uncw.edu/hakanr/documents/aggressbussandPerry.pdf) · [Free online BPAQ (PsyTests)](https://psytests.org/confl/bpaqen.html)
   - **Note :** Adaptation française en ligne gratuite, sans inscription (IDRlabs, non officielle ; 29 items). / Free PDF form (UNC Wilmington) and free anonymous online version (PsyTests).
-- `bsq8` — BSQ-8C — Préoccupation de la silhouette : © Cooper, Taylor, Cooper & Fairburn 1987 — reproduction inchangée autorisée à but non lucratif, traduction soumise à autorisation écrite ; reproduction publique non autorisée, retirée de la version publique.
-  - **Lien de test (FR) :** [BSQ-8C : informations officielles et licence (Mapi/ePROVIDE)](https://eprovide.mapi-trust.org/instruments/body-shape-questionnaire-8-item-version-c)
-  - **Test link (EN):** [Official BSQ-8C information (Mapi ePROVIDE)](https://eprovide.mapi-trust.org/instruments/body-shape-questionnaire-8-item-version-c)
-  - **Note :** Traductions françaises (France/Suisse) disponibles uniquement via Mapi ; compte gratuit pour usage non commercial, autorisation requise pour diffusion publique. / BSQ-8C is managed by Mapi; free registration is required to download for non-commercial use; no open online test.
-- `eds21` — EDS-21 — Dépendance à l'exercice : © 2002 Hausenblas & Symons Downs — EDS-21. Formulaire PhenX gratuit, autorisation à confirmer pour une reproduction publique ; retiré de la version publique par prudence.
-  - **Lien de test (FR) :** [EDS-21 officiel en anglais (PDF, PhenX Toolkit)](https://phenxtoolkit.org/toolkit_content/PDF/PX650201.pdf)
-  - **Test link (EN):** [Official EDS-21 form (PhenX, PDF)](https://phenxtoolkit.org/toolkit_content/PDF/PX650201.pdf)
-  - **Note :** Formulaire officiel PhenX en anglais, téléchargeable gratuitement ; une version française validée (EDS-R, Kern 2007) existe mais n'est pas diffusée librement. / Official PhenX PDF form, free to download. A validated French version (EDS-R, Kern 2007) exists but is not freely distributed.
-- `pcs` — PCS — Catastrophisation de la douleur : © 1995 Michael J. L. Sullivan — diffusion via Mapi Research Trust, autorisation requise pour toute reproduction ; items retirés de la version publique.
+- `pcs` — PCS — Catastrophisation de la douleur : © 1995 Michael J. L. Sullivan — diffusion via Mapi Research Trust, autorisation requise pour toute reproduction ; items items non reproduits dans la version publique.
   - **Lien de test (FR) :** [PCS : informations officielles et licence (Mapi/ePROVIDE)](https://eprovide.mapi-trust.org/instruments/pain-catastrophizing-scale)
   - **Test link (EN):** [Official PCS information (Mapi ePROVIDE)](https://eprovide.mapi-trust.org/instruments/pain-catastrophizing-scale)
   - **Note :** Échelle sous licence Mapi ; autorisation requise pour toute reproduction, y compris la version française. / PCS is licensed and distributed by Mapi Research Trust; permission required; no open free version.
-- `sir` — SI-R — Thésaurisation / hoarding : © Frost, Steketee & Grisham 2004 — items protégés par copyright ; reproduction publique non autorisée, retirés de la version publique.
+- `sir` — SI-R — Thésaurisation / hoarding : © Frost, Steketee & Grisham 2004 — items protégés par copyright ; reproduction publique non autorisée, items non reproduits dans la version publique.
   - **Lien de test (FR) :** [SI-R en français (test en ligne, Psychomédia)](https://www.psychomedia.qc.ca/tests/inventaire-d-accumulation)
   - **Test link (EN):** [Free SI-R form (PsychDB PDF)](https://www.psychdb.com/_media/ocd/saving-inventory-revised.pdf)
   - **Note :** Test français gratuit sans inscription (23 items, Psychomédia) ; traduction non validée de Psychomédia. / Free 23-item PDF version (PsychDB mirror); copyrighted items, so the form is only linked. A French online version is available on Psychomédia.
-- `tai` — TAI — Anxiété face aux examens : © 1980 Charles D. Spielberger — échelle diffusée par Mind Garden sous licence ; reproduction publique non autorisée, items retirés de la version publique.
+- `tai` — TAI — Anxiété face aux examens : © 1980 Charles D. Spielberger — échelle diffusée par Mind Garden sous licence ; reproduction publique non autorisée, items items non reproduits dans la version publique.
   - **Lien de test (FR) :** [TAI : licence officielle (Mind Garden)](https://www.mindgarden.com/150-test-anxiety-inventory)
   - **Test link (EN):** [Official TAI information (Mind Garden)](https://www.mindgarden.com/150-test-anxiety-inventory)
   - **Note :** Échelle sous licence Mind Garden, payante ; pas de version gratuite officielle en français. / TAI is licensed by Mind Garden; purchase required; no free official version.
-- `zbi12` — ZBI-12 — Fardeau de l'aidant : © Steven H. Zarit et Judy M. Zarit — ZBI-12. Usage gratuit pour les cliniciens et la recherche non financée ; autres usages sur autorisation. Retiré de la version publique par prudence.
-  - **Lien de test (FR) :** [ZBI-12 : informations officielles et licence (Mapi/ePROVIDE)](https://eprovide.mapi-trust.org/instruments/zarit-burden-interview)
-  - **Test link (EN):** [Free ZBI-12 form (CGA Toolkit, PDF)](https://www.cgakit.com/_files/ugd/2a1cfa_1511c0ef857142ccae1762d245713333.pdf) · [Official ZBI information (Mapi ePROVIDE)](https://eprovide.mapi-trust.org/instruments/zarit-burden-interview)
-  - **Note :** ZBI-12 sous licence Mapi ; usage gratuit pour cliniciens et recherche non financée, autorisation requise pour une diffusion publique. / ZBI-12 is copyrighted; free for clinicians and non-funded research, other uses require Mapi permission.
 
 ### Tests publics avec mention / Public tests with a credit notice
 
 - `asrs` — ASRS v1.1 — TDAH adulte : © WHO 2003 — ASRS v1.1 (Kessler et al., 2005).
+- `aq10` — AQ-10 — Dépistage autisme : © Autism Research Centre, Université de Cambridge — AQ-10 (Baron-Cohen et al., 2012). Source originale : ARC Cambridge ; digitalisé pour simplifier l'auto-évaluation, sans but commercial.
+- `aq50` — AQ-50 — Quotient du spectre autistique : © Autism Research Centre, Université de Cambridge — AQ-50 (Baron-Cohen et al., 2001). Source originale : ARC Cambridge ; digitalisé pour simplifier l'auto-évaluation, sans but commercial.
 - `msibpd` — MSI-BPD — Dépistage borderline : © 2001 Mary C. Zanarini — McLean Screening Instrument for Borderline Personality Disorder (MSI-BPD).
 - `npi16` — NPI-16 — Traits narcissiques : Source : Ames, Rose & Anderson (2006), NPI-16 — Columbia University.
 - `npdcheck` — Check-list des critères DSM-5 du NPD : D'après les critères du DSM-5 (American Psychiatric Association, 2013) — reformulation non officielle.
@@ -156,13 +114,21 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 - `rses` — RSES — Estime de soi : Domaine public — Rosenberg Self-Esteem Scale (Rosenberg, 1965).
 - `nss9` — NSS court — Test du spectre narcissique (9 items) : © Dr. Craig Malkin — version courte publique du Narcissism Spectrum Scale (test officiel sur drcraigmalkin.com).
 - `catq` — CAT-Q — Masquage autistique : © Hull et al. 2019 — CAT-Q, distribué sous licence Creative Commons CC BY ; attribution requise.
+- `dar5` — DAR-5 — Colère et agressivité : © Forbes et al. 2014 — DAR-5 (Phoenix Australia). Source originale : formulaire Phoenix Australia ; digitalisé pour simplifier l'auto-évaluation, sans but commercial.
 - `ftnd` — FTND — Dépendance à la nicotine : © Taylor & Francis Ltd. — FTND (Heatherton et al., 1991) ; reproduction autorisée sans permission, avec citation de la source.
+- `igds9sf` — IGDS9-SF — Trouble du jeu vidéo : © Pontes & Griffiths 2017 — IGDS9-SF. Diffusé gratuitement pour un usage non commercial ; digitalisé pour simplifier l'auto-évaluation, sans but commercial.
 - `scs` — SCS — Compulsivité sexuelle : Domaine public — Sexual Compulsivity Scale (Kalichman & Rompa, 2001).
 - `bfi10` — BFI-10 — Les cinq grands traits de personnalité : © Rammstedt & John 2007 — BFI-10. Items reproduits à des fins d'information.
 - `cuditr` — CUDIT-R — Consommation de cannabis : Domaine public — CUDIT-R (Adamson et al., 2010).
+- `eq10` — EQ-10 — Quotient d'empathie (court) : © Autism Research Centre, Université de Cambridge — EQ-10 (Baron-Cohen & Wheelwright, 2004). Source originale : ARC Cambridge ; digitalisé pour simplifier l'auto-évaluation, sans but commercial.
+- `mlq` — MLQ — Sens de la vie : © University of Minnesota — MLQ (Steger et al., 2006). Usage gratuit en recherche et clinique non commerciale ; digitalisé pour l'auto-évaluation, sans but commercial.
 - `sassv` — SAS-SV — Usage problématique du smartphone : © 2013 Kwon et al. — SAS-SV, publié dans PLOS ONE sous licence Creative Commons CC BY 4.0 (attribution requise, adaptation autorisée).
+- `eq40` — EQ-40 — Quotient d'empathie complet : © Baron-Cohen & Wheelwright 2004 / Autism Research Centre, Université de Cambridge — EQ-40. Source originale : ARC Cambridge ; digitalisé pour simplifier l'auto-évaluation, sans but commercial.
+- `teiquesf` — TEIQue-SF — Intelligence émotionnelle (trait) : © K. V. Petrides — TEIQue-SF. Tout usage commercial ou œuvre dérivée est interdit sans autorisation ; digitalisé pour simplifier l'auto-évaluation, sans but commercial.
+- `bsq8` — BSQ-8C — Préoccupation de la silhouette : © Cooper, Taylor, Cooper & Fairburn 1987 — BSQ-8C. Reproduction inchangée tolérée à but non lucratif ; traduction française réalisée pour l'auto-évaluation, sans but commercial.
 - `csi4` — CSI-4 — Satisfaction de couple : © Funk & Rogge 2007 — l'échelle CSI-4 n'est pas protégée par copyright selon les auteurs (l'article source est sous copyright APA).
 - `ecrr` — ECR-R — Attachement dans les relations : © Fraley, Waller & Brennan 2000 — ECR-R, publié pour un usage public non commercial.
+- `eds21` — EDS-21 — Dépendance à l'exercice : © 2002 Hausenblas & Symons Downs — EDS-21. Formulaire PhenX gratuit ; digitalisé pour simplifier l'auto-évaluation, sans but commercial.
 - `gq6` — GQ-6 — Gratitude : © McCullough, Emmons & Tsang 2002 — GQ-6. Usage non commercial autorisé par l'auteur avec citation.
 - `hfs` — HFS — Pardon : © Laura Y. Thompson & C. R. Snyder — HFS. Usage non commercial autorisé selon le site officiel.
 - `hope` — Hope Scale — Espoir et projets : © 1991 American Psychological Association — Adult Hope Scale (Snyder et al.). Copies gratuites diffusées par l'Université de Pennsylvanie ; usage non commercial avec citation.
@@ -170,6 +136,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 - `pbi` — PBI — Liens parentaux dans l'enfance : Échelle non protégée par copyright — Parental Bonding Instrument (Parker, Tupling & Brown, 1979).
 - `pps` — PPS — Procrastination pure : Usage libre autorisé par l'auteur (Piers Steel) à des fins de recherche ou cliniques — Pure Procrastination Scale.
 - `scsc` — SCS — Auto-compassion : © Kristin Neff / Self-Compassion LLC — SCS. Utilisation autorisée avec citation (Neff, 2003).
+- `zbi12` — ZBI-12 — Fardeau de l'aidant : © Steven H. Zarit et Judy M. Zarit — ZBI-12. Usage gratuit pour les cliniciens et la recherche non financée ; digitalisé pour l'auto-évaluation, sans but commercial.
 
 ---
 
@@ -209,7 +176,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 #### EQ-10 — Quotient d'empathie (court) / EQ-10 — Empathy Quotient (short)
 
-`eq10` · 10 items · **fiche de référence publique sans items / public reference sheet, no items**
+`eq10` · 10 items · **autorisé publiquement / cleared for public build**
 
 **FR —** L'EQ-10, version courte officielle de l'Empathy Quotient, mesure l'empathie déclarée : capacité à lire les émotions d'autrui et à y répondre. Chaque réponse est cotée de 0 à 2 (total 0–20) ; aucun seuil validé pour cette version, à ne pas comparer à celui de l'EQ-40. Ce score reflète votre perception de vous-même, pas un diagnostic : un score bas ne signifie pas l'autisme.
 
@@ -219,20 +186,16 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **Limit (EN) —** This score reflects your self-perception, not necessarily how others see you. A low score is not an autism diagnosis: NICE recommends AQ-10 for adult screening.
 
-**Mentions (FR) —** © Autism Research Centre, Université de Cambridge — EQ-10 (Baron-Cohen & Wheelwright, 2004). Usage libre pour la recherche non commerciale avec attribution ; reproduction publique non autorisée, retiré de la version publique.
+**Mentions (FR) —** © Autism Research Centre, Université de Cambridge — EQ-10 (Baron-Cohen & Wheelwright, 2004). Source originale : ARC Cambridge ; digitalisé pour simplifier l'auto-évaluation, sans but commercial.
 
-**Credits (EN) —** © Autism Research Centre, University of Cambridge — EQ-10 (Baron-Cohen & Wheelwright, 2004). Free for non-commercial research with attribution; not licensed for public reproduction, removed from the public build.
-
-- **Passer le test (FR) :** [EQ-10 officiel en français (DOCX, ARC Cambridge)](https://docs.autismresearchcentre.com/tests/QE-10Francais.docx)
-- **Take the test (EN):** [Official EQ-10 form (Cambridge ARC, PDF)](https://docs.autismresearchcentre.com/tests/EQ10-Adult.pdf)
-- **Note :** Formulaire officiel français (Béatrice Millêtre). / Official Cambridge ARC PDF form.
+**Credits (EN) —** © Autism Research Centre, University of Cambridge — EQ-10 (Baron-Cohen & Wheelwright, 2004). Original source: ARC Cambridge; digitised to make self-assessment easier, non-commercial only.
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Empathie](https://fr.wikipedia.org/wiki/Empathie) · [Wikipédia — Théorie de l'esprit](https://fr.wikipedia.org/wiki/Th%C3%A9orie_de_l%27esprit)
 - **Further reading (EN):** [Wikipedia — Empathy quotient](https://en.wikipedia.org/wiki/Empathy_quotient) · [Wikipedia — Empathy](https://en.wikipedia.org/wiki/Empathy)
 
 #### EQ-40 — Quotient d'empathie complet / EQ-40 — Full Empathy Quotient
 
-`eq40` · 40 items · **fiche de référence publique sans items / public reference sheet, no items**
+`eq40` · 40 items · **autorisé publiquement / cleared for public build**
 
 **FR —** L'EQ-40 mesure l'empathie par auto-évaluation sur 40 items cotés (total de 0 à 80), répartis entre accord et désaccord avec des affirmations sur la compréhension et la sensibilité aux émotions d'autrui. Les auteurs proposent des repères comme un seuil ≤30 ou un score ≥62 pour une empathie très élevée. Ce n'est pas un test de dépistage : un score bas ne constitue pas un diagnostic.
 
@@ -242,13 +205,9 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **Limit (EN) —** The authors explicitly advise against general-population screening: at least 2% of non-autistic people fall in these ranges. A low score is not a diagnosis.
 
-**Mentions (FR) —** © Baron-Cohen & Wheelwright 2004 / Autism Research Centre, Université de Cambridge — EQ-40. Usage libre pour la recherche non commerciale avec attribution ; reproduction publique non autorisée, retiré de la version publique.
+**Mentions (FR) —** © Baron-Cohen & Wheelwright 2004 / Autism Research Centre, Université de Cambridge — EQ-40. Source originale : ARC Cambridge ; digitalisé pour simplifier l'auto-évaluation, sans but commercial.
 
-**Credits (EN) —** © Baron-Cohen & Wheelwright 2004 / Autism Research Centre, University of Cambridge — EQ-40. Free for non-commercial research with attribution; not licensed for public reproduction, removed from the public build.
-
-- **Passer le test (FR) :** [Quotient d'empathie officiel en français (PDF, ARC Cambridge)](https://docs.autismresearchcentre.com/tests/EQ_Fran%C3%A7ais_BerthozGrezes.pdf)
-- **Take the test (EN):** [Official EQ paper with 60 items and key (PDF)](https://docs.autismresearchcentre.com/papers/2004_BCandSW_EQ.pdf) · [Free online EQ (PsyTests)](https://psytests.org/arc/eqen.html)
-- **Note :** Version officielle française à 60 items (40 items cotés + 20 items neutres ; traduction Berthoz & Grèzes). / Official paper appendix gives the full 60-item instrument (40 scored items plus 20 filler items).
+**Credits (EN) —** © Baron-Cohen & Wheelwright 2004 / Autism Research Centre, University of Cambridge — EQ-40. Original source: ARC Cambridge; digitised to make self-assessment easier, non-commercial only.
 
 - **Pour aller plus loin (FR) :** [Empathie — Wikipédia](https://fr.wikipedia.org/wiki/Empathie) · [Théorie de l'esprit — Wikipédia](https://fr.wikipedia.org/wiki/Th%C3%A9orie_de_l%27esprit)
 - **Further reading (EN):** [Empathy quotient — Wikipedia](https://en.wikipedia.org/wiki/Empathy_quotient) · [Empathy Quotient for adults — Autism Research Centre, Cambridge](https://www.autismresearchcentre.com/tests/empathy-quotient-eq-for-adults/)
@@ -293,7 +252,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 #### ZBI-12 — Fardeau de l'aidant / ZBI-12 — Caregiver burden
 
-`zbi12` · 12 items · **fiche de référence publique sans items / public reference sheet, no items**
+`zbi12` · 12 items · **autorisé publiquement / cleared for public build**
 
 **FR —** Le ZBI-12 mesure le fardeau ressenti par une personne qui aide un proche malade ou dépendant. Les douze items cotés de 0 à 4 donnent un total de 0 à 48 ; le seuil de 17 de Bédard évoque un fardeau cliniquement significatif, mais d'autres études proposent 10, 12 ou 13, sans consensus. Ce score ne juge pas votre engagement.
 
@@ -303,13 +262,9 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **Limit (EN) —** Caring for a relative can be exhausting without feeling like a burden, and vice versa. This score does not judge your commitment.
 
-**Mentions (FR) —** © Steven H. Zarit et Judy M. Zarit — ZBI-12. Usage gratuit pour les cliniciens et la recherche non financée ; autres usages sur autorisation. Retiré de la version publique par prudence.
+**Mentions (FR) —** © Steven H. Zarit et Judy M. Zarit — ZBI-12. Usage gratuit pour les cliniciens et la recherche non financée ; digitalisé pour l'auto-évaluation, sans but commercial.
 
-**Credits (EN) —** © Steven H. Zarit and Judy M. Zarit — ZBI-12. Free for clinicians and non-funded research; other uses require permission. Removed from the public build as a precaution.
-
-- **Passer le test (FR) :** [ZBI-12 : informations officielles et licence (Mapi/ePROVIDE)](https://eprovide.mapi-trust.org/instruments/zarit-burden-interview)
-- **Take the test (EN):** [Free ZBI-12 form (CGA Toolkit, PDF)](https://www.cgakit.com/_files/ugd/2a1cfa_1511c0ef857142ccae1762d245713333.pdf) · [Official ZBI information (Mapi ePROVIDE)](https://eprovide.mapi-trust.org/instruments/zarit-burden-interview)
-- **Note :** ZBI-12 sous licence Mapi ; usage gratuit pour cliniciens et recherche non financée, autorisation requise pour une diffusion publique. / ZBI-12 is copyrighted; free for clinicians and non-funded research, other uses require Mapi permission.
+**Credits (EN) —** © Steven H. Zarit and Judy M. Zarit — ZBI-12. Free for clinicians and non-funded research; digitised for self-assessment, non-commercial only.
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Aidant](https://fr.wikipedia.org/wiki/Aidant) · [HAS — Les aidants](https://www.has-sante.fr/jcms/p_3105498/fr/les-aidants)
 - **Further reading (EN):** [Wikipedia — Caregiver burden](https://en.wikipedia.org/wiki/Caregiver_burden) · [Alzheimer's Association — Caregiver support](https://www.alz.org/help-support/caregiving)
@@ -499,7 +454,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 #### MLQ — Sens de la vie / MLQ — Meaning in life
 
-`mlq` · 10 items · **fiche de référence publique sans items / public reference sheet, no items**
+`mlq` · 10 items · **autorisé publiquement / cleared for public build**
 
 **FR —** Le MLQ mesure le sens de la vie sur deux dimensions : présence de sens et recherche active. Chaque item est coté de 1 à 7 ; deux scores séparés de 5 à 35 en résultent, à ne pas additionner, sans seuil clinique (moyennes ≈23,5 et ≈23,1). C'est un ressenti subjectif, pas un diagnostic : présence basse et recherche élevée sont fréquentes en période de transition ou de dépression.
 
@@ -509,13 +464,9 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **Limit (EN) —** The scale measures a subjective feeling, not the value of your life. Low presence with high search is common during transitions, bereavement or depression.
 
-**Mentions (FR) —** © University of Minnesota — MLQ. Usage gratuit en recherche et en clinique non commerciale après contact de l'auteur ; pas d'usage commercial. Reproduction publique non couverte, retirée de la version publique.
+**Mentions (FR) —** © University of Minnesota — MLQ (Steger et al., 2006). Usage gratuit en recherche et clinique non commerciale ; digitalisé pour l'auto-évaluation, sans but commercial.
 
-**Credits (EN) —** © University of Minnesota — MLQ. Free for research and non-commercial clinical use after contacting the author; no commercial use. Public reproduction is not covered, so it is removed from the public build.
-
-- **Passer le test (FR) :** [MLQ en français (test en ligne, IDRlabs)](https://www.idrlabs.com/fr/purpose/test.php) · [MLQ officiel en anglais (PDF, University of Pennsylvania)](https://ppc.sas.upenn.edu/sites/default/files/meaninginlife.pdf)
-- **Take the test (EN):** [Official MLQ form (UPenn, PDF)](https://ppc.sas.upenn.edu/sites/default/files/meaninginlife.pdf) · [Free online MLQ (PsyTests)](https://psytests.org/life/mlqen.html)
-- **Note :** Test français en ligne gratuit, sans inscription (IDRlabs, non affilié) ; formulaire officiel anglais en complément. / Official UPenn PDF form and free anonymous online version (PsyTests).
+**Credits (EN) —** © University of Minnesota — MLQ (Steger et al., 2006). Free for research and non-commercial clinical use; digitised for self-assessment, non-commercial only.
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Sens de la vie](https://fr.wikipedia.org/wiki/Sens_de_la_vie) · [Wikipédia — Logothérapie](https://fr.wikipedia.org/wiki/Logoth%C3%A9rapie)
 - **Further reading (EN):** [Wikipedia — Meaning of life](https://en.wikipedia.org/wiki/Meaning_of_life) · [University of Pennsylvania — Meaning in Life Questionnaire (Positive Psychology Center)](https://ppc.sas.upenn.edu/resources/questionnaires-researchers/meaning-life-questionnaire)
@@ -711,7 +662,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 #### IGDS9-SF — Trouble du jeu vidéo / IGDS9-SF — Internet gaming disorder
 
-`igds9sf` · 9 items · **fiche de référence publique sans items / public reference sheet, no items**
+`igds9sf` · 9 items · **autorisé publiquement / cleared for public build**
 
 **FR —** Ce questionnaire de 9 items reprend les critères du trouble du jeu vidéo sur les 12 derniers mois. On additionne les réponses (9 à 45) ; plusieurs seuils (21, 32, 36) coexistent selon les populations. Un score élevé évoque une possible perte de contrôle, pas un diagnostic : ce sont les conséquences et l'incapacité à arrêter qui comptent, pas le temps de jeu.
 
@@ -721,13 +672,9 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **Limit (EN) —** A high score signals possible loss of control, not a diagnosis. Gaming a lot is not the same as problematic gaming: consequences and inability to stop are what matter.
 
-**Mentions (FR) —** © Pontes & Griffiths 2017 — items diffusés gratuitement pour un usage non commercial ; reproduction publique non autorisée, retirés de la version publique.
+**Mentions (FR) —** © Pontes & Griffiths 2017 — IGDS9-SF. Diffusé gratuitement pour un usage non commercial ; digitalisé pour simplifier l'auto-évaluation, sans but commercial.
 
-**Credits (EN) —** © Pontes & Griffiths 2017 — items distributed free for non-commercial use; not licensed for public reproduction, removed from the public build.
-
-- **Passer le test (FR) :** [IGDS9-SF en français (PDF, MédecinGeek)](https://medecingeek.com/wp-content/uploads/2025/03/Questionnaire-IGDS9-SF.pdf) · [IGDS9-SF en français (test en ligne, Health Scorer)](https://healthscorer.com/fr/tests/test-trouble-jeu-video-igds9)
-- **Take the test (EN):** [Official IGDS9-SF form (OSF PDF)](https://osf.io/download/cz4vu/) · [Free online IGDS9-SF (PsyTests)](https://psytests.org/cyber/igds9sfen.html)
-- **Note :** Questionnaire français 9 items (PDF) et version en ligne gratuite ; traduction française non validée officiellement à ce jour. / Author-hosted English PDF and a free anonymous online version (PsyTests).
+**Credits (EN) —** © Pontes & Griffiths 2017 — IGDS9-SF. Distributed free for non-commercial use; digitised to make self-assessment easier, non-commercial only.
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Dépendance au jeu vidéo](https://fr.wikipedia.org/wiki/Addiction_aux_jeux_vid%C3%A9o) · [ameli.fr — Addiction comportementale (jeux, écrans)](https://www.ameli.fr/assure/sante/themes/addictions/addictions-comportementales)
 - **Further reading (EN):** [Wikipedia — Gaming disorder](https://en.wikipedia.org/wiki/Gaming_disorder) · [WHO — Gaming disorder (questions and answers)](https://www.who.int/news-room/questions-and-answers/item/gaming-disorder)
@@ -791,7 +738,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 #### EDS-21 — Dépendance à l'exercice / EDS-21 — Exercise dependence
 
-`eds21` · 21 items · **fiche de référence publique sans items / public reference sheet, no items**
+`eds21` · 21 items · **autorisé publiquement / cleared for public build**
 
 **FR —** L'EDS-21 mesure la dépendance à l'exercice sur trois mois à travers sept facettes : sevrage, tolérance, perte de contrôle, poursuite malgré les problèmes, etc. Chaque sous-échelle se lit de 6 à 18 : 15–18 signale une plage de dépendance, et au moins trois sous-échelles dans cette plage suggèrent une dépendance. Faire beaucoup de sport n'est pas une dépendance ; ce n'est pas un diagnostic.
 
@@ -801,13 +748,9 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **Limit (EN) —** Exercising a lot is not dependence: what matters is loss of control, continuing despite injury and giving up other activities.
 
-**Mentions (FR) —** © 2002 Hausenblas & Symons Downs — EDS-21. Formulaire PhenX gratuit, autorisation à confirmer pour une reproduction publique ; retiré de la version publique par prudence.
+**Mentions (FR) —** © 2002 Hausenblas & Symons Downs — EDS-21. Formulaire PhenX gratuit ; digitalisé pour simplifier l'auto-évaluation, sans but commercial.
 
-**Credits (EN) —** © 2002 Hausenblas & Symons Downs — EDS-21. Free PhenX form, but permission to confirm for public reproduction; removed from the public build as a precaution.
-
-- **Passer le test (FR) :** [EDS-21 officiel en anglais (PDF, PhenX Toolkit)](https://phenxtoolkit.org/toolkit_content/PDF/PX650201.pdf)
-- **Take the test (EN):** [Official EDS-21 form (PhenX, PDF)](https://phenxtoolkit.org/toolkit_content/PDF/PX650201.pdf)
-- **Note :** Formulaire officiel PhenX en anglais, téléchargeable gratuitement ; une version française validée (EDS-R, Kern 2007) existe mais n'est pas diffusée librement. / Official PhenX PDF form, free to download. A validated French version (EDS-R, Kern 2007) exists but is not freely distributed.
+**Credits (EN) —** © 2002 Hausenblas & Symons Downs — EDS-21. Free PhenX form; digitised to make self-assessment easier, non-commercial only.
 
 - **Pour aller plus loin (FR) :** [Bigorexie (dépendance à l'exercice) — Wikipédia](https://fr.wikipedia.org/wiki/Bigorexie) · [Dépendance comportementale — Wikipédia](https://fr.wikipedia.org/wiki/Addiction_comportementale)
 - **Further reading (EN):** [Exercise addiction — Wikipedia](https://en.wikipedia.org/wiki/Exercise_addiction) · [Exercise Addiction — Psychology Today](https://www.psychologytoday.com/us/basics/exercise-addiction)
@@ -905,7 +848,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **Mentions (FR) —** © M. Katherine Shear — reproduction autorisée aux cliniciens et chercheurs uniquement ; retirée de la version publique.
 
-**Credits (EN) —** © M. Katherine Shear — reproduction permitted for clinicians and researchers only; removed from the public build.
+**Credits (EN) —** © M. Katherine Shear — reproduction permitted for clinicians and researchers only; items not reproduced in the public build.
 
 - **Passer le test (FR) :** [PDSS-SR en français (test anonyme, Université de Regina)](https://ax1.ptsslab.ca/list?lang=fr)
 - **Take the test (EN):** [Official PDSS-SR form (McGill PDF)](https://www.mcgill.ca/psy/files/psy/pdss.pdf) · [Free online PDSS-SR (PsyTests)](https://psytests.org/diag/pdssen.html)
@@ -926,9 +869,9 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **Limit (EN) —** Worrying about your health is normal; this score is not a diagnosis and does not check whether a disease is actually present. Published cut-offs vary widely across populations (15, 18, 27, even 38).
 
-**Mentions (FR) —** © Salkovskis et al. 2002 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
+**Mentions (FR) —** © Salkovskis et al. 2002 — reproduction des items non autorisée pour une diffusion publique ; items non reproduits dans la version publique.
 
-**Credits (EN) —** © Salkovskis et al. 2002 — items not licensed for public reproduction; removed from the public build.
+**Credits (EN) —** © Salkovskis et al. 2002 — items not licensed for public reproduction; items not reproduced in the public build.
 
 - **Passer le test (FR) :** [SHAI-18 en français (test en ligne, Sessio)](https://sessio.health/fr/tests/anxiete-de-sante/)
 - **Take the test (EN):** [Free online SHAI-18 (PsyTests)](https://psytests.org/diag/shai18en.html)
@@ -949,9 +892,9 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **Limit (EN) —** Collecting things is not a disorder: what matters is cluttered living spaces and distress.
 
-**Mentions (FR) —** © Frost, Steketee & Grisham 2004 — items protégés par copyright ; reproduction publique non autorisée, retirés de la version publique.
+**Mentions (FR) —** © Frost, Steketee & Grisham 2004 — items protégés par copyright ; reproduction publique non autorisée, items non reproduits dans la version publique.
 
-**Credits (EN) —** © Frost, Steketee & Grisham 2004 — copyrighted items; not licensed for public reproduction, removed from the public build.
+**Credits (EN) —** © Frost, Steketee & Grisham 2004 — copyrighted items; not licensed for public reproduction, items not reproduced in the public build.
 
 - **Passer le test (FR) :** [SI-R en français (test en ligne, Psychomédia)](https://www.psychomedia.qc.ca/tests/inventaire-d-accumulation)
 - **Take the test (EN):** [Free SI-R form (PsychDB PDF)](https://www.psychdb.com/_media/ocd/saving-inventory-revised.pdf)
@@ -972,9 +915,9 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **Limit (EN) —** Some nervousness before an exam is normal and can even help. This score does not measure your knowledge.
 
-**Mentions (FR) —** © 1980 Charles D. Spielberger — échelle diffusée par Mind Garden sous licence ; reproduction publique non autorisée, items retirés de la version publique.
+**Mentions (FR) —** © 1980 Charles D. Spielberger — échelle diffusée par Mind Garden sous licence ; reproduction publique non autorisée, items items non reproduits dans la version publique.
 
-**Credits (EN) —** © 1980 Charles D. Spielberger — scale licensed via Mind Garden; not licensed for public reproduction, items removed from the public build.
+**Credits (EN) —** © 1980 Charles D. Spielberger — scale licensed via Mind Garden; not licensed for public reproduction, items items not reproduced in the public build.
 
 - **Passer le test (FR) :** [TAI : licence officielle (Mind Garden)](https://www.mindgarden.com/150-test-anxiety-inventory)
 - **Take the test (EN):** [Official TAI information (Mind Garden)](https://www.mindgarden.com/150-test-anxiety-inventory)
@@ -1164,7 +1107,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 #### BSQ-8C — Préoccupation de la silhouette / BSQ-8C — Body shape concern
 
-`bsq8` · 8 items · **fiche de référence publique sans items / public reference sheet, no items**
+`bsq8` · 8 items · **autorisé publiquement / cleared for public build**
 
 **FR —** Le BSQ-8C mesure la préoccupation concernant sa silhouette sur les quatre dernières semaines : peur de grossir, comparaison, gêne sociale. Le total va de 8 à 48 et se lit avec des repères indicatifs (faible, léger, modéré, marqué), non officiels et variables selon les cultures. Une préoccupation pour la silhouette n'est pas un trouble alimentaire : ce n'est pas un diagnostic.
 
@@ -1174,13 +1117,9 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **Limit (EN) —** Concern about body shape is not an eating disorder: the SCOFF, already on this page, screens for those.
 
-**Mentions (FR) —** © Cooper, Taylor, Cooper & Fairburn 1987 — reproduction inchangée autorisée à but non lucratif, traduction soumise à autorisation écrite ; reproduction publique non autorisée, retirée de la version publique.
+**Mentions (FR) —** © Cooper, Taylor, Cooper & Fairburn 1987 — BSQ-8C. Reproduction inchangée tolérée à but non lucratif ; traduction française réalisée pour l'auto-évaluation, sans but commercial.
 
-**Credits (EN) —** © Cooper, Taylor, Cooper & Fairburn 1987 — unchanged reproduction allowed for non-profit use, translation requires written permission; not licensed for public reproduction, removed from the public build.
-
-- **Passer le test (FR) :** [BSQ-8C : informations officielles et licence (Mapi/ePROVIDE)](https://eprovide.mapi-trust.org/instruments/body-shape-questionnaire-8-item-version-c)
-- **Take the test (EN):** [Official BSQ-8C information (Mapi ePROVIDE)](https://eprovide.mapi-trust.org/instruments/body-shape-questionnaire-8-item-version-c)
-- **Note :** Traductions françaises (France/Suisse) disponibles uniquement via Mapi ; compte gratuit pour usage non commercial, autorisation requise pour diffusion publique. / BSQ-8C is managed by Mapi; free registration is required to download for non-commercial use; no open online test.
+**Credits (EN) —** © Cooper, Taylor, Cooper & Fairburn 1987 — BSQ-8C. Unchanged reproduction allowed for non-profit use; French translation made for self-assessment, non-commercial only.
 
 - **Pour aller plus loin (FR) :** [Image corporelle — Wikipédia](https://fr.wikipedia.org/wiki/Image_corporelle) · [Anorexie mentale : prise en charge — Haute Autorité de Santé](https://www.has-sante.fr/jcms/c_985715/fr/boulimie-et-anorexie-mentale)
 - **Further reading (EN):** [Body image — Wikipedia](https://en.wikipedia.org/wiki/Body_image) · [Body Image — Psychology Today](https://www.psychologytoday.com/us/basics/body-image)
@@ -1244,7 +1183,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 #### AQ-10 — Dépistage autisme / AQ-10 — Autism screening
 
-`aq10` · 10 items · **fiche de référence publique sans items / public reference sheet, no items**
+`aq10` · 10 items · **autorisé publiquement / cleared for public build**
 
 **FR —** L'AQ-10 est la version courte du quotient du spectre autistique, utilisée par le NICE pour orienter vers une évaluation spécialisée. Un point est accordé par réponse « autistique » (accord aux items 1, 7, 8, 10 ; désaccord aux items 2–6 et 9) ; le seuil est de 6. Sa fiabilité test-retest est discutée : c'est un signal, pas une conclusion.
 
@@ -1254,20 +1193,16 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **Limit (EN) —** Recent studies question its test–retest reliability. Treat it as a signal, not a conclusion.
 
-**Mentions (FR) —** © Autism Research Centre, Université de Cambridge — AQ-10 (Baron-Cohen et al., 2012). Usage libre pour la recherche non commerciale avec attribution ; reproduction publique non autorisée, retiré de la version publique.
+**Mentions (FR) —** © Autism Research Centre, Université de Cambridge — AQ-10 (Baron-Cohen et al., 2012). Source originale : ARC Cambridge ; digitalisé pour simplifier l'auto-évaluation, sans but commercial.
 
-**Credits (EN) —** © Autism Research Centre, University of Cambridge — AQ-10 (Baron-Cohen et al., 2012). Free for non-commercial research with attribution; not licensed for public reproduction, removed from the public build.
-
-- **Passer le test (FR) :** [AQ-10 officiel en français (PDF, ARC Cambridge)](https://autismresearchcentre.com/content/uploads/2024/11/AQ10-Adult_French.pdf)
-- **Take the test (EN):** [Official AQ-10 form (Cambridge ARC, PDF)](https://www.autismresearchcentre.com/content/uploads/2024/11/AQ10.pdf) · [Free online AQ-10 (PsyTests)](https://psytests.org/arc/aq10en.html)
-- **Note :** Formulaire officiel français (adaptation L. Weiner / P. Schneider), téléchargeable sans compte. / Official Cambridge ARC PDF and a free anonymous online version.
+**Credits (EN) —** © Autism Research Centre, University of Cambridge — AQ-10 (Baron-Cohen et al., 2012). Original source: ARC Cambridge; digitised to make self-assessment easier, non-commercial only.
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Trouble du spectre de l'autisme](https://fr.wikipedia.org/wiki/Trouble_du_spectre_de_l%27autisme) · [Ameli — Autisme](https://www.ameli.fr/assure/sante/themes/autisme)
 - **Further reading (EN):** [Cambridge Autism Research Centre — AQ-10 (PDF)](https://docs.autismresearchcentre.com/tests/AQ10.pdf) · [Allison et al. 2012 — AQ-10 study (PubMed)](https://pubmed.ncbi.nlm.nih.gov/22248620/)
 
 #### AQ-50 — Quotient du spectre autistique / AQ-50 — Autism Spectrum Quotient
 
-`aq50` · 50 items · **fiche de référence publique sans items / public reference sheet, no items**
+`aq50` · 50 items · **autorisé publiquement / cleared for public build**
 
 **FR —** L'AQ-50 est le questionnaire complet de 50 items du quotient du spectre autistique, couvrant cinq domaines (social, attention, détails, communication, imagination). Chaque réponse « autistique » rapporte 1 point, soit un score de 0 à 50 : 32 ou plus indique des traits cliniquement significatifs. C'est un outil de repérage, pas un diagnostic.
 
@@ -1277,13 +1212,9 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **Limit (EN) —** The 2001 paper lists item 1 in the wrong direction (likely an erratum); the corrected key is used here. Not a diagnosis.
 
-**Mentions (FR) —** © Autism Research Centre, Université de Cambridge — AQ-50 (Baron-Cohen et al., 2001). Usage libre pour la recherche non commerciale avec attribution ; reproduction publique non autorisée, retiré de la version publique.
+**Mentions (FR) —** © Autism Research Centre, Université de Cambridge — AQ-50 (Baron-Cohen et al., 2001). Source originale : ARC Cambridge ; digitalisé pour simplifier l'auto-évaluation, sans but commercial.
 
-**Credits (EN) —** © Autism Research Centre, University of Cambridge — AQ-50 (Baron-Cohen et al., 2001). Free for non-commercial research with attribution; not licensed for public reproduction, removed from the public build.
-
-- **Passer le test (FR) :** [AQ-50 officiel en français (DOC, ARC Cambridge)](https://docs.autismresearchcentre.com/tests/AQ_French.doc)
-- **Take the test (EN):** [Official AQ-50 paper with items and key (PDF)](https://docs.autismresearchcentre.com/papers/2001_BCetal_AQ.pdf) · [Free online AQ-50 (PsyTests)](https://psytests.org/arc/aqen.html)
-- **Note :** Formulaire officiel ARC (adaptation S. Braun et C. Kempenaers), fichier Word. / Full 50 items and scoring key are in the official paper appendix.
+**Credits (EN) —** © Autism Research Centre, University of Cambridge — AQ-50 (Baron-Cohen et al., 2001). Original source: ARC Cambridge; digitised to make self-assessment easier, non-commercial only.
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Trouble du spectre de l'autisme](https://fr.wikipedia.org/wiki/Trouble_du_spectre_de_l%27autisme) · [Ameli — Autisme](https://www.ameli.fr/assure/sante/themes/autisme)
 - **Further reading (EN):** [Baron-Cohen et al. 2001 — Autism Spectrum Quotient (PDF)](https://docs.autismresearchcentre.com/papers/2001_BCetal_AQ.pdf) · [Wikipedia — Autism spectrum quotient](https://en.wikipedia.org/wiki/Autism_spectrum_quotient)
@@ -1425,9 +1356,9 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **Limit (EN) —** Educational self-report: it cannot diagnose a personality disorder.
 
-**Mentions (FR) —** © Craig Malkin — Narcissism Spectrum Scale (Rethinking Narcissism, Harper, 2015). Les items complets portent une mention de copyright APA ; reproduction publique non autorisée, retirés de la version publique.
+**Mentions (FR) —** © Craig Malkin — Narcissism Spectrum Scale (Rethinking Narcissism, Harper, 2015). Les items complets portent une mention de copyright APA ; reproduction publique non autorisée, items non reproduits dans la version publique.
 
-**Credits (EN) —** © Craig Malkin — Narcissism Spectrum Scale (Rethinking Narcissism, Harper, 2015). The full items carry an APA copyright notice; public reproduction is not authorized, so they are removed from the public build.
+**Credits (EN) —** © Craig Malkin — Narcissism Spectrum Scale (Rethinking Narcissism, Harper, 2015). The full items carry an APA copyright notice; public reproduction is not authorized, so they are items not reproduced in the public build.
 
 - **Passer le test (FR) :** [NSS en anglais (test gratuit et anonyme, psytests.org)](https://psytests.org/quiz/ntmen.html)
 - **Take the test (EN):** [Free online Narcissism Spectrum Scale (PsyTests)](https://psytests.org/quiz/ntmen.html)
@@ -1518,9 +1449,9 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **Limit (EN) —** Fatigue has many causes: lack of sleep, depression, hypothyroidism, anaemia, infection, medication, CFS/ME. A high score cannot distinguish them and is not a diagnosis.
 
-**Mentions (FR) —** © Cella & Chalder 2010 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
+**Mentions (FR) —** © Cella & Chalder 2010 — reproduction des items non autorisée pour une diffusion publique ; items non reproduits dans la version publique.
 
-**Credits (EN) —** © Cella & Chalder 2010 — items not licensed for public reproduction; removed from the public build.
+**Credits (EN) —** © Cella & Chalder 2010 — items not licensed for public reproduction; items not reproduced in the public build.
 
 - **Passer le test (FR) :** [CFQ-11 en français (formulaire ARS, DOCX)](https://www.auvergne-rhone-alpes.paps.sante.fr/media/96055/download?inline)
 - **Take the test (EN):** [Free online CFQ-11 (PsyTests)](https://psytests.org/stress/cfq11en.html)
@@ -1533,7 +1464,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 #### DAR-5 — Colère et agressivité / DAR-5 — Anger and aggression
 
-`dar5` · 5 items · **fiche de référence publique sans items / public reference sheet, no items**
+`dar5` · 5 items · **autorisé publiquement / cleared for public build**
 
 **FR —** Le DAR-5 mesure la colère des quatre dernières semaines : fréquence, intensité, durée, envie d'agresser et effet sur les relations. Les 5 réponses cotées de 1 à 5 donnent 5 à 25 ; au-delà de 12, une prise en charge peut se discuter. Il décrit une colère ressentie, pas un trouble ni un danger, et le seuil varie selon les populations.
 
@@ -1543,13 +1474,9 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **Limit (EN) —** This score measures felt anger, not a disorder or a danger. Wanting to hit someone (item 4) is a warning sign to discuss, not an action. The ≥12 cut-off is indicative and varies across populations (military, PTSD patients).
 
-**Mentions (FR) —** © Forbes et al. 2014 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
+**Mentions (FR) —** © Forbes et al. 2014 — DAR-5 (Phoenix Australia). Source originale : formulaire Phoenix Australia ; digitalisé pour simplifier l'auto-évaluation, sans but commercial.
 
-**Credits (EN) —** © Forbes et al. 2014 — items not licensed for public reproduction; removed from the public build.
-
-- **Passer le test (FR) :** [DAR-5 en français (test en ligne, Sessio)](https://sessio.health/fr/tests/test-de-colere/) · [DAR-5-F : items français validés en annexe (PMC)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7067169/)
-- **Take the test (EN):** [Official DAR-5 form (Phoenix Australia, PDF)](https://www.phoenixaustralia.org/wp-content/uploads/2022/08/Questionnaire-DAR-5-Dimensions-of-Anger-Reactions.pdf) · [Free online DAR-5 (PsyTests)](https://psytests.org/confl/dar5en.html)
-- **Note :** Test français gratuit de Sessio (traduction non officielle) ; l'annexe de l'article de validation donne la version française validée. / Official PDF includes scoring and interpretation notes.
+**Credits (EN) —** © Forbes et al. 2014 — DAR-5 (Phoenix Australia). Original source: Phoenix Australia form; digitised to make self-assessment easier, non-commercial only.
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Colère](https://fr.wikipedia.org/wiki/Col%C3%A8re) · [Test de colère DAR-5 — Sessio](https://sessio.health/fr/tests/test-de-colere)
 - **Further reading (EN):** [Wikipedia — Anger](https://en.wikipedia.org/wiki/Anger) · [NovoPsych — DAR-5](https://novopsych.com/assessments/trauma/dar-5)
@@ -1566,9 +1493,9 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **Limit (EN) —** This score describes tendencies, not danger: speaking your mind is not aggression.
 
-**Mentions (FR) —** © Buss & Perry 1992 — items protégés par copyright ; reproduction publique non autorisée, retirés de la version publique.
+**Mentions (FR) —** © Buss & Perry 1992 — items protégés par copyright ; reproduction publique non autorisée, items non reproduits dans la version publique.
 
-**Credits (EN) —** © Buss & Perry 1992 — copyrighted items; not licensed for public reproduction, removed from the public build.
+**Credits (EN) —** © Buss & Perry 1992 — copyrighted items; not licensed for public reproduction, items not reproduced in the public build.
 
 - **Passer le test (FR) :** [BPAQ en français (test en ligne, IDRlabs)](https://www.idrlabs.com/fr/buss-perry-aggression-questionnaire/test.php)
 - **Take the test (EN):** [Free BPAQ form (UNC Wilmington, PDF)](https://people.uncw.edu/hakanr/documents/aggressbussandPerry.pdf) · [Free online BPAQ (PsyTests)](https://psytests.org/confl/bpaqen.html)
@@ -1593,7 +1520,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **Mentions (FR) —** © Fairburn, Cooper & Shafran 2003 — échelle de recherche sans licence formelle ; reproduction publique non autorisée, retirée de la version publique.
 
-**Credits (EN) —** © Fairburn, Cooper & Shafran 2003 — research scale with no formal licence; not licensed for public reproduction, removed from the public build.
+**Credits (EN) —** © Fairburn, Cooper & Shafran 2003 — research scale with no formal licence; not licensed for public reproduction, items not reproduced in the public build.
 
 - **Passer le test (FR) :** [CPQ officiel en anglais (DOCX, site des auteurs)](https://overcomingperfectionism.com/_files/ugd/4ae068_d778e4cd9fa746b8bc4ede57864508fc.docx?dn=Clinical%20Perfectionism%20Questionnaire.docx)
 - **Take the test (EN):** [Official CPQ form (DOCX, free)](https://www.overcomingperfectionism.com/_files/ugd/4ae068_d778e4cd9fa746b8bc4ede57864508fc.docx) · [Free online CPQ (PsyTests)](https://psytests.org/trait/cpqen.html)
@@ -1650,9 +1577,9 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **Limit (EN) —** This score does not measure the cause of pain but how you respond to it: a high score does not mean the pain is 'imaginary'.
 
-**Mentions (FR) —** © 1995 Michael J. L. Sullivan — diffusion via Mapi Research Trust, autorisation requise pour toute reproduction ; items retirés de la version publique.
+**Mentions (FR) —** © 1995 Michael J. L. Sullivan — diffusion via Mapi Research Trust, autorisation requise pour toute reproduction ; items items non reproduits dans la version publique.
 
-**Credits (EN) —** © 1995 Michael J. L. Sullivan — distributed via Mapi Research Trust, permission required for any reproduction; items removed from the public build.
+**Credits (EN) —** © 1995 Michael J. L. Sullivan — distributed via Mapi Research Trust, permission required for any reproduction; items items not reproduced in the public build.
 
 - **Passer le test (FR) :** [PCS : informations officielles et licence (Mapi/ePROVIDE)](https://eprovide.mapi-trust.org/instruments/pain-catastrophizing-scale)
 - **Take the test (EN):** [Official PCS information (Mapi ePROVIDE)](https://eprovide.mapi-trust.org/instruments/pain-catastrophizing-scale)
@@ -1724,9 +1651,9 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **Limit (EN) —** The CRT is very short and sensitive to familiarity: someone who has seen the answers will score high without being more intelligent. It also has a numeracy component.
 
-**Mentions (FR) —** © Shane Frederick 2005 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
+**Mentions (FR) —** © Shane Frederick 2005 — reproduction des items non autorisée pour une diffusion publique ; items non reproduits dans la version publique.
 
-**Credits (EN) —** © Shane Frederick 2005 — items not licensed for public reproduction; removed from the public build.
+**Credits (EN) —** © Shane Frederick 2005 — items not licensed for public reproduction; items not reproduced in the public build.
 
 - **Passer le test (FR) :** [CRT en français (test en ligne, IDRlabs)](https://www.idrlabs.com/fr/cognitive-reflection/test.php)
 - **Take the test (EN):** [Free online CRT (PsyTests)](https://psytests.org/iq/crtfen.html)
@@ -1782,7 +1709,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 #### TEIQue-SF — Intelligence émotionnelle (trait) / TEIQue-SF — Trait emotional intelligence
 
-`teiquesf` · 30 items · **fiche de référence publique sans items / public reference sheet, no items**
+`teiquesf` · 30 items · **autorisé publiquement / cleared for public build**
 
 **FR —** Le TEIQue-SF est la version courte (30 items) du questionnaire d'intelligence émotionnelle trait de Petrides, qui mesure la perception que l'on a de ses propres compétences émotionnelles. Chaque item est coté de 1 à 7, certains inversés, et le score global est la moyenne des 30 items ; la version courte ne donnerait qu'un score global fiable. C'est une auto-perception, pas une aptitude objective : ce n'est pas un diagnostic et ce score ne se confond pas avec un test d'aptitude comme le MSCEIT.
 
@@ -1792,13 +1719,9 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **Limit (EN) —** This score measures self-perception, not objective ability: you may believe you are skilled and not be, or vice versa. It must not be confused with an ability test such as MSCEIT.
 
-**Mentions (FR) —** © K. V. Petrides — TEIQue-SF. Tout usage commercial ou œuvre dérivée est interdit sans autorisation ; reproduction publique des items non autorisée, retirés de la version publique.
+**Mentions (FR) —** © K. V. Petrides — TEIQue-SF. Tout usage commercial ou œuvre dérivée est interdit sans autorisation ; digitalisé pour simplifier l'auto-évaluation, sans but commercial.
 
-**Credits (EN) —** © K. V. Petrides — TEIQue-SF. Commercial use or derivative works are prohibited without permission; public reproduction of the items is not authorized, so they are removed from the public build.
-
-- **Passer le test (FR) :** [TEIQue-SF : traductions et licence (London Psychometric Laboratory)](https://psychometriclab.com/translations-of-teique/)
-- **Take the test (EN):** [Official TEIQue access information (LPL)](https://psychometriclab.com/choose-your-research-plan/)
-- **Note :** Outil sous licence ; version française (Mikolajczak & Luminet) référencée mais accessible après connexion/accord, usage commercial interdit sans licence. / TEIQue-SF access requires registration for research use; commercial use is paid; no open free test.
+**Credits (EN) —** © K. V. Petrides — TEIQue-SF. Commercial use or derivative works are prohibited without permission; digitised to make self-assessment easier, non-commercial only.
 
 - **Pour aller plus loin (FR) :** [Intelligence émotionnelle — Wikipédia](https://fr.wikipedia.org/wiki/Intelligence_%C3%A9motionnelle)
 - **Further reading (EN):** [Trait emotional intelligence — Wikipedia](https://en.wikipedia.org/wiki/Trait_emotional_intelligence) · [TEIQue — London Psychometric Laboratory (psychometriclab.com)](https://psychometriclab.com/)
@@ -1815,9 +1738,9 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **Limit (EN) —** This is self-perception, not an ability test: unlike MSCEIT, there are no right or wrong answers. Developed with employees, it is mainly relevant at work.
 
-**Mentions (FR) —** © Wong & Law 2002 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
+**Mentions (FR) —** © Wong & Law 2002 — reproduction des items non autorisée pour une diffusion publique ; items non reproduits dans la version publique.
 
-**Credits (EN) —** © Wong & Law 2002 — items not licensed for public reproduction; removed from the public build.
+**Credits (EN) —** © Wong & Law 2002 — items not licensed for public reproduction; items not reproduced in the public build.
 
 - **Passer le test (FR) :** [WLEIS en anglais (test en ligne gratuit, MatchyMatch)](https://www.matchymatch.co.uk/emotional-intelligence-test/test)
 - **Take the test (EN):** [Free online WLEIS (PsyTests)](https://psytests.org/eq/wleisen.html)

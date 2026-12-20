@@ -59,7 +59,7 @@ push(
   'Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le build public (GitHub Pages), ils restent référencés en fiches de référence (description, résumé, mentions, liens officiels) mais **aucun item n\'est reproduit**. Le questionnaire interactif complet est disponible en local avec `bun dev` (et `VITE_SHOW_RESTRICTED_TESTS=true`). / These tests reproduce copyrighted or permission-only items. In the public build (GitHub Pages) they remain listed as reference sheets (description, summary, credits, official links) with **no items reproduced**. The full interactive questionnaire is available locally with `bun dev` (and `VITE_SHOW_RESTRICTED_TESTS=true`).',
   '',
   ...tests
-    .filter((t) => t.restricted)
+    .filter((t) => t.restricted && !t.publicAllowed)
     .map((t) => {
       const o = officialLinks[t.id]
       const linkText = (lang: 'fr' | 'en') =>
@@ -72,7 +72,7 @@ push(
   '### Tests publics avec mention / Public tests with a credit notice',
   '',
   ...tests
-    .filter((t) => !t.restricted && t.credit)
+    .filter((t) => t.credit && (!t.restricted || t.publicAllowed))
     .map((t) => `- \`${t.id}\` — ${txt(t.name, 'fr')} : ${txt(t.credit, 'fr')}`),
   '',
   '---',
@@ -110,7 +110,7 @@ for (const category of categories) {
     if (test.credit) {
       push(`**Mentions (FR) —** ${txt(test.credit, 'fr')}`, '', `**Credits (EN) —** ${txt(test.credit, 'en')}`, '')
     }
-    if (test.restricted) {
+    if (test.restricted && !test.publicAllowed) {
       const o = officialLinks[test.id]
       if (o) {
         push(

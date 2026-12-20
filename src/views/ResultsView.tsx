@@ -1,5 +1,15 @@
 import { useMemo, useState } from 'react'
-import { Download, Eye, Printer, Search, Trash2 } from 'lucide-react'
+import {
+  Check,
+  ChevronDown,
+  Download,
+  Eye,
+  Printer,
+  Search,
+  Share2,
+  Trash2,
+} from 'lucide-react'
+import { ShareDialog } from '@/components/ShareDialog'
 import {
   AlertDialog,
   AlertDialogAction,
@@ -37,14 +47,6 @@ import {
   SelectValue,
 } from '@/components/ui/select'
 import { Separator } from '@/components/ui/separator'
-import {
-  Table,
-  TableBody,
-  TableCell,
-  TableHead,
-  TableHeader,
-  TableRow,
-} from '@/components/ui/table'
 import { useApp } from '@/lib/app-context'
 import { categories, categoryName, itemText, optionsForLang, tests, testsById, txt } from '@/lib/data'
 import {
@@ -55,6 +57,8 @@ import {
   exportResultsCsv,
   exportResultsJson,
 } from '@/lib/export'
+import { groupHistory } from '@/lib/history'
+import type { ShareResult } from '@/lib/share-codec'
 import type { SavedResult } from '@/lib/types'
 
 export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }) {
@@ -66,6 +70,8 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
   const [detail, setDetail] = useState<SavedResult | null>(null)
   const [toDelete, setToDelete] = useState<SavedResult | null>(null)
   const [confirmDeleteAll, setConfirmDeleteAll] = useState(false)
+  const [selectedByTest, setSelectedByTest] = useState<Record<string, string>>({})
+  const [shareTargets, setShareTargets] = useState<ShareResult[] | null>(null)
 
   const profileName = (id: string) => profiles.find((p) => p.id === id)?.name ?? '?'
 
@@ -83,6 +89,8 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
       return hay.includes(q)
     })
   }, [results, profileFilter, categoryFilter, testFilter, search, lang, profiles])
+
+  const groups = useMemo(() => groupHistory(filtered), [filtered])
 
   const usedCategories = useMemo(() => {
     const used = new Set(results.map((r) => testsById.get(r.testId)?.cat).filter(Boolean))
@@ -105,6 +113,16 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
   const fmtDate = (d: string) =>
     new Date(d).toLocaleString(lang === 'fr' ? 'fr-FR' : 'en-GB', { dateStyle: 'short', timeStyle: 'short' })
 
+  const selectedFor = (group: { testId: string; attempts: SavedResult[] }) => {
+    const wanted = selectedByTest[group.testId]
+    return group.attempts.find((a) => a.id === wanted) ?? group.attempts[0]
+  }
+
+  const selectedResults: ShareResult[] = groups.map((g) => {
+    const r = selectedFor(g)
+    return { testId: r.testId, score: r.score, date: r.date }
+  })
+
   return (
     <div className="mx-auto w-full max-w-6xl px-4 py-8">
       <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
@@ -112,7 +130,14 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
           <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">{t('results.title')}</h1>
           <p className="mt-1 text-sm text-muted-foreground">{t('results.subtitle')}</p>
         </div>
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
+          <Button
+            variant="outline"
+            disabled={!filtered.length}
+            onClick={() => setShareTargets(selectedResults)}
+          >
+            <Share2 className="size-4" /> {t('results.share')}
+          </Button>
           <Button variant="outline" onClick={() => window.print()}>
             <Printer className="size-4" /> {t('results.exportPrint')}
           </Button>
@@ -196,6 +221,7 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
 
       <div className="mb-3 flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
         <b className="text-foreground">{filtered.length}</b> {t('results.count')}
+        <span className="text-xs">· {groups.length} {t('results.tests')}</span>
         {hasFilters && (
           <Button variant="ghost" size="sm" onClick={reset} className="h-7 text-xs">
             {t('common.clear')}
@@ -219,60 +245,145 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
           <p className="mt-1 text-sm text-muted-foreground">{t('results.emptyHint')}</p>
         </div>
       ) : (
-        <Card className="overflow-hidden py-0">
-          <div className="overflow-x-auto">
-            <Table>
-              <TableHeader>
-                <TableRow>
-                  <TableHead>{t('results.date')}</TableHead>
-                  <TableHead>{t('results.profile')}</TableHead>
-                  <TableHead>{t('results.test')}</TableHead>
-                  <TableHead>{t('results.score')}</TableHead>
-                  <TableHead>{t('results.interpretation')}</TableHead>
-                  <TableHead className="text-right">{t('results.actions')}</TableHead>
-                </TableRow>
-              </TableHeader>
-              <TableBody>
-                {filtered.map((r) => {
-                  const test = testsById.get(r.testId)
-                  return (
-                    <TableRow key={r.id}>
-                      <TableCell className="whitespace-nowrap text-xs text-muted-foreground">{fmtDate(r.date)}</TableCell>
-                      <TableCell className="whitespace-nowrap">{profileName(r.profileId)}</TableCell>
-                      <TableCell className="min-w-40 font-medium">
-                        {test ? txt(test.name, lang) : r.testId}
-                        {test && <Badge variant="secondary" className="ml-2 hidden font-normal md:inline-flex">{categoryName(test.cat, lang)}</Badge>}
-                      </TableCell>
-                      <TableCell className="whitespace-nowrap font-mono text-xs">
-                        <b>{r.score}</b> / {r.max}
-                      </TableCell>
-                      <TableCell className="text-sm text-muted-foreground">
-                        {lang === 'fr' ? r.bandLabelFr : r.bandLabelEn}
-                      </TableCell>
-                      <TableCell className="text-right">
-                        <div className="flex justify-end gap-1">
-                          <Button variant="ghost" size="icon" className="size-7" onClick={() => setDetail(r)} aria-label={t('results.view')}>
-                            <Eye className="size-3.5" />
-                          </Button>
+        <div className="space-y-3">
+          {groups.map((group, groupIndex) => {
+            const test = testsById.get(group.testId)
+            const latest = group.attempts[0]
+            const selected = selectedFor(group)
+            const latestBand = lang === 'fr' ? latest.bandLabelFr : latest.bandLabelEn
+            return (
+              <details
+                key={group.testId}
+                open={groupIndex === 0}
+                className="group rounded-xl border bg-card shadow-sm"
+              >
+                <summary className="flex cursor-pointer list-none flex-wrap items-center gap-3 p-4 [&::-webkit-details-marker]:hidden">
+                  <ChevronDown className="size-4 shrink-0 text-muted-foreground transition-transform group-open:rotate-180" />
+                  <div className="min-w-0 flex-1">
+                    <div className="flex flex-wrap items-center gap-2">
+                      <span className="font-medium">{test ? txt(test.name, lang) : group.testId}</span>
+                      {test && (
+                        <Badge variant="secondary" className="font-normal">
+                          {categoryName(test.cat, lang)}
+                        </Badge>
+                      )}
+                      <Badge variant="outline" className="font-normal">
+                        {group.attempts.length} {t('results.attempts')}
+                      </Badge>
+                    </div>
+                    <div className="mt-1 flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
+                      <span>{t('history.latest')} : {fmtDate(latest.date)}</span>
+                      <span className="text-foreground">
+                        <b>{latest.score}</b> / {latest.max}
+                      </span>
+                      <span>{latestBand}</span>
+                    </div>
+                  </div>
+                  <Button
+                    variant="outline"
+                    size="sm"
+                    onClick={(e) => {
+                      e.preventDefault()
+                      setShareTargets([{ testId: selected.testId, score: selected.score, date: selected.date }])
+                    }}
+                  >
+                    <Share2 className="size-3.5" /> {t('share.shareLatest')}
+                  </Button>
+                </summary>
+
+                <Separator />
+                <div className="space-y-2 p-4">
+                  <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-muted-foreground">
+                    <span>{t('history.hint')}</span>
+                    <span>{t('history.selectHint')}</span>
+                  </div>
+                  {group.attempts.map((attempt, index) => {
+                    const isSelected = selected.id === attempt.id
+                    return (
+                      <div
+                        key={attempt.id}
+                        className={`rounded-lg border p-3 transition-colors ${
+                          isSelected ? 'border-primary/50 bg-primary/5' : 'bg-background'
+                        }`}
+                      >
+                        <div className="flex flex-wrap items-center gap-2">
                           <Button
-                            variant="ghost"
-                            size="icon"
-                            className="size-7 text-destructive hover:text-destructive"
-                            onClick={() => setToDelete(r)}
-                            aria-label={t('results.delete')}
+                            variant={isSelected ? 'default' : 'outline'}
+                            size="sm"
+                            className="h-7 gap-1 px-2 text-xs"
+                            onClick={() =>
+                              setSelectedByTest((prev) => ({ ...prev, [group.testId]: attempt.id }))
+                            }
+                            aria-label={t('history.selectForShare')}
                           >
-                            <Trash2 className="size-3.5" />
+                            {isSelected && <Check className="size-3.5" />}
+                            {isSelected ? t('history.selected') : t('history.select')}
                           </Button>
+                          <Badge variant="outline" className="font-mono text-xs">
+                            <b>{attempt.score}</b> / {attempt.max}
+                          </Badge>
+                          <span className="text-sm text-muted-foreground">
+                            {lang === 'fr' ? attempt.bandLabelFr : attempt.bandLabelEn}
+                          </span>
+                          {index === 0 && (
+                            <Badge variant="secondary" className="font-normal">
+                              {t('history.latest')}
+                            </Badge>
+                          )}
+                          <span className="ml-auto font-mono text-xs text-muted-foreground">
+                            {fmtDate(attempt.date)}
+                          </span>
                         </div>
-                      </TableCell>
-                    </TableRow>
-                  )
-                })}
-              </TableBody>
-            </Table>
-          </div>
-        </Card>
+                        <div className="mt-2 flex flex-wrap items-center gap-2 text-xs text-muted-foreground">
+                          <span>{profileName(attempt.profileId)}</span>
+                          <div className="ml-auto flex gap-1">
+                            <Button
+                              variant="ghost"
+                              size="sm"
+                              className="h-7 px-2 text-xs"
+                              onClick={() => setDetail(attempt)}
+                            >
+                              <Eye className="size-3.5" /> {t('results.view')}
+                            </Button>
+                            <Button
+                              variant="ghost"
+                              size="sm"
+                              className="h-7 px-2 text-xs"
+                              onClick={() =>
+                                setShareTargets([
+                                  { testId: attempt.testId, score: attempt.score, date: attempt.date },
+                                ])
+                              }
+                            >
+                              <Share2 className="size-3.5" /> {t('share.shareResult')}
+                            </Button>
+                            <Button
+                              variant="ghost"
+                              size="sm"
+                              className="h-7 px-2 text-xs text-destructive hover:text-destructive"
+                              onClick={() => setToDelete(attempt)}
+                            >
+                              <Trash2 className="size-3.5" /> {t('results.delete')}
+                            </Button>
+                          </div>
+                        </div>
+                      </div>
+                    )
+                  })}
+                </div>
+              </details>
+            )
+          })}
+        </div>
       )}
+
+      <ShareDialog
+        open={!!shareTargets}
+        onOpenChange={(open) => {
+          if (!open) setShareTargets(null)
+        }}
+        results={shareTargets ?? []}
+      />
 
       <Dialog open={!!detail} onOpenChange={(o) => !o && setDetail(null)}>
         <DialogContent className="max-h-[85vh] overflow-y-auto sm:max-w-2xl">
@@ -287,6 +398,9 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
               </DialogHeader>
               <Separator />
               <div className="space-y-3">
+                {detail.answers.length === 0 && (
+                  <p className="text-sm text-muted-foreground">{t('results.noAnswers')}</p>
+                )}
                 {detail.answers.map((choice, i) => {
                   const test = testsById.get(detail.testId)
                   if (!test) return null

@@ -31,9 +31,9 @@ bun run preview    # sert le build
 | `bun run dev` | Serveur Vite avec rechargement |
 | `bun run build` | `tsc -b` puis `vite build` → `dist/` |
 | `bun run preview` | Sert `dist/` localement |
-| `bun run check` | Valide le catalogue (ids, catégories, appariement options/clé de score, bandes, liens, scoring) et vérifie que chaque test a un résumé FR/EN et des liens dans les deux langues |
+| `bun run check` | Valide le catalogue (ids, catégories, options/clé de score, bandes, liens, scoring, résumés/liens FR/EN, `credit`, liens officiels des fiches de référence) puis lance les tests du codec de partage et de la sauvegarde |
 | `bun run docs` | Régénère `docs/test-summaries.md` depuis les données |
-| `bun run smoke` | Test de bout en bout Playwright : teste un questionnaire, enregistre, vérifie les résultats, crée un profil, exporte (nécessite `bun run build` avant et Chrome) |
+| `bun run smoke` | Test de bout en bout Playwright : questionnaire, 2 tentatives + historique, résultats groupés, partage par URL, fiche de référence NSS, sauvegarde complète (nécessite `bun run build` avant et Chrome) |
 | `bun run lint` | oxlint |
 
 `CHROME_PATH` permet d'indiquer un autre exécutable Chrome que `/usr/bin/google-chrome`.
@@ -58,15 +58,23 @@ src/
     storage.ts          localStorage (profils, résultats, langue)
     app-context.tsx     État global React (profils, résultats, langue)
     export.ts           Exports JSON/CSV (catalogue, résultats, questions+réponses)
+    share-codec.ts      Codec binaire réversible des résultats pour URL (v2)
+    share-url.ts        Construction / lecture des liens `#/r/...`
+    history.ts          Regroupement et tri des tentatives (dernier par test)
+    backup.ts           Sauvegarde profils + résultats, validation et fusion/conflits
     strings.ts          Textes de l'interface (fr/en)
   components/
     AppHeader.tsx       Navigation, sélecteur de profil, langue
     TestCard.tsx        Carte d'un test sur l'accueil
     ProfileDialog.tsx   Création / renommage d'un profil
+    ShareDialog.tsx     Modale de partage (nom et dates optionnels, lien)
+    ImportBackupDialog.tsx  Conflits de profils à l'import d'une sauvegarde
     ui/                 Composants shadcn/ui
-  views/                Home, Test, Results, Profiles, About
+  views/                Home, Test, Results, Profiles, About, SharedResult
 scripts/
   validate-catalog.ts   `bun run check`
+  test-share-codec.ts   tests round-trip du codec de partage
+  test-backup.ts        tests de la sauvegarde et des conflits
   build-summaries-doc.ts `bun run docs`
   smoke.ts              `bun run smoke`
 docs/
@@ -95,8 +103,9 @@ français et en anglais : 0 écart).
   max: number,                      // valeur affichée à côté du score
   bands?: [{ u, labelFr?, labelEn?, tFr, tEn }],
   desc / what / limit: { fr, en } | "string",
+  restricted?: true,                // copyrighté : fiche de référence publique + interactif local
+  publicAllowed?: true,             // autorisé publiquement (après accord écrit) : interactif dans le build public
   credit?: { fr, en },              // mention de droits / attribution (affichée)
-  restricted?: true,                // copyrighté : local seulement, exclu du build public
   links: [["Libellé", "https://…"]]
 }
 ```
@@ -143,22 +152,32 @@ Les tests dont les items ne peuvent pas être diffusés publiquement (copyright,
 autorisation requise, usage recherche/clinique seulement) portent
 `restricted: true` : **22 tests** aujourd'hui, dont le NSS complet (30 items),
 l'AQ-10/AQ-50, l'EQ-10/EQ-40, le TEIQue-SF, le BPAQ, le PCS, le TAI, le SIR, etc.
+Chaque fiche affiche aussi un bloc **« Digitalisation »** : les tests ne nous
+appartiennent pas, ils sont digitalisés uniquement pour simplifier
+l'auto-évaluation, sans but commercial, avec la source originale.
 
-Dans le build public, ces tests restent **référencés** : ils apparaissent comme
+Dans le build public, les tests sans autorisation restent **référencés** comme
 **fiches de référence** (description, résumé, limites, mentions de droits,
 liens vers les formulaires officiels), **sans aucun item reproduit**. Un bloc
 **« Passer le test (officiel ou gratuit) »** propose dans chaque langue un lien
 officiel gratuit (test en ligne ou PDF) ; quand le test est payant ou sous
 licence, il pointe vers la page d'information officielle et le signale (badge
 « Payant / sous licence »). Les liens sont dans
-`src/data/official-links.json`. En local, `bun dev` affiche le questionnaire
-interactif complet.
+`src/data/official-links.json`.
 
 Trois tests initialement restreints ont été vérifiés comme réutilisables
 publiquement avec attribution et sont donc redevenus interactifs :
 **SAS-SV** (Kwon et al. 2013, PLOS ONE, CC BY 4.0), **Échelle d'indécision**
 (Bratko & Cetina 2021, CC BY-NC-SA 4.0) et **FTND** (reproduction autorisée sans
 permission avec citation, selon le NIDA CTN Library).
+
+Onze autres tests « presque » autorisés ont été gardés interactifs en public
+avec mention et sans but commercial (`publicAllowed: true`) : `aq10`, `aq50`,
+`eq10`, `eq40`, `dar5`, `igds9sf`, `bsq8`, `eds21`, `mlq`, `zbi12`, `teiquesf`.
+
+**Restent en fiche de référence publique (11, interactifs en local)** :
+`nss`, `cfq11`, `cpq`, `pdsssr`, `shai`, `crt`, `wleis`, `bpaq`, `pcs`, `sir`,
+`tai`. En local, `bun dev` affiche le questionnaire interactif complet pour tous.
 
 ### Activer un test restreint après autorisation / Activating a restricted test after permission
 
@@ -179,12 +198,12 @@ Le feature flag `VITE_SHOW_RESTRICTED_TESTS` reste le réglage global :
 | `VITE_SHOW_RESTRICTED_TESTS=true bun run build` | questionnaire complet dans un build de test local |
 
 Le plugin Vite (`vite.config.ts`) réécrit `tests.json` au chargement : en
-production, les items des tests restreints sont remplacés par des tableaux vides
-et ne sont donc pas dans le JavaScript de `dist/`. `bun run check`,
-`bun run docs` et le test de fumée travaillent sur le catalogue complet ; le
-test de fumée vérifie que le build public contient **90 fiches** (58 tests
-interactifs, 10 fiches d'information et 22 fiches de référence) et que le NSS
-30 items ne reproduit aucun item.
+production, les items des tests restreints sans `publicAllowed` sont remplacés
+par des tableaux vides et ne sont donc pas dans le JavaScript de `dist/`.
+`bun run check`, `bun run docs` et le test de fumée travaillent sur le catalogue
+complet ; le test de fumée vérifie que le build public contient **90 fiches**
+(69 tests interactifs, 10 fiches d'information et 11 fiches de référence) et que
+le NSS 30 items ne reproduit aucun item.
 
 ## Profils et stockage
 
@@ -213,6 +232,54 @@ Depuis l'onglet **Résultats** (filtres appliqués) :
 Le JSON des résultats peut être réimporté dans **À propos → Importer des résultats**,
 y compris sur une autre machine.
 
+### Sauvegarde complète (profils + résultats)
+
+Dans **Profils → Sauvegarde complète** :
+
+- **Exporter profils + résultats** télécharge un seul fichier JSON
+  (`auto-test-psy-sauvegarde-AAAA-MM-JJ.json`) avec `format: auto-test-psy-backup`,
+  `version: 1`, tous les profils et tous les résultats (historique compris).
+- **Importer une sauvegarde** lit ce fichier et affiche les conflits de noms /
+  d'identifiants profil par profil : **fusionner dans un profil existant**,
+  **créer un nouveau profil** (nom suffixé `(2)`, `(3)`… en cas de collision) ou
+  **ignorer**. Les résultats sont dédoublonnés (id, ou même profil + test +
+  score + date) et rattachés au bon profil.
+- Le format et les fonctions de fusion sont dans `src/lib/backup.ts`, testés par
+  `scripts/test-backup.ts`.
+
+## Partage par URL, sans serveur
+
+Chaque résultat peut être partagé par un lien qui contient le résultat encodé
+dans le fragment `#` (jamais envoyé à GitHub Pages) :
+
+```
+https://<user>.github.io/auto-test-psy/#/r/<test-id>/<code>?name=Sophie%20Martinez
+https://<user>.github.io/auto-test-psy/#/r/all/<code>?name=Sophie%20Martinez
+```
+
+- **Bouton Partager** : sur la carte de résultat d'un test, sur chaque tentative
+  de l'historique, sur chaque résultat dans **Résultats**, et en tête de
+  **Résultats** pour la sélection globale (par défaut le dernier résultat de
+  chaque test ; on peut choisir une tentative plus ancienne par test).
+- **Modale** : nom affiché optionnel (vide = anonyme), case « Inclure les
+  dates » (cochée par défaut ; le timestamp Unix est stocké en secondes), URL
+  générée en direct avec compteur de caractères et bouton copier.
+- **Page de décodage** : `#/r/...` affiche une page lecture seule (nom ou
+  « Résultat anonyme », date, score, bande, interprétation, résumé), avec
+  impression/PDF et import dans les résultats locaux. Un code invalide affiche
+  un message propre. Mention : résultat déclaré, non certifié.
+- **Codec binaire v2** (`src/lib/share-codec.ts`) : version 2 bits, mode 2 bits
+  (single / liste / bitmap / tous), date optionnelle, index de test 7 bits
+  (80 tests partageables), score sur `ceil(log2(max+1))` bits par test, date en
+  timestamp Unix 32 bits, base64url **sans checksum** (encodage réversible, pas
+  une signature). Le mode global choisit automatiquement la liste ou le bitmap
+  le plus court. La table d'ordre des 80 tests est figée et vérifiée par
+  `scripts/test-share-codec.ts`.
+- **Historique** : chaque enregistrement crée une tentative conservée dans
+  `atp_results` (date ISO avec secondes). La fiche d'un test et l'onglet
+  **Résultats** (groupés par test, en accordéon) affichent le résultat le plus
+  récent en premier et permettent de dérouler/choisir les anciennes tentatives.
+
 ## Déploiement GitHub Pages
 
 `base: './'` est déjà configuré dans `vite.config.ts`, donc le build fonctionne
@@ -231,12 +298,13 @@ bun run build
 - **Publication directe** : `bunx gh-pages -d dist` (pousse le dossier construit
   sur la branche `gh-pages`), puis choisir cette branche dans Settings → Pages.
 
-> **Droits et diffusion publique** : les 22 tests `restricted` (items sous
-> copyright ou soumis à autorisation, dont le NSS complet 30 items) sont
-> automatiquement transformés en fiches de référence dans le build de
-> production : aucun item n'est dans `dist/`. Les 90 tests restent donc
-> consultables publiquement (58 interactifs, 10 fiches d'information, 22 fiches
-> de référence), chacun avec sa mention `credit`. Les fiches sans items qui citent des instruments protégés (BPI,
+> **Droits et diffusion publique** : 11 tests `restricted` sans autorisation
+> (`nss`, `cfq11`, `cpq`, `pdsssr`, `shai`, `crt`, `wleis`, `bpaq`, `pcs`, `sir`,
+> `tai`) sont automatiquement transformés en fiches de référence dans le build
+> de production : aucun item n'est dans `dist/`. Les 69 autres tests avec items
+> sont interactifs (dont les 11 passés à `publicAllowed: true` avec mention),
+> les 10 fiches sans items restent des fiches d'information. Les 90 tests restent
+> donc consultables publiquement, chacun avec sa mention `credit`. Les fiches sans items qui citent des instruments protégés (BPI,
 > PANAS, PG-13, CDS, MISS…) ne reproduisent aucun item ; leur texte de limite
 > mentionne les conditions d'utilisation. Le détail est dans
 > `docs/test-summaries.md`.
@@ -258,7 +326,6 @@ JSON puis réimportez-les depuis **À propos → Importer des résultats**.
 
 - Page d'origine conservée : `/home/hades/auto-test.html`.
 - Les questionnaires citent leurs auteurs et des sources ; 45 tests portent une
-  mention `credit` (dont 22 `restricted`, référencés sans items dans le build
-  public) et les autres sont libres ou du domaine public (voir chaque fiche dans
-  l'application).
+  mention `credit` et les autres sont libres ou du domaine public (voir chaque
+  fiche dans l'application).
 - Aucune donnée n'est transmise : les profils et résultats restent sur la machine.

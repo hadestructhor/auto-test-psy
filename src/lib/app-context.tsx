@@ -29,6 +29,7 @@ interface AppContextValue {
   deleteResult: (id: string) => void
   deleteResults: (ids: string[]) => void
   importResults: (rows: SavedResult[]) => number
+  applyBackup: (data: { profiles: Profile[]; results: SavedResult[] }) => void
 }
 
 const AppContext = createContext<AppContextValue | null>(null)
@@ -115,6 +116,13 @@ export function AppProvider({ children }: { children: ReactNode }) {
         }))
         setResults((prev) => [...imported, ...prev])
         return imported.length
+      },
+      applyBackup: (data) => {
+        setProfiles(data.profiles)
+        setResults(data.results)
+        setActiveProfileId((current) =>
+          current && data.profiles.some((p) => p.id === current) ? current : (data.profiles[0]?.id ?? null),
+        )
       },
     }
   }, [lang, profiles, activeProfileId, results])

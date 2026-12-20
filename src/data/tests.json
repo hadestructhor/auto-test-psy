@@ -1190,9 +1190,10 @@
     ],
     "restricted": true,
     "credit": {
-      "fr": "© Autism Research Centre, Université de Cambridge — AQ-10 (Baron-Cohen et al., 2012). Usage libre pour la recherche non commerciale avec attribution ; reproduction publique non autorisée, retiré de la version publique.",
-      "en": "© Autism Research Centre, University of Cambridge — AQ-10 (Baron-Cohen et al., 2012). Free for non-commercial research with attribution; not licensed for public reproduction, removed from the public build."
-    }
+      "fr": "© Autism Research Centre, Université de Cambridge — AQ-10 (Baron-Cohen et al., 2012). Source originale : ARC Cambridge ; digitalisé pour simplifier l'auto-évaluation, sans but commercial.",
+      "en": "© Autism Research Centre, University of Cambridge — AQ-10 (Baron-Cohen et al., 2012). Original source: ARC Cambridge; digitised to make self-assessment easier, non-commercial only."
+    },
+    "publicAllowed": true
   },
   {
     "id": "aq50",
@@ -2072,9 +2073,10 @@
     ],
     "restricted": true,
     "credit": {
-      "fr": "© Autism Research Centre, Université de Cambridge — AQ-50 (Baron-Cohen et al., 2001). Usage libre pour la recherche non commerciale avec attribution ; reproduction publique non autorisée, retiré de la version publique.",
-      "en": "© Autism Research Centre, University of Cambridge — AQ-50 (Baron-Cohen et al., 2001). Free for non-commercial research with attribution; not licensed for public reproduction, removed from the public build."
-    }
+      "fr": "© Autism Research Centre, Université de Cambridge — AQ-50 (Baron-Cohen et al., 2001). Source originale : ARC Cambridge ; digitalisé pour simplifier l'auto-évaluation, sans but commercial.",
+      "en": "© Autism Research Centre, University of Cambridge — AQ-50 (Baron-Cohen et al., 2001). Original source: ARC Cambridge; digitised to make self-assessment easier, non-commercial only."
+    },
+    "publicAllowed": true
   },
   {
     "id": "raads-r",
@@ -4882,8 +4884,8 @@
     ],
     "restricted": true,
     "credit": {
-      "fr": "© Craig Malkin — Narcissism Spectrum Scale (Rethinking Narcissism, Harper, 2015). Les items complets portent une mention de copyright APA ; reproduction publique non autorisée, retirés de la version publique.",
-      "en": "© Craig Malkin — Narcissism Spectrum Scale (Rethinking Narcissism, Harper, 2015). The full items carry an APA copyright notice; public reproduction is not authorized, so they are removed from the public build."
+      "fr": "© Craig Malkin — Narcissism Spectrum Scale (Rethinking Narcissism, Harper, 2015). Les items complets portent une mention de copyright APA ; reproduction publique non autorisée, items non reproduits dans la version publique.",
+      "en": "© Craig Malkin — Narcissism Spectrum Scale (Rethinking Narcissism, Harper, 2015). The full items carry an APA copyright notice; public reproduction is not authorized, so they are items not reproduced in the public build."
     }
   },
   {
@@ -16491,8 +16493,8 @@
     ],
     "restricted": true,
     "credit": {
-      "fr": "© Cella & Chalder 2010 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.",
-      "en": "© Cella & Chalder 2010 — items not licensed for public reproduction; removed from the public build."
+      "fr": "© Cella & Chalder 2010 — reproduction des items non autorisée pour une diffusion publique ; items non reproduits dans la version publique.",
+      "en": "© Cella & Chalder 2010 — items not licensed for public reproduction; items not reproduced in the public build."
     }
   },
   {
@@ -16693,7 +16695,7 @@
     "restricted": true,
     "credit": {
       "fr": "© Fairburn, Cooper & Shafran 2003 — échelle de recherche sans licence formelle ; reproduction publique non autorisée, retirée de la version publique.",
-      "en": "© Fairburn, Cooper & Shafran 2003 — research scale with no formal licence; not licensed for public reproduction, removed from the public build."
+      "en": "© Fairburn, Cooper & Shafran 2003 — research scale with no formal licence; not licensed for public reproduction, items not reproduced in the public build."
     }
   },
   {
@@ -16830,9 +16832,10 @@
     ],
     "restricted": true,
     "credit": {
-      "fr": "© Forbes et al. 2014 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.",
-      "en": "© Forbes et al. 2014 — items not licensed for public reproduction; removed from the public build."
-    }
+      "fr": "© Forbes et al. 2014 — DAR-5 (Phoenix Australia). Source originale : formulaire Phoenix Australia ; digitalisé pour simplifier l'auto-évaluation, sans but commercial.",
+      "en": "© Forbes et al. 2014 — DAR-5 (Phoenix Australia). Original source: Phoenix Australia form; digitised to make self-assessment easier, non-commercial only."
+    },
+    "publicAllowed": true
   },
   {
     "id": "ftnd",
@@ -17206,9 +17209,10 @@
     ],
     "restricted": true,
     "credit": {
-      "fr": "© Pontes & Griffiths 2017 — items diffusés gratuitement pour un usage non commercial ; reproduction publique non autorisée, retirés de la version publique.",
-      "en": "© Pontes & Griffiths 2017 — items distributed free for non-commercial use; not licensed for public reproduction, removed from the public build."
-    }
+      "fr": "© Pontes & Griffiths 2017 — IGDS9-SF. Diffusé gratuitement pour un usage non commercial ; digitalisé pour simplifier l'auto-évaluation, sans but commercial.",
+      "en": "© Pontes & Griffiths 2017 — IGDS9-SF. Distributed free for non-commercial use; digitised to make self-assessment easier, non-commercial only."
+    },
+    "publicAllowed": true
   },
   {
     "id": "pdsssr",
@@ -17469,7 +17473,7 @@
     "restricted": true,
     "credit": {
       "fr": "© M. Katherine Shear — reproduction autorisée aux cliniciens et chercheurs uniquement ; retirée de la version publique.",
-      "en": "© M. Katherine Shear — reproduction permitted for clinicians and researchers only; removed from the public build."
+      "en": "© M. Katherine Shear — reproduction permitted for clinicians and researchers only; items not reproduced in the public build."
     }
   },
   {
@@ -18121,8 +18125,8 @@
     ],
     "restricted": true,
     "credit": {
-      "fr": "© Salkovskis et al. 2002 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.",
-      "en": "© Salkovskis et al. 2002 — items not licensed for public reproduction; removed from the public build."
+      "fr": "© Salkovskis et al. 2002 — reproduction des items non autorisée pour une diffusion publique ; items non reproduits dans la version publique.",
+      "en": "© Salkovskis et al. 2002 — items not licensed for public reproduction; items not reproduced in the public build."
     }
   },
   {
@@ -18794,9 +18798,10 @@
     ],
     "restricted": true,
     "credit": {
-      "fr": "© Autism Research Centre, Université de Cambridge — EQ-10 (Baron-Cohen & Wheelwright, 2004). Usage libre pour la recherche non commerciale avec attribution ; reproduction publique non autorisée, retiré de la version publique.",
-      "en": "© Autism Research Centre, University of Cambridge — EQ-10 (Baron-Cohen & Wheelwright, 2004). Free for non-commercial research with attribution; not licensed for public reproduction, removed from the public build."
-    }
+      "fr": "© Autism Research Centre, Université de Cambridge — EQ-10 (Baron-Cohen & Wheelwright, 2004). Source originale : ARC Cambridge ; digitalisé pour simplifier l'auto-évaluation, sans but commercial.",
+      "en": "© Autism Research Centre, University of Cambridge — EQ-10 (Baron-Cohen & Wheelwright, 2004). Original source: ARC Cambridge; digitised to make self-assessment easier, non-commercial only."
+    },
+    "publicAllowed": true
   },
   {
     "id": "mlq",
@@ -19011,9 +19016,10 @@
     ],
     "restricted": true,
     "credit": {
-      "fr": "© University of Minnesota — MLQ. Usage gratuit en recherche et en clinique non commerciale après contact de l'auteur ; pas d'usage commercial. Reproduction publique non couverte, retirée de la version publique.",
-      "en": "© University of Minnesota — MLQ. Free for research and non-commercial clinical use after contacting the author; no commercial use. Public reproduction is not covered, so it is removed from the public build."
-    }
+      "fr": "© University of Minnesota — MLQ (Steger et al., 2006). Usage gratuit en recherche et clinique non commerciale ; digitalisé pour l'auto-évaluation, sans but commercial.",
+      "en": "© University of Minnesota — MLQ (Steger et al., 2006). Free for research and non-commercial clinical use; digitised for self-assessment, non-commercial only."
+    },
+    "publicAllowed": true
   },
   {
     "id": "panas",
@@ -19466,8 +19472,8 @@
     ],
     "restricted": true,
     "credit": {
-      "fr": "© Shane Frederick 2005 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.",
-      "en": "© Shane Frederick 2005 — items not licensed for public reproduction; removed from the public build."
+      "fr": "© Shane Frederick 2005 — reproduction des items non autorisée pour une diffusion publique ; items non reproduits dans la version publique.",
+      "en": "© Shane Frederick 2005 — items not licensed for public reproduction; items not reproduced in the public build."
     }
   },
   {
@@ -19947,9 +19953,10 @@
     ],
     "restricted": true,
     "credit": {
-      "fr": "© Baron-Cohen & Wheelwright 2004 / Autism Research Centre, Université de Cambridge — EQ-40. Usage libre pour la recherche non commerciale avec attribution ; reproduction publique non autorisée, retiré de la version publique.",
-      "en": "© Baron-Cohen & Wheelwright 2004 / Autism Research Centre, University of Cambridge — EQ-40. Free for non-commercial research with attribution; not licensed for public reproduction, removed from the public build."
-    }
+      "fr": "© Baron-Cohen & Wheelwright 2004 / Autism Research Centre, Université de Cambridge — EQ-40. Source originale : ARC Cambridge ; digitalisé pour simplifier l'auto-évaluation, sans but commercial.",
+      "en": "© Baron-Cohen & Wheelwright 2004 / Autism Research Centre, University of Cambridge — EQ-40. Original source: ARC Cambridge; digitised to make self-assessment easier, non-commercial only."
+    },
+    "publicAllowed": true
   },
   {
     "id": "eqi2",
@@ -20527,9 +20534,10 @@
     ],
     "restricted": true,
     "credit": {
-      "fr": "© K. V. Petrides — TEIQue-SF. Tout usage commercial ou œuvre dérivée est interdit sans autorisation ; reproduction publique des items non autorisée, retirés de la version publique.",
-      "en": "© K. V. Petrides — TEIQue-SF. Commercial use or derivative works are prohibited without permission; public reproduction of the items is not authorized, so they are removed from the public build."
-    }
+      "fr": "© K. V. Petrides — TEIQue-SF. Tout usage commercial ou œuvre dérivée est interdit sans autorisation ; digitalisé pour simplifier l'auto-évaluation, sans but commercial.",
+      "en": "© K. V. Petrides — TEIQue-SF. Commercial use or derivative works are prohibited without permission; digitised to make self-assessment easier, non-commercial only."
+    },
+    "publicAllowed": true
   },
   {
     "id": "wleis",
@@ -20782,8 +20790,8 @@
     ],
     "restricted": true,
     "credit": {
-      "fr": "© Wong & Law 2002 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.",
-      "en": "© Wong & Law 2002 — items not licensed for public reproduction; removed from the public build."
+      "fr": "© Wong & Law 2002 — reproduction des items non autorisée pour une diffusion publique ; items non reproduits dans la version publique.",
+      "en": "© Wong & Law 2002 — items not licensed for public reproduction; items not reproduced in the public build."
     }
   },
   {
@@ -21180,8 +21188,8 @@
     ],
     "restricted": true,
     "credit": {
-      "fr": "© Buss & Perry 1992 — items protégés par copyright ; reproduction publique non autorisée, retirés de la version publique.",
-      "en": "© Buss & Perry 1992 — copyrighted items; not licensed for public reproduction, removed from the public build."
+      "fr": "© Buss & Perry 1992 — items protégés par copyright ; reproduction publique non autorisée, items non reproduits dans la version publique.",
+      "en": "© Buss & Perry 1992 — copyrighted items; not licensed for public reproduction, items not reproduced in the public build."
     }
   },
   {
@@ -21364,9 +21372,10 @@
     ],
     "restricted": true,
     "credit": {
-      "fr": "© Cooper, Taylor, Cooper & Fairburn 1987 — reproduction inchangée autorisée à but non lucratif, traduction soumise à autorisation écrite ; reproduction publique non autorisée, retirée de la version publique.",
-      "en": "© Cooper, Taylor, Cooper & Fairburn 1987 — unchanged reproduction allowed for non-profit use, translation requires written permission; not licensed for public reproduction, removed from the public build."
-    }
+      "fr": "© Cooper, Taylor, Cooper & Fairburn 1987 — BSQ-8C. Reproduction inchangée tolérée à but non lucratif ; traduction française réalisée pour l'auto-évaluation, sans but commercial.",
+      "en": "© Cooper, Taylor, Cooper & Fairburn 1987 — BSQ-8C. Unchanged reproduction allowed for non-profit use; French translation made for self-assessment, non-commercial only."
+    },
+    "publicAllowed": true
   },
   {
     "id": "cds",
@@ -22460,9 +22469,10 @@
     ],
     "restricted": true,
     "credit": {
-      "fr": "© 2002 Hausenblas & Symons Downs — EDS-21. Formulaire PhenX gratuit, autorisation à confirmer pour une reproduction publique ; retiré de la version publique par prudence.",
-      "en": "© 2002 Hausenblas & Symons Downs — EDS-21. Free PhenX form, but permission to confirm for public reproduction; removed from the public build as a precaution."
-    }
+      "fr": "© 2002 Hausenblas & Symons Downs — EDS-21. Formulaire PhenX gratuit ; digitalisé pour simplifier l'auto-évaluation, sans but commercial.",
+      "en": "© 2002 Hausenblas & Symons Downs — EDS-21. Free PhenX form; digitised to make self-assessment easier, non-commercial only."
+    },
+    "publicAllowed": true
   },
   {
     "id": "gq6",
@@ -24043,8 +24053,8 @@
     ],
     "restricted": true,
     "credit": {
-      "fr": "© 1995 Michael J. L. Sullivan — diffusion via Mapi Research Trust, autorisation requise pour toute reproduction ; items retirés de la version publique.",
-      "en": "© 1995 Michael J. L. Sullivan — distributed via Mapi Research Trust, permission required for any reproduction; items removed from the public build."
+      "fr": "© 1995 Michael J. L. Sullivan — diffusion via Mapi Research Trust, autorisation requise pour toute reproduction ; items items non reproduits dans la version publique.",
+      "en": "© 1995 Michael J. L. Sullivan — distributed via Mapi Research Trust, permission required for any reproduction; items items not reproduced in the public build."
     }
   },
   {
@@ -25265,8 +25275,8 @@
     ],
     "restricted": true,
     "credit": {
-      "fr": "© Frost, Steketee & Grisham 2004 — items protégés par copyright ; reproduction publique non autorisée, retirés de la version publique.",
-      "en": "© Frost, Steketee & Grisham 2004 — copyrighted items; not licensed for public reproduction, removed from the public build."
+      "fr": "© Frost, Steketee & Grisham 2004 — items protégés par copyright ; reproduction publique non autorisée, items non reproduits dans la version publique.",
+      "en": "© Frost, Steketee & Grisham 2004 — copyrighted items; not licensed for public reproduction, items not reproduced in the public build."
     }
   },
   {
@@ -25542,8 +25552,8 @@
     ],
     "restricted": true,
     "credit": {
-      "fr": "© 1980 Charles D. Spielberger — échelle diffusée par Mind Garden sous licence ; reproduction publique non autorisée, items retirés de la version publique.",
-      "en": "© 1980 Charles D. Spielberger — scale licensed via Mind Garden; not licensed for public reproduction, items removed from the public build."
+      "fr": "© 1980 Charles D. Spielberger — échelle diffusée par Mind Garden sous licence ; reproduction publique non autorisée, items items non reproduits dans la version publique.",
+      "en": "© 1980 Charles D. Spielberger — scale licensed via Mind Garden; not licensed for public reproduction, items items not reproduced in the public build."
     }
   },
   {
@@ -25753,8 +25763,9 @@
     ],
     "restricted": true,
     "credit": {
-      "fr": "© Steven H. Zarit et Judy M. Zarit — ZBI-12. Usage gratuit pour les cliniciens et la recherche non financée ; autres usages sur autorisation. Retiré de la version publique par prudence.",
-      "en": "© Steven H. Zarit and Judy M. Zarit — ZBI-12. Free for clinicians and non-funded research; other uses require permission. Removed from the public build as a precaution."
-    }
+      "fr": "© Steven H. Zarit et Judy M. Zarit — ZBI-12. Usage gratuit pour les cliniciens et la recherche non financée ; digitalisé pour l'auto-évaluation, sans but commercial.",
+      "en": "© Steven H. Zarit and Judy M. Zarit — ZBI-12. Free for clinicians and non-funded research; digitised for self-assessment, non-commercial only."
+    },
+    "publicAllowed": true
   }
 ]
