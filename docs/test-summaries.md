@@ -50,41 +50,60 @@
 
 ---
 
-## Mentions copyright et permissions / Copyright and permission notes
+## Mentions et droits / Credits and permissions
 
-Ces tests reproduisent des items dont la fiche signale une protection ou une condition d'usage.
-À vérifier avant toute diffusion publique du dépôt ou du site. / These tests reproduce items whose entry notes copyright or usage conditions. Review before any public release.
+### Tests réservés à l'usage local / Local-only tests
 
-- `nss` — NSS — Spectre narcissique (30 items) : Auto-évaluation éducative : elle ne peut pas diagnostiquer un trouble de la personnalité. Les items complets sont publiés en ligne par l'auteur et des sites tiers, avec une mention de copyright APA — à retirer avant toute diffusion publique du fichier.
-- `cfq11` — CFQ-11 — Échelle de fatigue de Chalder : La fatigue a de nombreuses causes : manque de sommeil, dépression, hypothyroïdie, anémie, infection, médicaments, SFC/EM. Un score élevé ne distingue pas ces causes et ne pose pas de diagnostic. © Cella & Chalder 2010 — items reproduits à des fins d'information ; retirez-les avant une publication publique.
-- `cpq` — CPQ-12 — Perfectionnisme clinique : Viser l'excellence n'est pas un trouble. Ce qui compte, c'est la souffrance, la perte de temps et l'évitement que cela entraîne. Le CPQ est une échelle de recherche publiée sans licence formelle : © Fairburn, Cooper & Shafran 2003 — items reproduits à des fins d'information ; retirez-les avant une publication publique.
-- `dar5` — DAR-5 — Colère et agressivité : Ce score mesure la colère ressentie, pas un trouble ni un danger. Une envie de frapper (item 4) est un signal d'alerte à discuter, pas un passage à l'acte. Le seuil ≥12 est indicatif et varie selon les populations (militaires, patients TSPT). © Forbes et al. — items reproduits à des fins d'information ; retirez-les avant une publication publique.
-- `ftnd` — FTND — Dépendance à la nicotine : Ce test ne s'applique pas si vous fumez occasionnellement ou avez déjà arrêté. Il mesure la dépendance, pas les maladies causées par le tabac, et ne prédit pas à lui seul votre capacité à arrêter. © Heatherton et al. 1991 — items reproduits à des fins d'information ; retirez-les avant une publication publique.
-- `igds9sf` — IGDS9-SF — Trouble du jeu vidéo : Un score élevé signale une possible perte de contrôle, pas un diagnostic. jouer beaucoup n'est pas jouer de façon problématique : ce sont les conséquences et l'incapacité à arrêter qui comptent. © Pontes & Griffiths — items diffusés gratuitement par l'auteur pour un usage non commercial ; retirez-les avant une publication publique.
-- `pdsssr` — PDSS-SR — Sévérité du trouble panique : Il n'existe pas de seuil de dépistage validé pour la version auto-administrée : les bandes ci-dessous sont indicatives. Un score élevé ne remplace pas un entretien, et une crise isolée n'est pas un trouble panique. © M. Katherine Shear — reproduction autorisée aux cliniciens et chercheurs ; retirez les items avant une publication publique.
-- `shai` — SHAI-18 — Anxiété de santé : Se faire du souci pour sa santé est normal ; ce score ne pose pas de diagnostic et ne vérifie pas si une maladie est réellement présente. Les seuils publiés varient beaucoup selon les populations (15, 18, 27, voire 38). © Salkovskis et al. 2002 — items reproduits à des fins d'information ; retirez-les avant une publication publique.
-- `bfi10` — BFI-10 — Les cinq grands traits de personnalité : Avec seulement 2 items par trait, ce test donne un aperçu, pas un profil fiable : la fidélité est plus faible que celle du BFI complet (44 items). Il n'existe pas de seuil clinique : un trait n'est ni bon ni mauvais en soi. © Rammstedt & John 2007 — items reproduits à des fins d'information.
-- `eq10` — EQ-10 — Quotient d'empathie (court) : Ce score reflète votre perception de vous-même, pas forcément ce que les autres perçoivent. Un score bas n'est pas un diagnostic d'autisme : le NICE recommande l'AQ-10 pour le repérage chez l'adulte. © Autism Research Centre, Université de Cambridge — items diffusés gratuitement pour la recherche ; retirez-les avant une publication publique.
-- `mlq` — MLQ — Sens de la vie : L'échelle mesure un sentiment subjectif, pas la valeur de votre vie. Une présence basse et une recherche élevée sont fréquentes en période de transition, de deuil ou de dépression. © Université du Minnesota — usage gratuit en recherche et en clinique non commerciale après contact de l'auteur ; pas d'usage commercial.
-- `sassv` — SAS-SV — Usage problématique du smartphone : Cette échelle mesure une dépendance ressentie, pas un temps d'écran : un usage intense peut être sans problème, et inversement. Les seuils ne s'appliquent pas directement aux adultes. © Kwon et al. 2013 — items reproduits à des fins d'information ; retirez-les avant une publication publique.
-- `crt` — CRT — Test de réflexion cognitive : Le CRT est très court et sensible à la familiarité : une personne qui a vu les réponses aura un score élevé sans être plus intelligente. Il contient aussi une part de numératie. © Shane Frederick 2005 — items très largement diffusés ; retirez-les avant une publication publique.
-- `eq40` — EQ-40 — Quotient d'empathie complet : Les auteurs déconseillent explicitement son usage pour dépister la population générale : 2 % au moins des personnes non autistes tombent dans ces plages. Un score bas n'est pas un diagnostic. © Baron-Cohen & Wheelwright 2004 / ARC — items diffusés gratuitement pour la recherche ; retirez-les avant une publication publique.
-- `teiquesf` — TEIQue-SF — Intelligence émotionnelle (trait) : Ce score mesure une auto-perception, pas une habileté objective : on peut se croire doué et ne pas l'être, ou l'inverse. Il ne faut pas le confondre avec un test d'aptitude comme le MSCEIT. © K. V. Petrides — tout usage commercial ou œuvre dérivée est interdit sans autorisation ; items reproduits à des fins d'information, à retirer avant publication publique.
-- `wleis` — WLEIS — Intelligence émotionnelle au travail : C'est une auto-perception, pas un test d'aptitude : contrairement au MSCEIT, il n'y a pas de bonne ou mauvaise réponse. Développé auprès de salariés, il est surtout pertinent en contexte professionnel. © Wong & Law 2002 — items reproduits à des fins d'information ; retirez-les avant une publication publique.
-- `bpaq` — BPAQ — Agressivité : Ce score décrit des tendances, pas un danger : dire ce qu'on pense n'est pas une agression. Les items sont protégés par copyright (© Buss & Perry 1992) et reproduits ici à des fins d'information, à retirer avant publication publique.
-- `bsq8` — BSQ-8C — Préoccupation de la silhouette : Une préoccupation pour la silhouette n'est pas un trouble du comportement alimentaire : le SCOFF, déjà présent, dépiste les TCA. © Cooper, Taylor, Cooper & Fairburn 1987 — reproduction inchangée autorisée à but non lucratif, mais toute traduction nécessite une autorisation écrite ; retirez ces items avant publication publique.
-- `csi4` — CSI-4 — Satisfaction de couple : Conçu pour une relation de couple actuelle. Une mauvaise période, un conflit ponctuel ou une séparation peuvent abaisser le score sans que la relation soit en danger durable. © Funk & Rogge 2007 — article source sous copyright APA, mais échelle non protégée selon les auteurs.
-- `ecrr` — ECR-R — Attachement dans les relations : L'auteur indique qu'il n'existe pas de façon « naturelle » de classer les gens en styles d'attachement : les quatre catégories (sécure, détaché, craintif, préoccupé) reposent sur des médianes d'échantillon. © Fraley, Waller & Brennan — échelle publiée pour un usage public non commercial.
-- `eds21` — EDS-21 — Dépendance à l'exercice : Faire beaucoup de sport n'est pas une dépendance : ce qui compte, c'est la perte de contrôle, la poursuite malgré la blessure et l'abandon des autres activités. © 2002 Hausenblas & Symons Downs — formulaire PhenX gratuit, mais autorisation à confirmer pour une reproduction publique.
-- `gq6` — GQ-6 — Gratitude : La gratitude n'est pas une obligation ni un remède : elle ne doit pas servir à minimiser une situation difficile ou une injustice. © McCullough, Emmons & Tsang 2002 — usage non commercial autorisé par l'auteur avec citation.
-- `hfs` — HFS — Pardon : Pardoner n'est pas excuser ni oublier, et cela ne doit jamais être exigé d'une personne blessée. Ce score décrit une tendance générale, pas un devoir moral. © Laura Y. Thompson & C. R. Snyder — usage non commercial autorisé selon le site officiel.
-- `hope` — Hope Scale — Espoir et projets : L'espoir ici est une stratégie cognitive face aux objectifs, pas une émotion positive permanente. Un score bas peut refléter une période difficile, une dépression ou un manque de soutien. © 1991 American Psychological Association — copies gratuites diffusées par l'Université de Pennsylvanie ; usage non commercial avec citation.
-- `indecision` — Échelle d'indécision : Hésiter peut être prudent selon les enjeux ; ce score mesure une tendance générale, pas un défaut. Items reproduits depuis une publication en accès ouvert (Bratko & Cetina, 2021, CC BY-NC-SA) ; retirez-les avant publication publique.
-- `pcs` — PCS — Catastrophisation de la douleur : Ce score ne mesure pas la cause de la douleur, mais la manière dont vous y répondez : un score élevé ne veut pas dire que la douleur est « imaginaire ». © 1995 Michael J. L. Sullivan — diffusion via Mapi Research Trust, autorisation requise pour toute reproduction ; items reproduits à des fins d'information, à retirer avant publication publique.
-- `scsc` — SCS — Auto-compassion : L'auto-compassion n'est ni l'estime de soi ni l'indulgence : elle consiste à être présent à sa souffrance sans se juger. Ce score décrit une habitude, pas un diagnostic. © Kristin Neff / Self-Compassion LLC — utilisation autorisée avec citation (Neff, 2003).
-- `sir` — SI-R — Thésaurisation / hoarding : Accumuler des objets n'est pas un trouble : ce qui compte, c'est l'encombrement des espaces de vie et la détresse. Les items sont protégés par copyright ; reproduits ici à des fins d'information, à retirer avant publication publique.
-- `tai` — TAI — Anxiété face aux examens : Une certaine nervosité avant un examen est normale et peut même être utile. Ce score ne mesure pas vos connaissances. © 1980 Charles D. Spielberger — échelle diffusée par Mind Garden sous licence ; items reproduits à des fins d'information, à retirer avant publication publique.
-- `zbi12` — ZBI-12 — Fardeau de l'aidant : Prendre soin d'un proche peut être épuisant sans être vécu comme un fardeau, et inversement. Ce score ne juge pas votre engagement. © Steven H. Zarit et Judy M. Zarit — usage gratuit pour les cliniciens et la recherche non financée ; autres usages sur autorisation.
+Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont disponibles avec `bun dev` (et `VITE_SHOW_RESTRICTED_TESTS=true`), mais exclus du build public pour GitHub Pages. / These tests reproduce copyrighted or permission-only items. They are available in `bun dev` (and `VITE_SHOW_RESTRICTED_TESTS=true`) but excluded from the public GitHub Pages build.
+
+- `aq10` — AQ-10 — Dépistage autisme : © Autism Research Centre, Université de Cambridge — AQ-10 (Baron-Cohen et al., 2012). Usage libre pour la recherche non commerciale avec attribution ; reproduction publique non autorisée, retiré de la version publique.
+- `aq50` — AQ-50 — Quotient du spectre autistique : © Autism Research Centre, Université de Cambridge — AQ-50 (Baron-Cohen et al., 2001). Usage libre pour la recherche non commerciale avec attribution ; reproduction publique non autorisée, retiré de la version publique.
+- `nss` — NSS — Spectre narcissique (30 items) : © Craig Malkin — Narcissism Spectrum Scale (Rethinking Narcissism, Harper, 2015). Les items complets portent une mention de copyright APA ; reproduction publique non autorisée, retirés de la version publique.
+- `cfq11` — CFQ-11 — Échelle de fatigue de Chalder : © Cella & Chalder 2010 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
+- `cpq` — CPQ-12 — Perfectionnisme clinique : © Fairburn, Cooper & Shafran 2003 — échelle de recherche sans licence formelle ; reproduction publique non autorisée, retirée de la version publique.
+- `dar5` — DAR-5 — Colère et agressivité : © Forbes et al. 2014 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
+- `ftnd` — FTND — Dépendance à la nicotine : © Heatherton et al. 1991 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
+- `igds9sf` — IGDS9-SF — Trouble du jeu vidéo : © Pontes & Griffiths 2017 — items diffusés gratuitement pour un usage non commercial ; reproduction publique non autorisée, retirés de la version publique.
+- `pdsssr` — PDSS-SR — Sévérité du trouble panique : © M. Katherine Shear — reproduction autorisée aux cliniciens et chercheurs uniquement ; retirée de la version publique.
+- `shai` — SHAI-18 — Anxiété de santé : © Salkovskis et al. 2002 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
+- `eq10` — EQ-10 — Quotient d'empathie (court) : © Autism Research Centre, Université de Cambridge — EQ-10 (Baron-Cohen & Wheelwright, 2004). Usage libre pour la recherche non commerciale avec attribution ; reproduction publique non autorisée, retiré de la version publique.
+- `mlq` — MLQ — Sens de la vie : © University of Minnesota — MLQ. Usage gratuit en recherche et en clinique non commerciale après contact de l'auteur ; pas d'usage commercial. Reproduction publique non couverte, retirée de la version publique.
+- `sassv` — SAS-SV — Usage problématique du smartphone : © Kwon et al. 2013 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
+- `crt` — CRT — Test de réflexion cognitive : © Shane Frederick 2005 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
+- `eq40` — EQ-40 — Quotient d'empathie complet : © Baron-Cohen & Wheelwright 2004 / Autism Research Centre, Université de Cambridge — EQ-40. Usage libre pour la recherche non commerciale avec attribution ; reproduction publique non autorisée, retiré de la version publique.
+- `teiquesf` — TEIQue-SF — Intelligence émotionnelle (trait) : © K. V. Petrides — TEIQue-SF. Tout usage commercial ou œuvre dérivée est interdit sans autorisation ; reproduction publique des items non autorisée, retirés de la version publique.
+- `wleis` — WLEIS — Intelligence émotionnelle au travail : © Wong & Law 2002 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
+- `bpaq` — BPAQ — Agressivité : © Buss & Perry 1992 — items protégés par copyright ; reproduction publique non autorisée, retirés de la version publique.
+- `bsq8` — BSQ-8C — Préoccupation de la silhouette : © Cooper, Taylor, Cooper & Fairburn 1987 — reproduction inchangée autorisée à but non lucratif, traduction soumise à autorisation écrite ; reproduction publique non autorisée, retirée de la version publique.
+- `eds21` — EDS-21 — Dépendance à l'exercice : © 2002 Hausenblas & Symons Downs — EDS-21. Formulaire PhenX gratuit, autorisation à confirmer pour une reproduction publique ; retiré de la version publique par prudence.
+- `indecision` — Échelle d'indécision : © Bratko & Cetina 2021 — items publiés en accès ouvert sous licence CC BY-NC-SA (attribution, non commercial, partage à l'identique) ; retirés de la version publique par prudence.
+- `pcs` — PCS — Catastrophisation de la douleur : © 1995 Michael J. L. Sullivan — diffusion via Mapi Research Trust, autorisation requise pour toute reproduction ; items retirés de la version publique.
+- `sir` — SI-R — Thésaurisation / hoarding : © Frost, Steketee & Grisham 2004 — items protégés par copyright ; reproduction publique non autorisée, retirés de la version publique.
+- `tai` — TAI — Anxiété face aux examens : © 1980 Charles D. Spielberger — échelle diffusée par Mind Garden sous licence ; reproduction publique non autorisée, items retirés de la version publique.
+- `zbi12` — ZBI-12 — Fardeau de l'aidant : © Steven H. Zarit et Judy M. Zarit — ZBI-12. Usage gratuit pour les cliniciens et la recherche non financée ; autres usages sur autorisation. Retiré de la version publique par prudence.
+
+### Tests publics avec mention / Public tests with a credit notice
+
+- `asrs` — ASRS v1.1 — TDAH adulte : © WHO 2003 — ASRS v1.1 (Kessler et al., 2005).
+- `msibpd` — MSI-BPD — Dépistage borderline : © 2001 Mary C. Zanarini — McLean Screening Instrument for Borderline Personality Disorder (MSI-BPD).
+- `npi16` — NPI-16 — Traits narcissiques : Source : Ames, Rose & Anderson (2006), NPI-16 — Columbia University.
+- `npdcheck` — Check-list des critères DSM-5 du NPD : D'après les critères du DSM-5 (American Psychiatric Association, 2013) — reformulation non officielle.
+- `narq` — NARQ — Admiration & Rivalité : Source : Back et al. (2013), NARQ — items publiés dans l'article original (Table 1).
+- `asrs5` — ASRS-5 — TDAH DSM-5 : © WHO / Harvard (Ustun et al., 2017) — ASRS-5. Le score simple 0–24 est libre d'usage pour un usage non clinique ; l'algorithme pondéré officiel nécessite une autorisation.
+- `rses` — RSES — Estime de soi : Domaine public — Rosenberg Self-Esteem Scale (Rosenberg, 1965).
+- `nss9` — NSS court — Test du spectre narcissique (9 items) : © Dr. Craig Malkin — version courte publique du Narcissism Spectrum Scale (test officiel sur drcraigmalkin.com).
+- `catq` — CAT-Q — Masquage autistique : © Hull et al. 2019 — CAT-Q, distribué sous licence Creative Commons CC BY ; attribution requise.
+- `scs` — SCS — Compulsivité sexuelle : Domaine public — Sexual Compulsivity Scale (Kalichman & Rompa, 2001).
+- `bfi10` — BFI-10 — Les cinq grands traits de personnalité : © Rammstedt & John 2007 — BFI-10. Items reproduits à des fins d'information.
+- `cuditr` — CUDIT-R — Consommation de cannabis : Domaine public — CUDIT-R (Adamson et al., 2010).
+- `csi4` — CSI-4 — Satisfaction de couple : © Funk & Rogge 2007 — l'échelle CSI-4 n'est pas protégée par copyright selon les auteurs (l'article source est sous copyright APA).
+- `ecrr` — ECR-R — Attachement dans les relations : © Fraley, Waller & Brennan 2000 — ECR-R, publié pour un usage public non commercial.
+- `gq6` — GQ-6 — Gratitude : © McCullough, Emmons & Tsang 2002 — GQ-6. Usage non commercial autorisé par l'auteur avec citation.
+- `hfs` — HFS — Pardon : © Laura Y. Thompson & C. R. Snyder — HFS. Usage non commercial autorisé selon le site officiel.
+- `hope` — Hope Scale — Espoir et projets : © 1991 American Psychological Association — Adult Hope Scale (Snyder et al.). Copies gratuites diffusées par l'Université de Pennsylvanie ; usage non commercial avec citation.
+- `pbi` — PBI — Liens parentaux dans l'enfance : Échelle non protégée par copyright — Parental Bonding Instrument (Parker, Tupling & Brown, 1979).
+- `pps` — PPS — Procrastination pure : Usage libre autorisé par l'auteur (Piers Steel) à des fins de recherche ou cliniques — Pure Procrastination Scale.
+- `scsc` — SCS — Auto-compassion : © Kristin Neff / Self-Compassion LLC — SCS. Utilisation autorisée avec citation (Neff, 2003).
 
 ---
 
@@ -124,30 +143,38 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 
 #### EQ-10 — Quotient d'empathie (court) / EQ-10 — Empathy Quotient (short)
 
-`eq10` · 10 items
+`eq10` · 10 items · **local uniquement / local only**
 
 **FR —** L'EQ-10, version courte officielle de l'Empathy Quotient, mesure l'empathie déclarée : capacité à lire les émotions d'autrui et à y répondre. Chaque réponse est cotée de 0 à 2 (total 0–20) ; aucun seuil validé pour cette version, à ne pas comparer à celui de l'EQ-40. Ce score reflète votre perception de vous-même, pas un diagnostic : un score bas ne signifie pas l'autisme.
 
 **EN —** EQ-10, the official short form of the Empathy Quotient, measures self-reported empathy: the ability to read others' emotions and respond to them. Each answer scores 0–2 (total 0–20); no validated cut-off for this version, not to be compared with the EQ-40 cut-off. The score reflects your self-perception, not a diagnosis: a low score does not mean autism.
 
-**Limite (FR) —** Ce score reflète votre perception de vous-même, pas forcément ce que les autres perçoivent. Un score bas n'est pas un diagnostic d'autisme : le NICE recommande l'AQ-10 pour le repérage chez l'adulte. © Autism Research Centre, Université de Cambridge — items diffusés gratuitement pour la recherche ; retirez-les avant une publication publique.
+**Limite (FR) —** Ce score reflète votre perception de vous-même, pas forcément ce que les autres perçoivent. Un score bas n'est pas un diagnostic d'autisme : le NICE recommande l'AQ-10 pour le repérage chez l'adulte.
 
-**Limit (EN) —** This score reflects your self-perception, not necessarily how others see you. A low score is not an autism diagnosis: NICE recommends AQ-10 for adult screening. © Autism Research Centre, University of Cambridge — items distributed free for research; remove before public hosting.
+**Limit (EN) —** This score reflects your self-perception, not necessarily how others see you. A low score is not an autism diagnosis: NICE recommends AQ-10 for adult screening.
+
+**Mentions (FR) —** © Autism Research Centre, Université de Cambridge — EQ-10 (Baron-Cohen & Wheelwright, 2004). Usage libre pour la recherche non commerciale avec attribution ; reproduction publique non autorisée, retiré de la version publique.
+
+**Credits (EN) —** © Autism Research Centre, University of Cambridge — EQ-10 (Baron-Cohen & Wheelwright, 2004). Free for non-commercial research with attribution; not licensed for public reproduction, removed from the public build.
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Empathie](https://fr.wikipedia.org/wiki/Empathie) · [Wikipédia — Théorie de l'esprit](https://fr.wikipedia.org/wiki/Th%C3%A9orie_de_l%27esprit)
 - **Further reading (EN):** [Wikipedia — Empathy quotient](https://en.wikipedia.org/wiki/Empathy_quotient) · [Wikipedia — Empathy](https://en.wikipedia.org/wiki/Empathy)
 
 #### EQ-40 — Quotient d'empathie complet / EQ-40 — Full Empathy Quotient
 
-`eq40` · 40 items
+`eq40` · 40 items · **local uniquement / local only**
 
 **FR —** L'EQ-40 mesure l'empathie par auto-évaluation sur 40 items cotés (total de 0 à 80), répartis entre accord et désaccord avec des affirmations sur la compréhension et la sensibilité aux émotions d'autrui. Les auteurs proposent des repères comme un seuil ≤30 ou un score ≥62 pour une empathie très élevée. Ce n'est pas un test de dépistage : un score bas ne constitue pas un diagnostic.
 
 **EN —** The EQ-40 is a 40-item self-report measure of empathy (total 0–80), with items keyed to agreement or disagreement about understanding and being attuned to others' emotions. The authors suggest reference points such as a ≤30 cut-off or ≥62 for very high empathy. It is not a screening test: a low score is not a diagnosis.
 
-**Limite (FR) —** Les auteurs déconseillent explicitement son usage pour dépister la population générale : 2 % au moins des personnes non autistes tombent dans ces plages. Un score bas n'est pas un diagnostic. © Baron-Cohen & Wheelwright 2004 / ARC — items diffusés gratuitement pour la recherche ; retirez-les avant une publication publique.
+**Limite (FR) —** Les auteurs déconseillent explicitement son usage pour dépister la population générale : 2 % au moins des personnes non autistes tombent dans ces plages. Un score bas n'est pas un diagnostic.
 
-**Limit (EN) —** The authors explicitly advise against general-population screening: at least 2% of non-autistic people fall in these ranges. A low score is not a diagnosis. © Baron-Cohen & Wheelwright 2004 / ARC — items distributed free for research; remove before public hosting.
+**Limit (EN) —** The authors explicitly advise against general-population screening: at least 2% of non-autistic people fall in these ranges. A low score is not a diagnosis.
+
+**Mentions (FR) —** © Baron-Cohen & Wheelwright 2004 / Autism Research Centre, Université de Cambridge — EQ-40. Usage libre pour la recherche non commerciale avec attribution ; reproduction publique non autorisée, retiré de la version publique.
+
+**Credits (EN) —** © Baron-Cohen & Wheelwright 2004 / Autism Research Centre, University of Cambridge — EQ-40. Free for non-commercial research with attribution; not licensed for public reproduction, removed from the public build.
 
 - **Pour aller plus loin (FR) :** [Empathie — Wikipédia](https://fr.wikipedia.org/wiki/Empathie) · [Théorie de l'esprit — Wikipédia](https://fr.wikipedia.org/wiki/Th%C3%A9orie_de_l%27esprit)
 - **Further reading (EN):** [Empathy quotient — Wikipedia](https://en.wikipedia.org/wiki/Empathy_quotient) · [Empathy Quotient for adults — Autism Research Centre, Cambridge](https://www.autismresearchcentre.com/tests/empathy-quotient-eq-for-adults/)
@@ -160,9 +187,13 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 
 **EN —** The CSI-4, a short version of the Couples Satisfaction Index, measures how satisfied you feel in your current relationship with four questions. Answers are summed from 0 to 21: a score below 13.5 indicates relationship distress according to the authors. This reflects your own experience, not objective relationship quality or a diagnosis; a conflict or rough patch can lower it.
 
-**Limite (FR) —** Conçu pour une relation de couple actuelle. Une mauvaise période, un conflit ponctuel ou une séparation peuvent abaisser le score sans que la relation soit en danger durable. © Funk & Rogge 2007 — article source sous copyright APA, mais échelle non protégée selon les auteurs.
+**Limite (FR) —** Conçu pour une relation de couple actuelle. Une mauvaise période, un conflit ponctuel ou une séparation peuvent abaisser le score sans que la relation soit en danger durable.
 
-**Limit (EN) —** Designed for a current couple relationship. A difficult period, a one-off conflict or a separation can lower the score without lasting harm. © Funk & Rogge 2007 — article under APA copyright, but the scale itself is not copyrighted according to the authors.
+**Limit (EN) —** Designed for a current couple relationship. A difficult period, a one-off conflict or a separation can lower the score without lasting harm.
+
+**Mentions (FR) —** © Funk & Rogge 2007 — l'échelle CSI-4 n'est pas protégée par copyright selon les auteurs (l'article source est sous copyright APA).
+
+**Credits (EN) —** © Funk & Rogge 2007 — the CSI-4 scale is not copyrighted according to the authors (the source article is under APA copyright).
 
 - **Pour aller plus loin (FR) :** [Couple (droit et sociologie) — Wikipédia](https://fr.wikipedia.org/wiki/Couple_(sociologie)) · [Thérapie de couple — Wikipédia](https://fr.wikipedia.org/wiki/Th%C3%A9rapie_de_couple)
 - **Further reading (EN):** [Marriage and divorce — American Psychological Association](https://www.apa.org/topics/marriage-divorce) · [Couples therapy — Wikipedia](https://en.wikipedia.org/wiki/Couples_therapy)
@@ -175,24 +206,32 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 
 **EN —** The ECR-R measures two dimensions of romantic attachment: anxiety (fear of abandonment, need for reassurance) and avoidance (difficulty opening up or depending on others). Each dimension is a 1-to-7 mean; the displayed score is anxiety, with avoidance detailed in the result. There is no official clinical cut-off: these are continuous dimensions, not a diagnosis.
 
-**Limite (FR) —** L'auteur indique qu'il n'existe pas de façon « naturelle » de classer les gens en styles d'attachement : les quatre catégories (sécure, détaché, craintif, préoccupé) reposent sur des médianes d'échantillon. © Fraley, Waller & Brennan — échelle publiée pour un usage public non commercial.
+**Limite (FR) —** L'auteur indique qu'il n'existe pas de façon « naturelle » de classer les gens en styles d'attachement : les quatre catégories (sécure, détaché, craintif, préoccupé) reposent sur des médianes d'échantillon.
 
-**Limit (EN) —** The author states there is no 'natural' way to assign attachment styles: the four categories (secure, dismissing, fearful, preoccupied) rely on sample medians. © Fraley, Waller & Brennan — scale published for non-commercial public use.
+**Limit (EN) —** The author states there is no 'natural' way to assign attachment styles: the four categories (secure, dismissing, fearful, preoccupied) rely on sample medians.
+
+**Mentions (FR) —** © Fraley, Waller & Brennan 2000 — ECR-R, publié pour un usage public non commercial.
+
+**Credits (EN) —** © Fraley, Waller & Brennan 2000 — ECR-R, published for non-commercial public use.
 
 - **Pour aller plus loin (FR) :** [Théorie de l'attachement — Wikipédia](https://fr.wikipedia.org/wiki/Th%C3%A9orie_de_l%27attachement) · [John Bowlby — Wikipédia](https://fr.wikipedia.org/wiki/John_Bowlby)
 - **Further reading (EN):** [Attachment theory — Wikipedia](https://en.wikipedia.org/wiki/Attachment_theory) · [Attachment — Psychology Today](https://www.psychologytoday.com/us/basics/attachment)
 
 #### ZBI-12 — Fardeau de l'aidant / ZBI-12 — Caregiver burden
 
-`zbi12` · 12 items
+`zbi12` · 12 items · **local uniquement / local only**
 
 **FR —** Le ZBI-12 mesure le fardeau ressenti par une personne qui aide un proche malade ou dépendant. Les douze items cotés de 0 à 4 donnent un total de 0 à 48 ; le seuil de 17 de Bédard évoque un fardeau cliniquement significatif, mais d'autres études proposent 10, 12 ou 13, sans consensus. Ce score ne juge pas votre engagement.
 
 **EN —** The ZBI-12 measures the burden felt by someone caring for a sick or dependent relative. Twelve items rated 0 to 4 give a total from 0 to 48; Bédard's cut-off of 17 suggests clinically significant burden, but other studies propose 10, 12 or 13, with no universal threshold. This score does not judge your commitment.
 
-**Limite (FR) —** Prendre soin d'un proche peut être épuisant sans être vécu comme un fardeau, et inversement. Ce score ne juge pas votre engagement. © Steven H. Zarit et Judy M. Zarit — usage gratuit pour les cliniciens et la recherche non financée ; autres usages sur autorisation.
+**Limite (FR) —** Prendre soin d'un proche peut être épuisant sans être vécu comme un fardeau, et inversement. Ce score ne juge pas votre engagement.
 
-**Limit (EN) —** Caring for a relative can be exhausting without feeling like a burden, and vice versa. This score does not judge your commitment. © Steven H. Zarit and Judy M. Zarit — free for clinicians and non-funded research; other uses require permission.
+**Limit (EN) —** Caring for a relative can be exhausting without feeling like a burden, and vice versa. This score does not judge your commitment.
+
+**Mentions (FR) —** © Steven H. Zarit et Judy M. Zarit — ZBI-12. Usage gratuit pour les cliniciens et la recherche non financée ; autres usages sur autorisation. Retiré de la version publique par prudence.
+
+**Credits (EN) —** © Steven H. Zarit and Judy M. Zarit — ZBI-12. Free for clinicians and non-funded research; other uses require permission. Removed from the public build as a precaution.
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Aidant](https://fr.wikipedia.org/wiki/Aidant) · [HAS — Les aidants](https://www.has-sante.fr/jcms/p_3105498/fr/les-aidants)
 - **Further reading (EN):** [Wikipedia — Caregiver burden](https://en.wikipedia.org/wiki/Caregiver_burden) · [Alzheimer's Association — Caregiver support](https://www.alz.org/help-support/caregiving)
@@ -263,15 +302,19 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 
 #### Échelle d'indécision / Indecisiveness Scale
 
-`indecision` · 15 items
+`indecision` · 15 items · **local uniquement / local only**
 
 **FR —** Cette échelle mesure la difficulté à trancher et à assumer ses décisions, et l'anxiété qui l'accompagne, une tendance proche mais distincte de la procrastination. Les quinze items cotés de 1 à 5 donnent un total de 15 à 75, à lire de façon dimensionnelle car aucun seuil diagnostique n'est publié. Hésiter peut être prudent : c'est une tendance générale, pas un défaut ni un diagnostic.
 
 **EN —** This scale measures difficulty making and standing by decisions, along with the anxiety that comes with it, a tendency related to but distinct from procrastination. The fifteen items rated 1 to 5 yield a total from 15 to 75, read dimensionally since no diagnostic cut-off is published. Hesitating can be prudent: the score reflects a general tendency, not a flaw or a diagnosis.
 
-**Limite (FR) —** Hésiter peut être prudent selon les enjeux ; ce score mesure une tendance générale, pas un défaut. Items reproduits depuis une publication en accès ouvert (Bratko & Cetina, 2021, CC BY-NC-SA) ; retirez-les avant publication publique.
+**Limite (FR) —** Hésiter peut être prudent selon les enjeux ; ce score mesure une tendance générale, pas un défaut.
 
-**Limit (EN) —** Hesitating can be prudent depending on the stakes; this score measures a general tendency, not a flaw. Items reproduced from an open-access publication (Bratko & Cetina, 2021, CC BY-NC-SA); remove before public hosting.
+**Limit (EN) —** Hesitating can be prudent depending on the stakes; this score measures a general tendency, not a flaw.
+
+**Mentions (FR) —** © Bratko & Cetina 2021 — items publiés en accès ouvert sous licence CC BY-NC-SA (attribution, non commercial, partage à l'identique) ; retirés de la version publique par prudence.
+
+**Credits (EN) —** © Bratko & Cetina 2021 — items published open access under CC BY-NC-SA (attribution, non-commercial, share-alike); removed from the public build as a precaution.
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Décision](https://fr.wikipedia.org/wiki/D%C3%A9cision) · [Inserm — Nos choix sont souvent irrationnels, même financièrement](https://www.inserm.fr/actualite/nos-choix-sont-souvent-irrationnels-meme-financierement/)
 - **Further reading (EN):** [Wikipedia — Analysis paralysis](https://en.wikipedia.org/wiki/Analysis_paralysis) · [Wikipedia — Decision-making](https://en.wikipedia.org/wiki/Decision-making)
@@ -287,6 +330,10 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 **Limite (FR) —** Tout retard n'est pas de la procrastination : attendre une information manquante peut être raisonnable. Ce score décrit une habitude, pas un diagnostic ni un trouble du TDAH.
 
 **Limit (EN) —** Not every delay is procrastination: waiting for missing information can be reasonable. This score describes a habit, not a diagnosis or an ADHD disorder.
+
+**Mentions (FR) —** Usage libre autorisé par l'auteur (Piers Steel) à des fins de recherche ou cliniques — Pure Procrastination Scale.
+
+**Credits (EN) —** Free use permitted by the author (Piers Steel) for research or clinical purposes — Pure Procrastination Scale.
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Procrastination](https://fr.wikipedia.org/wiki/Procrastination) · [Inserm — Dans le cerveau des procrastinateurs](https://presse.inserm.fr/dans-le-cerveau-des-procrastinateurs/65745/)
 - **Further reading (EN):** [Wikipedia — Procrastination](https://en.wikipedia.org/wiki/Procrastination) · [Procrastinus — About the Measure (Piers Steel)](https://procrastinus.com/piers-steel/about-the-measure/)
@@ -319,6 +366,10 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 **Limite (FR) —** Pas de seuil diagnostique validé : le score varie avec l'humeur et les circonstances.
 
 **Limit (EN) —** No validated diagnostic cut-off: the score varies with mood and circumstances.
+
+**Mentions (FR) —** Domaine public — Rosenberg Self-Esteem Scale (Rosenberg, 1965).
+
+**Credits (EN) —** Public domain — Rosenberg Self-Esteem Scale (Rosenberg, 1965).
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Estime de soi](https://fr.wikipedia.org/wiki/Estime_de_soi) · [Université de Sherbrooke — L'estime de soi](https://www.usherbrooke.ca/communaute-etudiante/sante-et-aide-a-la-personne/psychologie/ressources-thematiques-en-psychologie/estime-de-soi)
 - **Further reading (EN):** [Wikipedia — Rosenberg self-esteem scale](https://en.wikipedia.org/wiki/Rosenberg_self-esteem_scale) · [APA — Self-esteem](https://www.apa.org/topics/self-esteem)
@@ -370,15 +421,19 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 
 #### MLQ — Sens de la vie / MLQ — Meaning in life
 
-`mlq` · 10 items
+`mlq` · 10 items · **local uniquement / local only**
 
 **FR —** Le MLQ mesure le sens de la vie sur deux dimensions : présence de sens et recherche active. Chaque item est coté de 1 à 7 ; deux scores séparés de 5 à 35 en résultent, à ne pas additionner, sans seuil clinique (moyennes ≈23,5 et ≈23,1). C'est un ressenti subjectif, pas un diagnostic : présence basse et recherche élevée sont fréquentes en période de transition ou de dépression.
 
 **EN —** The MLQ measures meaning in life along two dimensions: presence of meaning and active search for it. Each item is rated 1–7; two separate scores from 5 to 35 result, not to be added, with no clinical cut-off (means ≈23.5 and ≈23.1). It is a subjective feeling, not a diagnosis: low presence and high search are common during transitions or depression.
 
-**Limite (FR) —** L'échelle mesure un sentiment subjectif, pas la valeur de votre vie. Une présence basse et une recherche élevée sont fréquentes en période de transition, de deuil ou de dépression. © Université du Minnesota — usage gratuit en recherche et en clinique non commerciale après contact de l'auteur ; pas d'usage commercial.
+**Limite (FR) —** L'échelle mesure un sentiment subjectif, pas la valeur de votre vie. Une présence basse et une recherche élevée sont fréquentes en période de transition, de deuil ou de dépression.
 
-**Limit (EN) —** The scale measures a subjective feeling, not the value of your life. Low presence with high search is common during transitions, bereavement or depression. © University of Minnesota — free for research and non-commercial clinical use after contacting the author; no commercial use.
+**Limit (EN) —** The scale measures a subjective feeling, not the value of your life. Low presence with high search is common during transitions, bereavement or depression.
+
+**Mentions (FR) —** © University of Minnesota — MLQ. Usage gratuit en recherche et en clinique non commerciale après contact de l'auteur ; pas d'usage commercial. Reproduction publique non couverte, retirée de la version publique.
+
+**Credits (EN) —** © University of Minnesota — MLQ. Free for research and non-commercial clinical use after contacting the author; no commercial use. Public reproduction is not covered, so it is removed from the public build.
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Sens de la vie](https://fr.wikipedia.org/wiki/Sens_de_la_vie) · [Wikipédia — Logothérapie](https://fr.wikipedia.org/wiki/Logoth%C3%A9rapie)
 - **Further reading (EN):** [Wikipedia — Meaning of life](https://en.wikipedia.org/wiki/Meaning_of_life) · [University of Pennsylvania — Meaning in Life Questionnaire (Positive Psychology Center)](https://ppc.sas.upenn.edu/resources/questionnaires-researchers/meaning-life-questionnaire)
@@ -391,9 +446,13 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 
 **EN —** The GQ-6 measures the general tendency to feel gratitude (intensity, frequency, span and density). The six items are rated from 1 to 7, two of them reversed, for a total of 6 to 42 to compare with published benchmarks (median 38). With no clinical cut-off, it is not a diagnosis: gratitude is neither an obligation nor a cure.
 
-**Limite (FR) —** La gratitude n'est pas une obligation ni un remède : elle ne doit pas servir à minimiser une situation difficile ou une injustice. © McCullough, Emmons & Tsang 2002 — usage non commercial autorisé par l'auteur avec citation.
+**Limite (FR) —** La gratitude n'est pas une obligation ni un remède : elle ne doit pas servir à minimiser une situation difficile ou une injustice.
 
-**Limit (EN) —** Gratitude is not an obligation or a cure: it should not be used to minimise a difficult situation or an injustice. © McCullough, Emmons & Tsang 2002 — non-commercial use permitted by the author with citation.
+**Limit (EN) —** Gratitude is not an obligation or a cure: it should not be used to minimise a difficult situation or an injustice.
+
+**Mentions (FR) —** © McCullough, Emmons & Tsang 2002 — GQ-6. Usage non commercial autorisé par l'auteur avec citation.
+
+**Credits (EN) —** © McCullough, Emmons & Tsang 2002 — GQ-6. Non-commercial use permitted by the author with citation.
 
 - **Pour aller plus loin (FR) :** [Gratitude — Wikipédia](https://fr.wikipedia.org/wiki/Gratitude) · [Psychologie positive — Wikipédia](https://fr.wikipedia.org/wiki/Psychologie_positive)
 - **Further reading (EN):** [Gratitude — Wikipedia](https://en.wikipedia.org/wiki/Gratitude) · [Gratitude — American Psychological Association](https://www.apa.org/topics/gratitude)
@@ -406,9 +465,13 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 
 **EN —** The Heartland Forgiveness Scale measures the tendency to forgive oneself, others and uncontrollable situations. The total ranges from 18 to 126 with published bands (usually unforgiving, intermediate, usually forgiving), plus three subscales of 6 to 42. Forgiving is neither excusing nor forgetting: this score describes a tendency, not a moral duty or a diagnosis.
 
-**Limite (FR) —** Pardoner n'est pas excuser ni oublier, et cela ne doit jamais être exigé d'une personne blessée. Ce score décrit une tendance générale, pas un devoir moral. © Laura Y. Thompson & C. R. Snyder — usage non commercial autorisé selon le site officiel.
+**Limite (FR) —** Pardoner n'est pas excuser ni oublier, et cela ne doit jamais être exigé d'une personne blessée. Ce score décrit une tendance générale, pas un devoir moral.
 
-**Limit (EN) —** Forgiving is not excusing or forgetting, and should never be demanded of someone who was hurt. This score describes a general tendency, not a moral duty. © Laura Y. Thompson & C. R. Snyder — non-commercial use permitted per the official site.
+**Limit (EN) —** Forgiving is not excusing or forgetting, and should never be demanded of someone who was hurt. This score describes a general tendency, not a moral duty.
+
+**Mentions (FR) —** © Laura Y. Thompson & C. R. Snyder — HFS. Usage non commercial autorisé selon le site officiel.
+
+**Credits (EN) —** © Laura Y. Thompson & C. R. Snyder — HFS. Non-commercial use permitted per the official site.
 
 - **Pour aller plus loin (FR) :** [Pardon — Wikipédia](https://fr.wikipedia.org/wiki/Pardon) · [Réconciliation — Wikipédia](https://fr.wikipedia.org/wiki/R%C3%A9conciliation)
 - **Further reading (EN):** [Forgiveness — Wikipedia](https://en.wikipedia.org/wiki/Forgiveness) · [Forgiveness — American Psychological Association](https://www.apa.org/topics/forgiveness)
@@ -421,9 +484,13 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 
 **EN —** Snyder's Adult Hope Scale measures two components of hope: agency (believing you can act) and pathways (finding ways to reach a goal). Eight of the twelve items are rated from 1 to 8 (total 8 to 64), with no clinical cut-off. Hope here is a strategy, not a permanent emotion: a low score may reflect a difficult period or depression, and is not a diagnosis.
 
-**Limite (FR) —** L'espoir ici est une stratégie cognitive face aux objectifs, pas une émotion positive permanente. Un score bas peut refléter une période difficile, une dépression ou un manque de soutien. © 1991 American Psychological Association — copies gratuites diffusées par l'Université de Pennsylvanie ; usage non commercial avec citation.
+**Limite (FR) —** L'espoir ici est une stratégie cognitive face aux objectifs, pas une émotion positive permanente. Un score bas peut refléter une période difficile, une dépression ou un manque de soutien.
 
-**Limit (EN) —** Hope here is a cognitive strategy towards goals, not a permanent positive emotion. A low score may reflect a difficult period, depression or lack of support. © 1991 American Psychological Association — free copies hosted by the University of Pennsylvania; non-commercial use with citation.
+**Limit (EN) —** Hope here is a cognitive strategy towards goals, not a permanent positive emotion. A low score may reflect a difficult period, depression or lack of support.
+
+**Mentions (FR) —** © 1991 American Psychological Association — Adult Hope Scale (Snyder et al.). Copies gratuites diffusées par l'Université de Pennsylvanie ; usage non commercial avec citation.
+
+**Credits (EN) —** © 1991 American Psychological Association — Adult Hope Scale (Snyder et al.). Free copies hosted by the University of Pennsylvania; non-commercial use with citation.
 
 - **Pour aller plus loin (FR) :** [Espérance — Wikipédia](https://fr.wikipedia.org/wiki/Esp%C3%A9rance) · [Auto-efficacité — Wikipédia](https://fr.wikipedia.org/wiki/Auto-efficacit%C3%A9)
 - **Further reading (EN):** [Hope — Wikipedia](https://en.wikipedia.org/wiki/Hope) · [Hope — American Psychological Association](https://www.apa.org/topics/hope)
@@ -436,9 +503,13 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 
 **EN —** Neff's Self-Compassion Scale measures six facets, including self-kindness and mindfulness, alongside self-judgment and isolation. Twenty-six items rated 1 to 5 yield a score from 1 to 5, with no official norms; informally, below 2.5 is low, 2.5 to 3.5 moderate and above 3.5 high. This score describes a habit, not a diagnosis.
 
-**Limite (FR) —** L'auto-compassion n'est ni l'estime de soi ni l'indulgence : elle consiste à être présent à sa souffrance sans se juger. Ce score décrit une habitude, pas un diagnostic. © Kristin Neff / Self-Compassion LLC — utilisation autorisée avec citation (Neff, 2003).
+**Limite (FR) —** L'auto-compassion n'est ni l'estime de soi ni l'indulgence : elle consiste à être présent à sa souffrance sans se juger. Ce score décrit une habitude, pas un diagnostic.
 
-**Limit (EN) —** Self-compassion is neither self-esteem nor indulgence: it is being present with one's suffering without judging it. This score describes a habit, not a diagnosis. © Kristin Neff / Self-Compassion LLC — use permitted with citation (Neff, 2003).
+**Limit (EN) —** Self-compassion is neither self-esteem nor indulgence: it is being present with one's suffering without judging it. This score describes a habit, not a diagnosis.
+
+**Mentions (FR) —** © Kristin Neff / Self-Compassion LLC — SCS. Utilisation autorisée avec citation (Neff, 2003).
+
+**Credits (EN) —** © Kristin Neff / Self-Compassion LLC — SCS. Use permitted with citation (Neff, 2003).
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Compassion](https://fr.wikipedia.org/wiki/Compassion) · [Wikipédia — Pleine conscience](https://fr.wikipedia.org/wiki/Pleine_conscience)
 - **Further reading (EN):** [Wikipedia — Self-compassion](https://en.wikipedia.org/wiki/Self-compassion) · [Kristin Neff — Self-Compassion Scales](https://self-compassion.org/self-compassion-scales-for-researchers/)
@@ -539,30 +610,38 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 
 #### FTND — Dépendance à la nicotine / FTND — Nicotine dependence
 
-`ftnd` · 6 items
+`ftnd` · 6 items · **local uniquement / local only**
 
 **FR —** Ce court questionnaire mesure la dépendance physique à la nicotine chez les fumeurs quotidiens : consommation, besoin de fumer au réveil, difficulté à s'abstenir. Le total, de 0 à 10, est un indice de dépendance, pas un diagnostic, et ne prédit pas à lui seul l'arrêt. Il ne concerne ni les fumeurs occasionnels ni les anciens fumeurs.
 
 **EN —** This short questionnaire measures physical nicotine dependence in daily smokers: amount smoked, needing to smoke soon after waking, and difficulty refraining. The total, from 0 to 10, is an index of dependence, not a diagnosis, and does not by itself predict quitting. It does not apply to occasional or former smokers.
 
-**Limite (FR) —** Ce test ne s'applique pas si vous fumez occasionnellement ou avez déjà arrêté. Il mesure la dépendance, pas les maladies causées par le tabac, et ne prédit pas à lui seul votre capacité à arrêter. © Heatherton et al. 1991 — items reproduits à des fins d'information ; retirez-les avant une publication publique.
+**Limite (FR) —** Ce test ne s'applique pas si vous fumez occasionnellement ou avez déjà arrêté. Il mesure la dépendance, pas les maladies causées par le tabac, et ne prédit pas à lui seul votre capacité à arrêter.
 
-**Limit (EN) —** This test does not apply to occasional smokers or those who have already quit. It measures dependence, not tobacco-related disease, and alone does not predict whether you can quit. © Heatherton et al. 1991 — items reproduced for information only; remove before public hosting.
+**Limit (EN) —** This test does not apply to occasional smokers or those who have already quit. It measures dependence, not tobacco-related disease, and alone does not predict whether you can quit.
+
+**Mentions (FR) —** © Heatherton et al. 1991 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
+
+**Credits (EN) —** © Heatherton et al. 1991 — items not licensed for public reproduction; removed from the public build.
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Test de Fagerström](https://fr.wikipedia.org/wiki/Test_de_Fagerstr%C3%B6m) · [Tabac Info Service — aide à l'arrêt du tabac](https://www.tabac-info-service.fr/)
 - **Further reading (EN):** [Wikipedia — Fagerström Test for Nicotine Dependence](https://en.wikipedia.org/wiki/Fagerstr%C3%B6m_test) · [NHS — Quit smoking](https://www.nhs.uk/live-well/quit-smoking/)
 
 #### IGDS9-SF — Trouble du jeu vidéo / IGDS9-SF — Internet gaming disorder
 
-`igds9sf` · 9 items
+`igds9sf` · 9 items · **local uniquement / local only**
 
 **FR —** Ce questionnaire de 9 items reprend les critères du trouble du jeu vidéo sur les 12 derniers mois. On additionne les réponses (9 à 45) ; plusieurs seuils (21, 32, 36) coexistent selon les populations. Un score élevé évoque une possible perte de contrôle, pas un diagnostic : ce sont les conséquences et l'incapacité à arrêter qui comptent, pas le temps de jeu.
 
 **EN —** This 9-item questionnaire covers the criteria for Internet gaming disorder over the past 12 months. Sum the answers (9–45); several cut-offs (21, 32, 36) are used depending on the population. A high score suggests possible loss of control, not a diagnosis: consequences and inability to stop matter more than time spent gaming.
 
-**Limite (FR) —** Un score élevé signale une possible perte de contrôle, pas un diagnostic. jouer beaucoup n'est pas jouer de façon problématique : ce sont les conséquences et l'incapacité à arrêter qui comptent. © Pontes & Griffiths — items diffusés gratuitement par l'auteur pour un usage non commercial ; retirez-les avant une publication publique.
+**Limite (FR) —** Un score élevé signale une possible perte de contrôle, pas un diagnostic. jouer beaucoup n'est pas jouer de façon problématique : ce sont les conséquences et l'incapacité à arrêter qui comptent.
 
-**Limit (EN) —** A high score signals possible loss of control, not a diagnosis. Gaming a lot is not the same as problematic gaming: consequences and inability to stop are what matter. © Pontes & Griffiths — items distributed free by the author for non-commercial use; remove before public hosting.
+**Limit (EN) —** A high score signals possible loss of control, not a diagnosis. Gaming a lot is not the same as problematic gaming: consequences and inability to stop are what matter.
+
+**Mentions (FR) —** © Pontes & Griffiths 2017 — items diffusés gratuitement pour un usage non commercial ; reproduction publique non autorisée, retirés de la version publique.
+
+**Credits (EN) —** © Pontes & Griffiths 2017 — items distributed free for non-commercial use; not licensed for public reproduction, removed from the public build.
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Dépendance au jeu vidéo](https://fr.wikipedia.org/wiki/Addiction_aux_jeux_vid%C3%A9o) · [ameli.fr — Addiction comportementale (jeux, écrans)](https://www.ameli.fr/assure/sante/themes/addictions/addictions-comportementales)
 - **Further reading (EN):** [Wikipedia — Gaming disorder](https://en.wikipedia.org/wiki/Gaming_disorder) · [WHO — Gaming disorder (questions and answers)](https://www.who.int/news-room/questions-and-answers/item/gaming-disorder)
@@ -579,6 +658,10 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 
 **Limit (EN) —** A high score does not establish a disorder: loss of control, distress and consequences must be assessed. Sexual desire alone is not a disorder. This questionnaire is not intended for minors.
 
+**Mentions (FR) —** Domaine public — Sexual Compulsivity Scale (Kalichman & Rompa, 2001).
+
+**Credits (EN) —** Public domain — Sexual Compulsivity Scale (Kalichman & Rompa, 2001).
+
 - **Pour aller plus loin (FR) :** [Wikipédia — Hypersexualité](https://fr.wikipedia.org/wiki/Hypersexualit%C3%A9) · [ameli.fr — Addiction comportementale (dont l'addiction sexuelle)](https://www.ameli.fr/assure/sante/themes/addictions/addictions-comportementales)
 - **Further reading (EN):** [Wikipedia — Sexual addiction (compulsive sexual behaviour)](https://en.wikipedia.org/wiki/Sexual_compulsivity) · [Wikipedia — Hypersexuality](https://en.wikipedia.org/wiki/Hypersexuality)
 
@@ -594,35 +677,47 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 
 **Limit (EN) —** Mainly intended for adults. A high score is a signal, not a diagnosis: frequency and loss of control matter more than quantity. This test does not measure medical effects of cannabis or drug interactions.
 
+**Mentions (FR) —** Domaine public — CUDIT-R (Adamson et al., 2010).
+
+**Credits (EN) —** Public domain — CUDIT-R (Adamson et al., 2010).
+
 - **Pour aller plus loin (FR) :** [Wikipédia — Cannabis](https://fr.wikipedia.org/wiki/Cannabis) · [Drogues Info Service — information et aide](https://www.drogues-info-service.fr/)
 - **Further reading (EN):** [Wikipedia — Cannabis use disorder](https://en.wikipedia.org/wiki/Cannabis_use_disorder) · [NIDA — Cannabis (Marijuana) DrugFacts](https://nida.nih.gov/publications/drugfacts/cannabis-marijuana)
 
 #### SAS-SV — Usage problématique du smartphone / SAS-SV — Problematic smartphone use
 
-`sassv` · 10 items
+`sassv` · 10 items · **local uniquement / local only**
 
 **FR —** Le SAS-SV est la version courte (10 items) de l'échelle de dépendance au smartphone : il explore la difficulté à s'en passer, la vérification compulsive et les conséquences au quotidien. Le total, coté de 1 à 6 par item, se lit par rapport à des seuils indicatifs (≥31 chez les hommes, ≥33 chez les femmes) issus d'adolescents coréens. Il mesure une dépendance ressentie, pas le temps d'écran, et n'est pas un diagnostic.
 
 **EN —** The SAS-SV is the 10-item short form of the smartphone addiction scale: it assesses difficulty doing without the phone, compulsive checking and everyday consequences. The total (each item rated 1–6) is read against indicative cut-offs (≥31 for men, ≥33 for women) derived from Korean adolescents. It measures felt dependence, not screen time, and is not a diagnosis.
 
-**Limite (FR) —** Cette échelle mesure une dépendance ressentie, pas un temps d'écran : un usage intense peut être sans problème, et inversement. Les seuils ne s'appliquent pas directement aux adultes. © Kwon et al. 2013 — items reproduits à des fins d'information ; retirez-les avant une publication publique.
+**Limite (FR) —** Cette échelle mesure une dépendance ressentie, pas un temps d'écran : un usage intense peut être sans problème, et inversement. Les seuils ne s'appliquent pas directement aux adultes.
 
-**Limit (EN) —** This scale measures felt dependence, not screen time: heavy use may be harmless, and vice versa. The cut-offs do not apply directly to adults. © Kwon et al. 2013 — items reproduced for information only; remove before public hosting.
+**Limit (EN) —** This scale measures felt dependence, not screen time: heavy use may be harmless, and vice versa. The cut-offs do not apply directly to adults.
+
+**Mentions (FR) —** © Kwon et al. 2013 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
+
+**Credits (EN) —** © Kwon et al. 2013 — items not licensed for public reproduction; removed from the public build.
 
 - **Pour aller plus loin (FR) :** [Dépendance au smartphone — Wikipédia](https://fr.wikipedia.org/wiki/D%C3%A9pendance_au_smartphone) · [Nomophobie — Wikipédia](https://fr.wikipedia.org/wiki/Nomophobie)
 - **Further reading (EN):** [Problematic smartphone use — Wikipedia](https://en.wikipedia.org/wiki/Problematic_smartphone_use) · [Kwon et al. (2013): SAS-SV validation — PubMed](https://pubmed.ncbi.nlm.nih.gov/24391787/)
 
 #### EDS-21 — Dépendance à l'exercice / EDS-21 — Exercise dependence
 
-`eds21` · 21 items
+`eds21` · 21 items · **local uniquement / local only**
 
 **FR —** L'EDS-21 mesure la dépendance à l'exercice sur trois mois à travers sept facettes : sevrage, tolérance, perte de contrôle, poursuite malgré les problèmes, etc. Chaque sous-échelle se lit de 6 à 18 : 15–18 signale une plage de dépendance, et au moins trois sous-échelles dans cette plage suggèrent une dépendance. Faire beaucoup de sport n'est pas une dépendance ; ce n'est pas un diagnostic.
 
 **EN —** The EDS-21 measures exercise dependence over the past three months across seven facets: withdrawal, tolerance, lack of control, continuing despite problems, and others. Each subscale is read from 6 to 18: 15–18 indicates the dependent range, and at least three subscales in that range suggest exercise dependence. Exercising a lot is not dependence; this is not a diagnosis.
 
-**Limite (FR) —** Faire beaucoup de sport n'est pas une dépendance : ce qui compte, c'est la perte de contrôle, la poursuite malgré la blessure et l'abandon des autres activités. © 2002 Hausenblas & Symons Downs — formulaire PhenX gratuit, mais autorisation à confirmer pour une reproduction publique.
+**Limite (FR) —** Faire beaucoup de sport n'est pas une dépendance : ce qui compte, c'est la perte de contrôle, la poursuite malgré la blessure et l'abandon des autres activités.
 
-**Limit (EN) —** Exercising a lot is not dependence: what matters is loss of control, continuing despite injury and giving up other activities. © 2002 Hausenblas & Symons Downs — PhenX form is free, but permission should be confirmed for public reproduction.
+**Limit (EN) —** Exercising a lot is not dependence: what matters is loss of control, continuing despite injury and giving up other activities.
+
+**Mentions (FR) —** © 2002 Hausenblas & Symons Downs — EDS-21. Formulaire PhenX gratuit, autorisation à confirmer pour une reproduction publique ; retiré de la version publique par prudence.
+
+**Credits (EN) —** © 2002 Hausenblas & Symons Downs — EDS-21. Free PhenX form, but permission to confirm for public reproduction; removed from the public build as a precaution.
 
 - **Pour aller plus loin (FR) :** [Bigorexie (dépendance à l'exercice) — Wikipédia](https://fr.wikipedia.org/wiki/Bigorexie) · [Dépendance comportementale — Wikipédia](https://fr.wikipedia.org/wiki/Addiction_comportementale)
 - **Further reading (EN):** [Exercise addiction — Wikipedia](https://en.wikipedia.org/wiki/Exercise_addiction) · [Exercise Addiction — Psychology Today](https://www.psychologytoday.com/us/basics/exercise-addiction)
@@ -708,60 +803,76 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 
 #### PDSS-SR — Sévérité du trouble panique / PDSS-SR — Panic disorder severity
 
-`pdsssr` · 7 items
+`pdsssr` · 7 items · **local uniquement / local only**
 
 **FR —** Ce questionnaire de 7 items mesure la sévérité du trouble panique sur les 7 derniers jours : crises, anxiété d'anticipation, évitement, retentissement sur la vie quotidienne. Chaque réponse vaut 0 à 4 ; total de 0 à 28, indice = total ÷ 7. Sans seuil validé pour cette version auto-administrée, un score élevé ne remplace pas un entretien ni ne pose de diagnostic.
 
 **EN —** This 7-item questionnaire rates panic disorder severity over the past 7 days: attacks, anticipatory anxiety, avoidance and impact on daily life. Each answer scores 0–4; the total ranges from 0 to 28 (index = total ÷ 7). With no validated cut-off for this self-report version, a high score does not replace an interview or establish a diagnosis.
 
-**Limite (FR) —** Il n'existe pas de seuil de dépistage validé pour la version auto-administrée : les bandes ci-dessous sont indicatives. Un score élevé ne remplace pas un entretien, et une crise isolée n'est pas un trouble panique. © M. Katherine Shear — reproduction autorisée aux cliniciens et chercheurs ; retirez les items avant une publication publique.
+**Limite (FR) —** Il n'existe pas de seuil de dépistage validé pour la version auto-administrée : les bandes ci-dessous sont indicatives. Un score élevé ne remplace pas un entretien, et une crise isolée n'est pas un trouble panique.
 
-**Limit (EN) —** There is no validated screening cut-off for the self-report version: the bands below are indicative. A high score does not replace an interview, and a single attack is not panic disorder. © M. Katherine Shear — reproduction permitted for clinicians and researchers; remove the items before public hosting.
+**Limit (EN) —** There is no validated screening cut-off for the self-report version: the bands below are indicative. A high score does not replace an interview, and a single attack is not panic disorder.
+
+**Mentions (FR) —** © M. Katherine Shear — reproduction autorisée aux cliniciens et chercheurs uniquement ; retirée de la version publique.
+
+**Credits (EN) —** © M. Katherine Shear — reproduction permitted for clinicians and researchers only; removed from the public build.
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Trouble panique](https://fr.wikipedia.org/wiki/Trouble_panique) · [ameli.fr — Trouble panique](https://www.ameli.fr/assure/sante/themes/trouble-panique)
 - **Further reading (EN):** [Wikipedia — Panic disorder](https://en.wikipedia.org/wiki/Panic_disorder) · [NIMH — Panic Disorder: What You Need to Know](https://www.nimh.nih.gov/health/publications/panic-disorder-when-fear-overwhelms)
 
 #### SHAI-18 — Anxiété de santé / SHAI-18 — Health anxiety
 
-`shai` · 18 items
+`shai` · 18 items · **local uniquement / local only**
 
 **FR —** Ce questionnaire de 18 items évalue l'anxiété liée à la santé : inquiétudes, conscience des sensations corporelles, peur d'une maladie grave et conséquences imaginées. Chaque item vaut 0 à 3 (total 0–54), avec deux sous-échelles : inquiétude et conséquences négatives. Les seuils varient beaucoup selon les populations ; ce score ne pose pas de diagnostic et ne dit pas si une maladie est présente.
 
 **EN —** This 18-item questionnaire assesses health anxiety: worries, awareness of bodily sensations, fear of serious illness and imagined consequences. Each item scores 0–3 (total 0–54), with two subscales: worry and negative consequences. Published cut-offs vary widely across populations; this score is not a diagnosis and does not tell whether an illness is actually present.
 
-**Limite (FR) —** Se faire du souci pour sa santé est normal ; ce score ne pose pas de diagnostic et ne vérifie pas si une maladie est réellement présente. Les seuils publiés varient beaucoup selon les populations (15, 18, 27, voire 38). © Salkovskis et al. 2002 — items reproduits à des fins d'information ; retirez-les avant une publication publique.
+**Limite (FR) —** Se faire du souci pour sa santé est normal ; ce score ne pose pas de diagnostic et ne vérifie pas si une maladie est réellement présente. Les seuils publiés varient beaucoup selon les populations (15, 18, 27, voire 38).
 
-**Limit (EN) —** Worrying about your health is normal; this score is not a diagnosis and does not check whether a disease is actually present. Published cut-offs vary widely across populations (15, 18, 27, even 38). © Salkovskis et al. 2002 — items reproduced for information only; remove before public hosting.
+**Limit (EN) —** Worrying about your health is normal; this score is not a diagnosis and does not check whether a disease is actually present. Published cut-offs vary widely across populations (15, 18, 27, even 38).
+
+**Mentions (FR) —** © Salkovskis et al. 2002 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
+
+**Credits (EN) —** © Salkovskis et al. 2002 — items not licensed for public reproduction; removed from the public build.
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Hypocondrie](https://fr.wikipedia.org/wiki/Hypocondrie) · [Wikipédia — Somatisation](https://fr.wikipedia.org/wiki/Somatisation)
 - **Further reading (EN):** [Wikipedia — Health anxiety (hypochondria)](https://en.wikipedia.org/wiki/Health_anxiety) · [NHS — Health anxiety](https://www.nhs.uk/mental-health/conditions/health-anxiety/)
 
 #### SI-R — Thésaurisation / hoarding / SI-R — Hoarding
 
-`sir` · 23 items
+`sir` · 23 items · **local uniquement / local only**
 
 **FR —** Le SI-R mesure trois dimensions du hoarding sur les sept derniers jours : l'encombrement, la difficulté à jeter et l'acquisition compulsive. Les vingt-trois items cotés de 0 à 4 donnent un total de 0 à 92, avec un seuil de 41 évoquant un hoarding clinique. Accumuler n'est pas en soi un trouble : ce qui compte, c'est l'encombrement des espaces de vie et la détresse ressentie.
 
 **EN —** The SI-R measures three hoarding dimensions over the past seven days: clutter, difficulty discarding and compulsive acquisition. Twenty-three items rated 0 to 4 give a total from 0 to 92, with a cut-off of 41 suggesting clinical hoarding. Collecting things is not a disorder in itself: what matters is cluttered living space and the distress it causes.
 
-**Limite (FR) —** Accumuler des objets n'est pas un trouble : ce qui compte, c'est l'encombrement des espaces de vie et la détresse. Les items sont protégés par copyright ; reproduits ici à des fins d'information, à retirer avant publication publique.
+**Limite (FR) —** Accumuler des objets n'est pas un trouble : ce qui compte, c'est l'encombrement des espaces de vie et la détresse.
 
-**Limit (EN) —** Collecting things is not a disorder: what matters is cluttered living spaces and distress. Items are copyrighted; reproduced here for information only, remove before public hosting.
+**Limit (EN) —** Collecting things is not a disorder: what matters is cluttered living spaces and distress.
+
+**Mentions (FR) —** © Frost, Steketee & Grisham 2004 — items protégés par copyright ; reproduction publique non autorisée, retirés de la version publique.
+
+**Credits (EN) —** © Frost, Steketee & Grisham 2004 — copyrighted items; not licensed for public reproduction, removed from the public build.
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Syllogomanie](https://fr.wikipedia.org/wiki/Syllogomanie) · [Wikipédia — Trouble obsessionnel compulsif](https://fr.wikipedia.org/wiki/Trouble_obsessionnel_compulsif)
 - **Further reading (EN):** [Wikipedia — Hoarding disorder](https://en.wikipedia.org/wiki/Compulsive_hoarding) · [NHS — Hoarding disorder](https://www.nhs.uk/mental-health/conditions/hoarding-disorder/)
 
 #### TAI — Anxiété face aux examens / TAI — Test anxiety
 
-`tai` · 20 items
+`tai` · 20 items · **local uniquement / local only**
 
 **FR —** Le TAI mesure l'anxiété ressentie avant ou pendant un examen, en deux dimensions : l'inquiétude (pensées négatives) et l'émotionnalité (réactions physiques). Les vingt items cotés de 1 à 4 donnent un total de 20 à 80, à lire de façon descriptive car le test ne mesure pas vos connaissances. Une certaine nervosité est normale et peut même aider ; ce score n'est pas un diagnostic.
 
 **EN —** The TAI measures anxiety felt before or during an exam in two dimensions: worry (negative thoughts) and emotionality (physical reactions). Twenty items rated 1 to 4 give a total from 20 to 80, read descriptively since the test does not measure your knowledge. Some nervousness is normal and can even help; this score is not a diagnosis.
 
-**Limite (FR) —** Une certaine nervosité avant un examen est normale et peut même être utile. Ce score ne mesure pas vos connaissances. © 1980 Charles D. Spielberger — échelle diffusée par Mind Garden sous licence ; items reproduits à des fins d'information, à retirer avant publication publique.
+**Limite (FR) —** Une certaine nervosité avant un examen est normale et peut même être utile. Ce score ne mesure pas vos connaissances.
 
-**Limit (EN) —** Some nervousness before an exam is normal and can even help. This score does not measure your knowledge. © 1980 Charles D. Spielberger — scale licensed via Mind Garden; items reproduced for information only, remove before public hosting.
+**Limit (EN) —** Some nervousness before an exam is normal and can even help. This score does not measure your knowledge.
+
+**Mentions (FR) —** © 1980 Charles D. Spielberger — échelle diffusée par Mind Garden sous licence ; reproduction publique non autorisée, items retirés de la version publique.
+
+**Credits (EN) —** © 1980 Charles D. Spielberger — scale licensed via Mind Garden; not licensed for public reproduction, items removed from the public build.
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Anxiété de performance](https://fr.wikipedia.org/wiki/Anxi%C3%A9t%C3%A9_de_performance) · [Inserm — Troubles anxieux](https://www.inserm.fr/dossier/troubles-anxieux/)
 - **Further reading (EN):** [Wikipedia — Test anxiety](https://en.wikipedia.org/wiki/Test_anxiety) · [NHS — Generalised anxiety disorder](https://www.nhs.uk/mental-health/conditions/generalised-anxiety-disorder-gad/)
@@ -872,6 +983,10 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 
 **Limit (EN) —** These are memories, not an objective measure: recall can be influenced by your current state. Ideally complete it for each parent separately. No clinical cut-off: this test is meant to be brought to a professional along with a short childhood timeline.
 
+**Mentions (FR) —** Échelle non protégée par copyright — Parental Bonding Instrument (Parker, Tupling & Brown, 1979).
+
+**Credits (EN) —** Scale not protected by copyright — Parental Bonding Instrument (Parker, Tupling & Brown, 1979).
+
 - **Pour aller plus loin (FR) :** [Wikipédia — Théorie de l'attachement](https://fr.wikipedia.org/wiki/Th%C3%A9orie_de_l%27attachement) · [McGill MAP-PRO — Parental Bonding Instrument (PBI), version française](https://www.mcgill.ca/mappro/fr/documentation/repertoire-des-mesures/patients/facteurs-familiaux/pbi)
 - **Further reading (EN):** [Wikipedia — Attachment theory](https://en.wikipedia.org/wiki/Attachment_theory) · [McGill MAP-PRO — Parental Bonding Instrument (PBI)](https://www.mcgill.ca/mappro/information-hub/measures-library/patients/family-factors/pbi)
 
@@ -943,15 +1058,19 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 
 #### BSQ-8C — Préoccupation de la silhouette / BSQ-8C — Body shape concern
 
-`bsq8` · 8 items
+`bsq8` · 8 items · **local uniquement / local only**
 
 **FR —** Le BSQ-8C mesure la préoccupation concernant sa silhouette sur les quatre dernières semaines : peur de grossir, comparaison, gêne sociale. Le total va de 8 à 48 et se lit avec des repères indicatifs (faible, léger, modéré, marqué), non officiels et variables selon les cultures. Une préoccupation pour la silhouette n'est pas un trouble alimentaire : ce n'est pas un diagnostic.
 
 **EN —** The BSQ-8C measures concern about body shape over the past four weeks: fear of gaining weight, comparison and social self-consciousness. The total ranges from 8 to 48 and is read with indicative bands (low, mild, moderate, marked) that are not official and vary across cultures. Concern about body shape is not an eating disorder: this is not a diagnosis.
 
-**Limite (FR) —** Une préoccupation pour la silhouette n'est pas un trouble du comportement alimentaire : le SCOFF, déjà présent, dépiste les TCA. © Cooper, Taylor, Cooper & Fairburn 1987 — reproduction inchangée autorisée à but non lucratif, mais toute traduction nécessite une autorisation écrite ; retirez ces items avant publication publique.
+**Limite (FR) —** Une préoccupation pour la silhouette n'est pas un trouble du comportement alimentaire : le SCOFF, déjà présent, dépiste les TCA.
 
-**Limit (EN) —** Concern about body shape is not an eating disorder: the SCOFF, already on this page, screens for those. © Cooper, Taylor, Cooper & Fairburn 1987 — unchanged reproduction allowed for non-profit use, but translation requires written permission; remove these items before public hosting.
+**Limit (EN) —** Concern about body shape is not an eating disorder: the SCOFF, already on this page, screens for those.
+
+**Mentions (FR) —** © Cooper, Taylor, Cooper & Fairburn 1987 — reproduction inchangée autorisée à but non lucratif, traduction soumise à autorisation écrite ; reproduction publique non autorisée, retirée de la version publique.
+
+**Credits (EN) —** © Cooper, Taylor, Cooper & Fairburn 1987 — unchanged reproduction allowed for non-profit use, translation requires written permission; not licensed for public reproduction, removed from the public build.
 
 - **Pour aller plus loin (FR) :** [Image corporelle — Wikipédia](https://fr.wikipedia.org/wiki/Image_corporelle) · [Anorexie mentale : prise en charge — Haute Autorité de Santé](https://www.has-sante.fr/jcms/c_985715/fr/boulimie-et-anorexie-mentale)
 - **Further reading (EN):** [Body image — Wikipedia](https://en.wikipedia.org/wiki/Body_image) · [Body Image — Psychology Today](https://www.psychologytoday.com/us/basics/body-image)
@@ -969,6 +1088,10 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 **Limite (FR) —** Repérage, pas diagnostic. Le diagnostic doit établir que les signes existaient avant 12 ans, dans plusieurs contextes, et ne sont pas mieux expliqués par autre chose.
 
 **Limit (EN) —** Screening, not diagnosis. Diagnosis requires evidence that signs were present before age 12, across settings, and are not better explained by something else.
+
+**Mentions (FR) —** © WHO 2003 — ASRS v1.1 (Kessler et al., 2005).
+
+**Credits (EN) —** © WHO 2003 — ASRS v1.1 (Kessler et al., 2005).
 
 - **Pour aller plus loin (FR) :** [Ameli — TDAH : comprendre le trouble](https://www.ameli.fr/assure/sante/themes/trouble-deficit-attention-hyperactivite-tdah/comprendre-tdah) · [Wikipédia — Trouble du déficit de l'attention avec ou sans hyperactivité](https://fr.wikipedia.org/wiki/Trouble_du_d%C3%A9ficit_de_l%27attention_avec_ou_sans_hyperactivit%C3%A9)
 - **Further reading (EN):** [NIMH — Attention-deficit/hyperactivity disorder](https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd) · [Kessler et al. 2005 — ASRS validation (PubMed)](https://pubmed.ncbi.nlm.nih.gov/16161399/)
@@ -1000,6 +1123,10 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 
 **Limit (EN) —** Screening, not diagnosis. ASRS v1.1 and ASRS-5 thresholds are not interchangeable.
 
+**Mentions (FR) —** © WHO / Harvard (Ustun et al., 2017) — ASRS-5. Le score simple 0–24 est libre d'usage pour un usage non clinique ; l'algorithme pondéré officiel nécessite une autorisation.
+
+**Credits (EN) —** © WHO / Harvard (Ustun et al., 2017) — ASRS-5. The simple 0–24 score is free to use for non-clinical use; the official weighted algorithm requires permission.
+
 - **Pour aller plus loin (FR) :** [Wikipédia — Trouble du déficit de l'attention avec ou sans hyperactivité](https://fr.wikipedia.org/wiki/Trouble_du_d%C3%A9ficit_de_l%27attention_avec_ou_sans_hyperactivit%C3%A9) · [HAS — TDAH](https://www.has-sante.fr/jcms/c_2011172/fr/trouble-deficit-de-l-attention-avec-ou-sans-hyperactivite-tdah)
 - **Further reading (EN):** [Wikipedia — Attention deficit hyperactivity disorder](https://en.wikipedia.org/wiki/Attention_deficit_hyperactivity_disorder) · [NIMH — ADHD](https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd)
 
@@ -1007,7 +1134,7 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 
 #### AQ-10 — Dépistage autisme / AQ-10 — Autism screening
 
-`aq10` · 10 items
+`aq10` · 10 items · **local uniquement / local only**
 
 **FR —** L'AQ-10 est la version courte du quotient du spectre autistique, utilisée par le NICE pour orienter vers une évaluation spécialisée. Un point est accordé par réponse « autistique » (accord aux items 1, 7, 8, 10 ; désaccord aux items 2–6 et 9) ; le seuil est de 6. Sa fiabilité test-retest est discutée : c'est un signal, pas une conclusion.
 
@@ -1017,12 +1144,16 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 
 **Limit (EN) —** Recent studies question its test–retest reliability. Treat it as a signal, not a conclusion.
 
+**Mentions (FR) —** © Autism Research Centre, Université de Cambridge — AQ-10 (Baron-Cohen et al., 2012). Usage libre pour la recherche non commerciale avec attribution ; reproduction publique non autorisée, retiré de la version publique.
+
+**Credits (EN) —** © Autism Research Centre, University of Cambridge — AQ-10 (Baron-Cohen et al., 2012). Free for non-commercial research with attribution; not licensed for public reproduction, removed from the public build.
+
 - **Pour aller plus loin (FR) :** [Wikipédia — Trouble du spectre de l'autisme](https://fr.wikipedia.org/wiki/Trouble_du_spectre_de_l%27autisme) · [Ameli — Autisme](https://www.ameli.fr/assure/sante/themes/autisme)
 - **Further reading (EN):** [Cambridge Autism Research Centre — AQ-10 (PDF)](https://docs.autismresearchcentre.com/tests/AQ10.pdf) · [Allison et al. 2012 — AQ-10 study (PubMed)](https://pubmed.ncbi.nlm.nih.gov/22248620/)
 
 #### AQ-50 — Quotient du spectre autistique / AQ-50 — Autism Spectrum Quotient
 
-`aq50` · 50 items
+`aq50` · 50 items · **local uniquement / local only**
 
 **FR —** L'AQ-50 est le questionnaire complet de 50 items du quotient du spectre autistique, couvrant cinq domaines (social, attention, détails, communication, imagination). Chaque réponse « autistique » rapporte 1 point, soit un score de 0 à 50 : 32 ou plus indique des traits cliniquement significatifs. C'est un outil de repérage, pas un diagnostic.
 
@@ -1031,6 +1162,10 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 **Limite (FR) —** L'article de 2001 liste l'item 1 du mauvais côté (coquille probable) ; la clé corrigée est utilisée ici. Ce n'est pas un diagnostic.
 
 **Limit (EN) —** The 2001 paper lists item 1 in the wrong direction (likely an erratum); the corrected key is used here. Not a diagnosis.
+
+**Mentions (FR) —** © Autism Research Centre, Université de Cambridge — AQ-50 (Baron-Cohen et al., 2001). Usage libre pour la recherche non commerciale avec attribution ; reproduction publique non autorisée, retiré de la version publique.
+
+**Credits (EN) —** © Autism Research Centre, University of Cambridge — AQ-50 (Baron-Cohen et al., 2001). Free for non-commercial research with attribution; not licensed for public reproduction, removed from the public build.
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Trouble du spectre de l'autisme](https://fr.wikipedia.org/wiki/Trouble_du_spectre_de_l%27autisme) · [Ameli — Autisme](https://www.ameli.fr/assure/sante/themes/autisme)
 - **Further reading (EN):** [Baron-Cohen et al. 2001 — Autism Spectrum Quotient (PDF)](https://docs.autismresearchcentre.com/papers/2001_BCetal_AQ.pdf) · [Wikipedia — Autism spectrum quotient](https://en.wikipedia.org/wiki/Autism_spectrum_quotient)
@@ -1077,6 +1212,10 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 
 **Limit (EN) —** Camouflaging also occurs in non-autistic people: a high score does not diagnose autism. What matters is the exhaustion cost.
 
+**Mentions (FR) —** © Hull et al. 2019 — CAT-Q, distribué sous licence Creative Commons CC BY ; attribution requise.
+
+**Credits (EN) —** © Hull et al. 2019 — CAT-Q, distributed under a Creative Commons CC BY licence; attribution required.
+
 - **Pour aller plus loin (FR) :** [Wikipédia — Autisme](https://fr.wikipedia.org/wiki/Autisme) · [Le CAT-Q en français — Embrace Autism](https://embrace-autism.com/cat-q-fr)
 - **Further reading (EN):** [Wikipedia — Autistic camouflaging](https://en.wikipedia.org/wiki/Autistic_camouflaging) · [The CAT-Q — Embrace Autism](https://embrace-autism.com/cat-q)
 
@@ -1093,6 +1232,10 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 **Limite (FR) —** Outil de repérage, pas diagnostic. Le diagnostic exige un entretien structuré. Si vous pensez à vous faire du mal, contactez immédiatement les urgences.
 
 **Limit (EN) —** Screening, not diagnosis. Diagnosis requires a structured interview. If you are thinking about self-harm, contact emergency services now.
+
+**Mentions (FR) —** © 2001 Mary C. Zanarini — McLean Screening Instrument for Borderline Personality Disorder (MSI-BPD).
+
+**Credits (EN) —** © 2001 Mary C. Zanarini — McLean Screening Instrument for Borderline Personality Disorder (MSI-BPD).
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Trouble de la personnalité borderline](https://fr.wikipedia.org/wiki/Trouble_de_la_personnalit%C3%A9_borderline) · [Manuels MSD — Trouble de la personnalité borderline](https://www.msdmanuals.com/fr/accueil/troubles-mentaux/troubles-de-la-personnalit%C3%A9/trouble-de-la-personnalit%C3%A9-borderline-tpb)
 - **Further reading (EN):** [Zanarini et al. 2003 — MSI-BPD (PubMed)](https://pubmed.ncbi.nlm.nih.gov/14744082/) · [NIMH — Borderline personality disorder](https://www.nimh.nih.gov/health/topics/borderline-personality-disorder)
@@ -1126,6 +1269,10 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 
 **Limit (EN) —** Measures subclinical narcissism in the general population, not narcissistic personality disorder (NPD). Traits are not a diagnosis.
 
+**Mentions (FR) —** Source : Ames, Rose & Anderson (2006), NPI-16 — Columbia University.
+
+**Credits (EN) —** Source: Ames, Rose & Anderson (2006), NPI-16 — Columbia University.
+
 - **Pour aller plus loin (FR) :** [Wikipédia — Narcissisme](https://fr.wikipedia.org/wiki/Narcissisme) · [Wikipédia — Trouble de la personnalité narcissique](https://fr.wikipedia.org/wiki/Trouble_de_la_personnalit%C3%A9_narcissique)
 - **Further reading (EN):** [NPI-16 — scale and scoring (Columbia University, PDF)](https://www.columbia.edu/~da358/npi16/npi16.pdf) · [Wikipedia — Narcissism](https://en.wikipedia.org/wiki/Narcissism)
 
@@ -1141,20 +1288,28 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 
 **Limit (EN) —** This is NOT a validated test. A clinician must establish pervasiveness, chronicity, distress and exclusion of other causes.
 
+**Mentions (FR) —** D'après les critères du DSM-5 (American Psychiatric Association, 2013) — reformulation non officielle.
+
+**Credits (EN) —** Paraphrase of DSM-5 criteria (American Psychiatric Association, 2013) — unofficial checklist.
+
 - **Pour aller plus loin (FR) :** [Wikipédia — Trouble de la personnalité narcissique](https://fr.wikipedia.org/wiki/Trouble_de_la_personnalit%C3%A9_narcissique) · [Manuels MSD — Trouble de la personnalité narcissique](https://www.msdmanuals.com/fr/accueil/troubles-mentaux/troubles-de-la-personnalit%C3%A9/trouble-de-la-personnalit%C3%A9-narcissique)
 - **Further reading (EN):** [MSD Manual — Narcissistic personality disorder](https://www.msdmanuals.com/professional/psychiatric-disorders/personality-disorders/narcissistic-personality-disorder-npd) · [Wikipedia — Narcissistic personality disorder](https://en.wikipedia.org/wiki/Narcissistic_personality_disorder)
 
 #### NSS — Spectre narcissique (30 items) / NSS — Narcissism spectrum (30 items)
 
-`nss` · 30 items
+`nss` · 30 items · **local uniquement / local only**
 
 **FR —** Le NSS (Narcissism Spectrum Scale) est une auto-évaluation de 30 items cotés de 1 à 5, en trois sous-échelles : déficit/échoïsme, narcissisme sain et narcissisme extrême. Les repères situent le score sur un spectre de 0 à 10 (35 ou plus en Déficit évoque l'échoïsme) ; c'est un outil éducatif, pas un diagnostic de trouble de la personnalité.
 
 **EN —** The NSS (Narcissism Spectrum Scale) is a 30-item self-report rated 1–5, with three subscales: deficit/echoism, healthy narcissism and extreme narcissism. Scores are placed on a 0–10 spectrum using the author's bands (for example, Deficit ≥35 indicates echoism). It is an educational self-assessment, not a diagnosis of personality disorder.
 
-**Limite (FR) —** Auto-évaluation éducative : elle ne peut pas diagnostiquer un trouble de la personnalité. Les items complets sont publiés en ligne par l'auteur et des sites tiers, avec une mention de copyright APA — à retirer avant toute diffusion publique du fichier.
+**Limite (FR) —** Auto-évaluation éducative : elle ne peut pas diagnostiquer un trouble de la personnalité.
 
-**Limit (EN) —** Educational self-report: it cannot diagnose a personality disorder. The full items are published online by the author and third-party sites with an APA copyright notice — remove them before any public distribution of the file.
+**Limit (EN) —** Educational self-report: it cannot diagnose a personality disorder.
+
+**Mentions (FR) —** © Craig Malkin — Narcissism Spectrum Scale (Rethinking Narcissism, Harper, 2015). Les items complets portent une mention de copyright APA ; reproduction publique non autorisée, retirés de la version publique.
+
+**Credits (EN) —** © Craig Malkin — Narcissism Spectrum Scale (Rethinking Narcissism, Harper, 2015). The full items carry an APA copyright notice; public reproduction is not authorized, so they are removed from the public build.
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Narcissisme](https://fr.wikipedia.org/wiki/Narcissisme) · [Wikipédia — Trouble de la personnalité narcissique](https://fr.wikipedia.org/wiki/Trouble_de_la_personnalit%C3%A9_narcissique)
 - **Further reading (EN):** [Craig Malkin — Narcissism Spectrum Scale (official test)](https://drcraigmalkin.com/test.html) · [Craig Malkin — research on the scale](https://drcraigmalkin.com/research)
@@ -1186,6 +1341,10 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 
 **Limit (EN) —** Admiration is closer to the 'healthy' side and rivalry to the 'extreme' side of Malkin's model, but neither is a diagnosis.
 
+**Mentions (FR) —** Source : Back et al. (2013), NARQ — items publiés dans l'article original (Table 1).
+
+**Credits (EN) —** Source: Back et al. (2013), NARQ — items published in the original article (Table 1).
+
 - **Pour aller plus loin (FR) :** [Wikipédia — Narcissisme](https://fr.wikipedia.org/wiki/Narcissisme) · [Wikipédia — Trouble de la personnalité narcissique](https://fr.wikipedia.org/wiki/Trouble_de_la_personnalit%C3%A9_narcissique)
 - **Further reading (EN):** [Wikipedia — Narcissism](https://en.wikipedia.org/wiki/Narcissism) · [NARQ toolbox (Back et al.)](https://www.persoc.net/Toolbox/NARQ)
 
@@ -1216,6 +1375,10 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 
 **Limit (EN) —** No official cut-off: do not turn this number into a diagnosis. It is a starting point for clinical discussion.
 
+**Mentions (FR) —** © Dr. Craig Malkin — version courte publique du Narcissism Spectrum Scale (test officiel sur drcraigmalkin.com).
+
+**Credits (EN) —** © Dr. Craig Malkin — public short form of the Narcissism Spectrum Scale (official test on drcraigmalkin.com).
+
 - **Pour aller plus loin (FR) :** [Wikipédia — Narcissisme](https://fr.wikipedia.org/wiki/Narcissisme) · [Wikipédia — Trouble de la personnalité narcissique](https://fr.wikipedia.org/wiki/Trouble_de_la_personnalit%C3%A9_narcissique)
 - **Further reading (EN):** [Wikipedia — Narcissism](https://en.wikipedia.org/wiki/Narcissism) · [Dr Craig Malkin — official Narcissism Spectrum Scale test](https://drcraigmalkin.com/test.html)
 
@@ -1223,15 +1386,19 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 
 #### CFQ-11 — Échelle de fatigue de Chalder / CFQ-11 — Chalder Fatigue Scale
 
-`cfq11` · 11 items
+`cfq11` · 11 items · **local uniquement / local only**
 
 **FR —** L'échelle de fatigue de Chalder mesure la fatigue physique et mentale des quatre dernières semaines, comparée à l'état habituel. Onze items se cotent de façon bimodale (0–11, seuil ≥4) ou Likert (0–33). La fatigue a de nombreuses causes — sommeil, dépression, hypothyroïdie, anémie, infection, médicaments, SFC/EM — qu'un score élevé ne distingue pas : ce n'est pas un diagnostic.
 
 **EN —** The Chalder Fatigue Scale measures physical and mental fatigue over the past four weeks, compared with the usual state. Eleven items can be scored bimodally (0–11, cut-off ≥4) or on a Likert scale (0–33). Fatigue has many causes — sleep, depression, hypothyroidism, anaemia, infection, medication, CFS/ME — and a high score cannot tell them apart: it is not a diagnosis.
 
-**Limite (FR) —** La fatigue a de nombreuses causes : manque de sommeil, dépression, hypothyroïdie, anémie, infection, médicaments, SFC/EM. Un score élevé ne distingue pas ces causes et ne pose pas de diagnostic. © Cella & Chalder 2010 — items reproduits à des fins d'information ; retirez-les avant une publication publique.
+**Limite (FR) —** La fatigue a de nombreuses causes : manque de sommeil, dépression, hypothyroïdie, anémie, infection, médicaments, SFC/EM. Un score élevé ne distingue pas ces causes et ne pose pas de diagnostic.
 
-**Limit (EN) —** Fatigue has many causes: lack of sleep, depression, hypothyroidism, anaemia, infection, medication, CFS/ME. A high score cannot distinguish them and is not a diagnosis. © Cella & Chalder 2010 — items reproduced for information only; remove before public hosting.
+**Limit (EN) —** Fatigue has many causes: lack of sleep, depression, hypothyroidism, anaemia, infection, medication, CFS/ME. A high score cannot distinguish them and is not a diagnosis.
+
+**Mentions (FR) —** © Cella & Chalder 2010 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
+
+**Credits (EN) —** © Cella & Chalder 2010 — items not licensed for public reproduction; removed from the public build.
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Syndrome de fatigue chronique](https://fr.wikipedia.org/wiki/Syndrome_de_fatigue_chronique) · [Échelle de fatigue de Chalder (PDF)](https://fmcaction.org/ressources/sommeil/echelle-de-fatigue-chalder.pdf)
 - **Further reading (EN):** [Wikipedia — Chronic fatigue syndrome](https://en.wikipedia.org/wiki/Chronic_fatigue_syndrome) · [NICE guideline NG206 — ME/CFS](https://www.nice.org.uk/guidance/ng206)
@@ -1240,30 +1407,38 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 
 #### DAR-5 — Colère et agressivité / DAR-5 — Anger and aggression
 
-`dar5` · 5 items
+`dar5` · 5 items · **local uniquement / local only**
 
 **FR —** Le DAR-5 mesure la colère des quatre dernières semaines : fréquence, intensité, durée, envie d'agresser et effet sur les relations. Les 5 réponses cotées de 1 à 5 donnent 5 à 25 ; au-delà de 12, une prise en charge peut se discuter. Il décrit une colère ressentie, pas un trouble ni un danger, et le seuil varie selon les populations.
 
 **EN —** The DAR-5 measures anger over the past four weeks: frequency, intensity, duration, urge to lash out and impact on relationships. The 5 answers, rated 1–5, are summed for a score of 5–25; above 12, anger may warrant clinical attention. This score describes felt anger, not a disorder or a danger, and the cut-off varies across populations.
 
-**Limite (FR) —** Ce score mesure la colère ressentie, pas un trouble ni un danger. Une envie de frapper (item 4) est un signal d'alerte à discuter, pas un passage à l'acte. Le seuil ≥12 est indicatif et varie selon les populations (militaires, patients TSPT). © Forbes et al. — items reproduits à des fins d'information ; retirez-les avant une publication publique.
+**Limite (FR) —** Ce score mesure la colère ressentie, pas un trouble ni un danger. Une envie de frapper (item 4) est un signal d'alerte à discuter, pas un passage à l'acte. Le seuil ≥12 est indicatif et varie selon les populations (militaires, patients TSPT).
 
-**Limit (EN) —** This score measures felt anger, not a disorder or a danger. Wanting to hit someone (item 4) is a warning sign to discuss, not an action. The ≥12 cut-off is indicative and varies across populations (military, PTSD patients). © Forbes et al. — items reproduced for information only; remove before public hosting.
+**Limit (EN) —** This score measures felt anger, not a disorder or a danger. Wanting to hit someone (item 4) is a warning sign to discuss, not an action. The ≥12 cut-off is indicative and varies across populations (military, PTSD patients).
+
+**Mentions (FR) —** © Forbes et al. 2014 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
+
+**Credits (EN) —** © Forbes et al. 2014 — items not licensed for public reproduction; removed from the public build.
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Colère](https://fr.wikipedia.org/wiki/Col%C3%A8re) · [Test de colère DAR-5 — Sessio](https://sessio.health/fr/tests/test-de-colere)
 - **Further reading (EN):** [Wikipedia — Anger](https://en.wikipedia.org/wiki/Anger) · [NovoPsych — DAR-5](https://novopsych.com/assessments/trauma/dar-5)
 
 #### BPAQ — Agressivité / BPAQ — Aggression
 
-`bpaq` · 29 items
+`bpaq` · 29 items · **local uniquement / local only**
 
 **FR —** Le BPAQ évalue les tendances agressives selon quatre dimensions : agression physique, agression verbale, colère et hostilité. Le score total va de 29 à 145 et s'interprète par comparaison à des normes d'âge et de sexe, sans seuil diagnostique. Il décrit des tendances, pas un danger ni un diagnostic.
 
 **EN —** The BPAQ assesses aggressive tendencies along four dimensions: physical aggression, verbal aggression, anger and hostility. The total score ranges from 29 to 145 and is interpreted against age and sex norms, with no diagnostic cut-off. It describes tendencies, not danger, and is not a diagnosis.
 
-**Limite (FR) —** Ce score décrit des tendances, pas un danger : dire ce qu'on pense n'est pas une agression. Les items sont protégés par copyright (© Buss & Perry 1992) et reproduits ici à des fins d'information, à retirer avant publication publique.
+**Limite (FR) —** Ce score décrit des tendances, pas un danger : dire ce qu'on pense n'est pas une agression.
 
-**Limit (EN) —** This score describes tendencies, not danger: speaking your mind is not aggression. Items are copyrighted (© Buss & Perry 1992) and reproduced here for information only, remove before public hosting.
+**Limit (EN) —** This score describes tendencies, not danger: speaking your mind is not aggression.
+
+**Mentions (FR) —** © Buss & Perry 1992 — items protégés par copyright ; reproduction publique non autorisée, retirés de la version publique.
+
+**Credits (EN) —** © Buss & Perry 1992 — copyrighted items; not licensed for public reproduction, removed from the public build.
 
 - **Pour aller plus loin (FR) :** [Agressivité — Wikipédia](https://fr.wikipedia.org/wiki/Agressivit%C3%A9) · [Colère — Wikipédia](https://fr.wikipedia.org/wiki/Col%C3%A8re)
 - **Further reading (EN):** [Aggression — Wikipedia](https://en.wikipedia.org/wiki/Aggression) · [Anger — American Psychological Association](https://www.apa.org/topics/anger)
@@ -1272,15 +1447,19 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 
 #### CPQ-12 — Perfectionnisme clinique / CPQ-12 — Clinical perfectionism
 
-`cpq` · 12 items
+`cpq` · 12 items · **local uniquement / local only**
 
 **FR —** Le CPQ mesure le perfectionnisme clinique : efforts extrêmes vers des standards élevés, autodévaluation après un échec et évitement des situations d'échec. Ses 12 items cotés de 1 à 4 (deux inversés) donnent 12 à 48 ; un seuil de 30 sert de repère de recherche. Viser l'excellence n'est pas un trouble : ce qui compte est la souffrance et l'évitement.
 
 **EN —** The CPQ measures clinical perfectionism: extreme effort to meet high standards, self-criticism after failure and avoidance of failure situations. Its 12 items, rated 1–4 (two reverse-scored), give a total of 12–48; a cut-off of 30 serves as a research benchmark. Striving for excellence is not a disorder: what matters is the distress and avoidance it causes.
 
-**Limite (FR) —** Viser l'excellence n'est pas un trouble. Ce qui compte, c'est la souffrance, la perte de temps et l'évitement que cela entraîne. Le CPQ est une échelle de recherche publiée sans licence formelle : © Fairburn, Cooper & Shafran 2003 — items reproduits à des fins d'information ; retirez-les avant une publication publique.
+**Limite (FR) —** Viser l'excellence n'est pas un trouble. Ce qui compte, c'est la souffrance, la perte de temps et l'évitement que cela entraîne. Le CPQ est une échelle de recherche publiée sans licence formelle :
 
-**Limit (EN) —** Striving for excellence is not a disorder. What matters is the distress, time lost and avoidance it causes. The CPQ is a research scale with no formal licence: © Fairburn, Cooper & Shafran 2003 — items reproduced for information only; remove before public hosting.
+**Limit (EN) —** Striving for excellence is not a disorder. What matters is the distress, time lost and avoidance it causes. The CPQ is a research scale with no formal licence:
+
+**Mentions (FR) —** © Fairburn, Cooper & Shafran 2003 — échelle de recherche sans licence formelle ; reproduction publique non autorisée, retirée de la version publique.
+
+**Credits (EN) —** © Fairburn, Cooper & Shafran 2003 — research scale with no formal licence; not licensed for public reproduction, removed from the public build.
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Perfectionnisme](https://fr.wikipedia.org/wiki/Perfectionnisme)
 - **Further reading (EN):** [Wikipedia — Perfectionism (psychology)](https://en.wikipedia.org/wiki/Perfectionism_(psychology)) · [PsyTests — Clinical Perfectionism Questionnaire (CPQ)](https://psytests.org/trait/cpqen-bl.html)
@@ -1293,9 +1472,13 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 
 **EN —** The BFI-10 measures the Big Five personality traits in 10 items: extraversion, agreeableness, conscientiousness, emotional stability and openness. Each trait is the mean of 2 items rated 1–5 (some reversed); the displayed score is neuroticism, with all five traits detailed in the result. With 2 items per trait, it gives an overview, not a reliable profile, without a clinical cut-off.
 
-**Limite (FR) —** Avec seulement 2 items par trait, ce test donne un aperçu, pas un profil fiable : la fidélité est plus faible que celle du BFI complet (44 items). Il n'existe pas de seuil clinique : un trait n'est ni bon ni mauvais en soi. © Rammstedt & John 2007 — items reproduits à des fins d'information.
+**Limite (FR) —** Avec seulement 2 items par trait, ce test donne un aperçu, pas un profil fiable : la fidélité est plus faible que celle du BFI complet (44 items). Il n'existe pas de seuil clinique : un trait n'est ni bon ni mauvais en soi.
 
-**Limit (EN) —** With only 2 items per trait, this gives an overview, not a reliable profile: reliability is lower than the full 44-item BFI. There is no clinical cut-off: a trait is neither good nor bad in itself. © Rammstedt & John 2007 — items reproduced for information only.
+**Limit (EN) —** With only 2 items per trait, this gives an overview, not a reliable profile: reliability is lower than the full 44-item BFI. There is no clinical cut-off: a trait is neither good nor bad in itself.
+
+**Mentions (FR) —** © Rammstedt & John 2007 — BFI-10. Items reproduits à des fins d'information.
+
+**Credits (EN) —** © Rammstedt & John 2007 — BFI-10. Items reproduced for information purposes.
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Modèle des Big Five (psychologie)](https://fr.wikipedia.org/wiki/Big_Five_(psychologie)) · [Wikipédia — Personnalité](https://fr.wikipedia.org/wiki/Personnalit%C3%A9)
 - **Further reading (EN):** [Wikipedia — Big Five personality traits](https://en.wikipedia.org/wiki/Big_Five_personality_traits) · [Psychology Today — Big 5 Personality Traits](https://www.psychologytoday.com/us/basics/big-5-personality-traits)
@@ -1319,15 +1502,19 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 
 #### PCS — Catastrophisation de la douleur / PCS — Pain catastrophizing
 
-`pcs` · 13 items
+`pcs` · 13 items · **local uniquement / local only**
 
 **FR —** Le PCS mesure les pensées qui amplifient la douleur, réparties en rumination, amplification et impuissance. Les treize items cotés de 0 à 4 donnent un total de 0 à 52, avec un seuil de 30 souvent utilisé ; un score élevé prédit une douleur plus intense et plus invalidante. Il ne dit rien de la cause de la douleur : souffrir n'est pas imaginer.
 
 **EN —** The PCS measures thoughts that amplify pain, split into rumination, magnification and helplessness. Thirteen items rated 0 to 4 give a total from 0 to 52, with a cut-off of 30 often used; a high score predicts more intense and disabling pain. It says nothing about the cause of pain: hurting does not mean imagining it.
 
-**Limite (FR) —** Ce score ne mesure pas la cause de la douleur, mais la manière dont vous y répondez : un score élevé ne veut pas dire que la douleur est « imaginaire ». © 1995 Michael J. L. Sullivan — diffusion via Mapi Research Trust, autorisation requise pour toute reproduction ; items reproduits à des fins d'information, à retirer avant publication publique.
+**Limite (FR) —** Ce score ne mesure pas la cause de la douleur, mais la manière dont vous y répondez : un score élevé ne veut pas dire que la douleur est « imaginaire ».
 
-**Limit (EN) —** This score does not measure the cause of pain but how you respond to it: a high score does not mean the pain is 'imaginary'. © 1995 Michael J. L. Sullivan — distributed via Mapi Research Trust, permission required for reproduction; items reproduced for information only, remove before public hosting.
+**Limit (EN) —** This score does not measure the cause of pain but how you respond to it: a high score does not mean the pain is 'imaginary'.
+
+**Mentions (FR) —** © 1995 Michael J. L. Sullivan — diffusion via Mapi Research Trust, autorisation requise pour toute reproduction ; items retirés de la version publique.
+
+**Credits (EN) —** © 1995 Michael J. L. Sullivan — distributed via Mapi Research Trust, permission required for any reproduction; items removed from the public build.
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Douleur chronique](https://fr.wikipedia.org/wiki/Douleur_chronique) · [Inserm — Douleur](https://www.inserm.fr/dossier/douleur/)
 - **Further reading (EN):** [Wikipedia — Pain catastrophizing](https://en.wikipedia.org/wiki/Pain_catastrophizing) · [Shirley Ryan AbilityLab — Pain Catastrophizing Scale](https://www.sralab.org/rehabilitation-measures/pain-catastrophizing-scale)
@@ -1385,15 +1572,19 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 
 #### CRT — Test de réflexion cognitive / CRT — Cognitive Reflection Test
 
-`crt` · 3 items
+`crt` · 3 items · **local uniquement / local only**
 
 **FR —** Le CRT (Frederick, 2005) évalue la tendance à remettre en question une réponse intuitive en trois problèmes dont la réponse spontanée est fausse. Le score va de 0 à 3 ; un score élevé suggère une pensée plus réfléchie. Très court, il est sensible à la familiarité (beaucoup de personnes connaissent déjà les réponses) et comporte une part de numératie : ce n'est ni un test de QI ni un diagnostic.
 
 **EN —** The CRT (Frederick, 2005) assesses the tendency to question an intuitive answer through three problems whose spontaneous response is wrong. Scores range from 0 to 3; a higher score suggests more reflective thinking. Very short, it is sensitive to familiarity (many people already know the answers) and involves numeracy: it is neither an IQ test nor a diagnosis.
 
-**Limite (FR) —** Le CRT est très court et sensible à la familiarité : une personne qui a vu les réponses aura un score élevé sans être plus intelligente. Il contient aussi une part de numératie. © Shane Frederick 2005 — items très largement diffusés ; retirez-les avant une publication publique.
+**Limite (FR) —** Le CRT est très court et sensible à la familiarité : une personne qui a vu les réponses aura un score élevé sans être plus intelligente. Il contient aussi une part de numératie.
 
-**Limit (EN) —** The CRT is very short and sensitive to familiarity: someone who has seen the answers will score high without being more intelligent. It also has a numeracy component. © Shane Frederick 2005 — widely reproduced items; remove before public hosting.
+**Limit (EN) —** The CRT is very short and sensitive to familiarity: someone who has seen the answers will score high without being more intelligent. It also has a numeracy component.
+
+**Mentions (FR) —** © Shane Frederick 2005 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
+
+**Credits (EN) —** © Shane Frederick 2005 — items not licensed for public reproduction; removed from the public build.
 
 - **Pour aller plus loin (FR) :** [Test de réflexion cognitive — Wikipédia](https://fr.wikipedia.org/wiki/Test_de_r%C3%A9flexion_cognitive)
 - **Further reading (EN):** [Cognitive reflection test — Wikipedia](https://en.wikipedia.org/wiki/Cognitive_reflection_test) · [Dual process theory — Wikipedia](https://en.wikipedia.org/wiki/Dual_process_theory)
@@ -1445,30 +1636,38 @@ Ces tests reproduisent des items dont la fiche signale une protection ou une con
 
 #### TEIQue-SF — Intelligence émotionnelle (trait) / TEIQue-SF — Trait emotional intelligence
 
-`teiquesf` · 30 items
+`teiquesf` · 30 items · **local uniquement / local only**
 
 **FR —** Le TEIQue-SF est la version courte (30 items) du questionnaire d'intelligence émotionnelle trait de Petrides, qui mesure la perception que l'on a de ses propres compétences émotionnelles. Chaque item est coté de 1 à 7, certains inversés, et le score global est la moyenne des 30 items ; la version courte ne donnerait qu'un score global fiable. C'est une auto-perception, pas une aptitude objective : ce n'est pas un diagnostic et ce score ne se confond pas avec un test d'aptitude comme le MSCEIT.
 
 **EN —** The TEIQue-SF is the 30-item short form of Petrides' Trait Emotional Intelligence Questionnaire, measuring how people perceive their own emotional abilities. Items are rated 1–7, with some reversed, and the global score is the mean of the 30 items; the short form is described as reliably yielding only this global score. It reflects self-perception, not objective ability: it is not a diagnosis and should not be confused with an ability test such as the MSCEIT.
 
-**Limite (FR) —** Ce score mesure une auto-perception, pas une habileté objective : on peut se croire doué et ne pas l'être, ou l'inverse. Il ne faut pas le confondre avec un test d'aptitude comme le MSCEIT. © K. V. Petrides — tout usage commercial ou œuvre dérivée est interdit sans autorisation ; items reproduits à des fins d'information, à retirer avant publication publique.
+**Limite (FR) —** Ce score mesure une auto-perception, pas une habileté objective : on peut se croire doué et ne pas l'être, ou l'inverse. Il ne faut pas le confondre avec un test d'aptitude comme le MSCEIT.
 
-**Limit (EN) —** This score measures self-perception, not objective ability: you may believe you are skilled and not be, or vice versa. It must not be confused with an ability test such as MSCEIT. © K. V. Petrides — all commercial use or derivative works are prohibited without permission; items reproduced for information only, remove before public hosting.
+**Limit (EN) —** This score measures self-perception, not objective ability: you may believe you are skilled and not be, or vice versa. It must not be confused with an ability test such as MSCEIT.
+
+**Mentions (FR) —** © K. V. Petrides — TEIQue-SF. Tout usage commercial ou œuvre dérivée est interdit sans autorisation ; reproduction publique des items non autorisée, retirés de la version publique.
+
+**Credits (EN) —** © K. V. Petrides — TEIQue-SF. Commercial use or derivative works are prohibited without permission; public reproduction of the items is not authorized, so they are removed from the public build.
 
 - **Pour aller plus loin (FR) :** [Intelligence émotionnelle — Wikipédia](https://fr.wikipedia.org/wiki/Intelligence_%C3%A9motionnelle)
 - **Further reading (EN):** [Trait emotional intelligence — Wikipedia](https://en.wikipedia.org/wiki/Trait_emotional_intelligence) · [TEIQue — London Psychometric Laboratory (psychometriclab.com)](https://psychometriclab.com/)
 
 #### WLEIS — Intelligence émotionnelle au travail / WLEIS — Emotional intelligence at work
 
-`wleis` · 16 items
+`wleis` · 16 items · **local uniquement / local only**
 
 **FR —** Le WLEIS évalue l'intelligence émotionnelle au travail en quatre dimensions : percevoir ses émotions et celles des autres, les utiliser et les réguler. Chaque dimension est cotée de 4 à 20, et le score affiché est la moyenne des 16 items (1 à 5). Sans seuil clinique, ce test mesure une auto-perception, pas une aptitude : ce n'est pas un diagnostic.
 
 **EN —** The WLEIS assesses emotional intelligence at work across four dimensions: perceiving one's own and others' emotions, using emotions and regulating them. Each dimension is scored from 4 to 20, and the displayed score is the mean of the 16 items (1 to 5). With no clinical cut-off, it measures self-perception rather than ability: it is not a diagnosis.
 
-**Limite (FR) —** C'est une auto-perception, pas un test d'aptitude : contrairement au MSCEIT, il n'y a pas de bonne ou mauvaise réponse. Développé auprès de salariés, il est surtout pertinent en contexte professionnel. © Wong & Law 2002 — items reproduits à des fins d'information ; retirez-les avant une publication publique.
+**Limite (FR) —** C'est une auto-perception, pas un test d'aptitude : contrairement au MSCEIT, il n'y a pas de bonne ou mauvaise réponse. Développé auprès de salariés, il est surtout pertinent en contexte professionnel.
 
-**Limit (EN) —** This is self-perception, not an ability test: unlike MSCEIT, there are no right or wrong answers. Developed with employees, it is mainly relevant at work. © Wong & Law 2002 — items reproduced for information only; remove before public hosting.
+**Limit (EN) —** This is self-perception, not an ability test: unlike MSCEIT, there are no right or wrong answers. Developed with employees, it is mainly relevant at work.
+
+**Mentions (FR) —** © Wong & Law 2002 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.
+
+**Credits (EN) —** © Wong & Law 2002 — items not licensed for public reproduction; removed from the public build.
 
 - **Pour aller plus loin (FR) :** [Intelligence émotionnelle — Wikipédia](https://fr.wikipedia.org/wiki/Intelligence_%C3%A9motionnelle) · [Régulation émotionnelle — Wikipédia](https://fr.wikipedia.org/wiki/R%C3%A9gulation_%C3%A9motionnelle)
 - **Further reading (EN):** [Emotional intelligence — Wikipedia](https://en.wikipedia.org/wiki/Emotional_intelligence) · [Emotional Intelligence — Psychology Today](https://www.psychologytoday.com/us/basics/emotional-intelligence)

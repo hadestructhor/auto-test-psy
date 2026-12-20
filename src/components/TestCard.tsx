@@ -28,6 +28,11 @@ export function TestCard({ test, done, onStart }: Props) {
             </Badge>
           )}
           {isInfo && <Badge variant="outline" className="font-normal">{t('common.info')}</Badge>}
+          {test.restricted && (
+            <Badge variant="outline" className="border-amber-300 bg-amber-50 font-normal text-amber-800">
+              {t('test.localOnly')}
+            </Badge>
+          )}
         </div>
         <CardTitle className="text-base leading-snug">{txt(test.name, lang)}</CardTitle>
         <CardDescription className="line-clamp-2">{txt(test.desc, lang)}</CardDescription>

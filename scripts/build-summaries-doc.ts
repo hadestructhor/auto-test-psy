@@ -52,20 +52,21 @@ push(
   '',
   '---',
   '',
-  '## Mentions copyright et permissions / Copyright and permission notes',
+  '## Mentions et droits / Credits and permissions',
   '',
-  'Ces tests reproduisent des items dont la fiche signale une protection ou une condition d\'usage.',
-  'À vérifier avant toute diffusion publique du dépôt ou du site. / These tests reproduce items whose entry notes copyright or usage conditions. Review before any public release.',
+  '### Tests réservés à l\'usage local / Local-only tests',
+  '',
+  'Ces tests reproduisent des items protégés ou soumis à autorisation. Ils sont disponibles avec `bun dev` (et `VITE_SHOW_RESTRICTED_TESTS=true`), mais exclus du build public pour GitHub Pages. / These tests reproduce copyrighted or permission-only items. They are available in `bun dev` (and `VITE_SHOW_RESTRICTED_TESTS=true`) but excluded from the public GitHub Pages build.',
   '',
   ...tests
-    .filter(
-      (t) =>
-        t.items.length > 0 &&
-        /retirez|publication publique|public release|remove them|remove the items|autorisation|permission|reproduction|non commercial|non-commercial|usage non commercial|usage gratuit|copyright|©/i.test(
-          `${txt(t.limit, 'fr')} ${txt(t.limit, 'en')}`,
-        ),
-    )
-    .map((t) => `- \`${t.id}\` — ${txt(t.name, 'fr')} : ${txt(t.limit, 'fr')}`),
+    .filter((t) => t.restricted)
+    .map((t) => `- \`${t.id}\` — ${txt(t.name, 'fr')} : ${txt(t.credit, 'fr')}`),
+  '',
+  '### Tests publics avec mention / Public tests with a credit notice',
+  '',
+  ...tests
+    .filter((t) => !t.restricted && t.credit)
+    .map((t) => `- \`${t.id}\` — ${txt(t.name, 'fr')} : ${txt(t.credit, 'fr')}`),
   '',
   '---',
   '',
@@ -82,7 +83,9 @@ for (const category of categories) {
     push(
       `#### ${txt(test.name, 'fr')} / ${txt(test.name, 'en')}`,
       '',
-      `\`${test.id}\` · ${test.items.length ? `${test.items.length} items` : 'fiche / information sheet'}`,
+      `\`${test.id}\` · ${test.items.length ? `${test.items.length} items` : 'fiche / information sheet'}${
+        test.restricted ? ' · **local uniquement / local only**' : ''
+      }`,
       '',
       `**FR —** ${s?.summary.fr ?? ''}`,
       '',
@@ -93,6 +96,9 @@ for (const category of categories) {
       `**Limit (EN) —** ${txt(test.limit, 'en')}`,
       '',
     )
+    if (test.credit) {
+      push(`**Mentions (FR) —** ${txt(test.credit, 'fr')}`, '', `**Credits (EN) —** ${txt(test.credit, 'en')}`, '')
+    }
     if (s) {
       push(
         '- **Pour aller plus loin (FR) :** ' +

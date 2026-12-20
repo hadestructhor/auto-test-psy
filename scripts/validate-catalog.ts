@@ -49,6 +49,21 @@ for (const test of tests) {
     if (!v) fail(`${test.id}: missing ${key}`)
     else if (typeof v === 'object' && (!v.fr || !v.en)) fail(`${test.id}: ${key} not bilingual`)
   }
+  if (test.credit) {
+    if (typeof test.credit === 'object' && (!test.credit.fr || !test.credit.en)) {
+      fail(`${test.id}: credit not bilingual`)
+    }
+  }
+  if (test.restricted) {
+    if (test.items.length === 0) fail(`${test.id}: info-only sheets should not be restricted`)
+    if (!test.credit) fail(`${test.id}: restricted test needs a credit/permission notice`)
+  }
+  if (test.items.length > 0 && !test.credit) {
+    const rights = JSON.stringify({ limit: test.limit, desc: test.desc, source: test.source ?? '' })
+    if (/©|retirez|remove before|not licensed|reproduction (autorisée|interdite)/i.test(rights)) {
+      fail(`${test.id}: copyright notice found but no credit field`)
+    }
+  }
 
   if (test.items.length === 0) continue
 
@@ -100,4 +115,7 @@ if (issues.length) {
   for (const issue of issues) console.error('  - ' + issue)
   process.exit(1)
 }
-console.log(`✓ catalogue OK: ${tests.length} tests, ${categoriesById.size} categories, ${Object.keys(summaries).length} summaries`)
+const restricted = tests.filter((t) => t.restricted)
+console.log(
+  `✓ catalogue OK: ${tests.length} tests (${restricted.length} local-only, ${tests.length - restricted.length} public), ${categoriesById.size} categories, ${Object.keys(summaries).length} summaries`,
+)

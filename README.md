@@ -94,6 +94,8 @@ français et en anglais : 0 écart).
   max: number,                      // valeur affichée à côté du score
   bands?: [{ u, labelFr?, labelEn?, tFr, tEn }],
   desc / what / limit: { fr, en } | "string",
+  credit?: { fr, en },              // mention de droits / attribution (affichée)
+  restricted?: true,                // copyrighté : local seulement, exclu du build public
   links: [["Libellé", "https://…"]]
 }
 ```
@@ -102,6 +104,8 @@ français et en anglais : 0 écart).
 
 1. Ajoutez l'entrée dans `src/data/tests.json` (voir le modèle ci-dessus), avec
    `optionsFr`, `textFr` et une clé `values` de la même longueur que les options.
+   Ajoutez `credit` si le test a une mention de droits et `restricted: true` s'il
+   ne peut pas être diffusé publiquement.
 2. Ajoutez sa durée dans `src/data/time.json`, son interprétation dans
    `src/data/meanings.json`, un résumé bilingue et des liens FR/EN dans
    `src/data/summaries.json`, et si besoin un thème dans `categories.json`.
@@ -120,11 +124,38 @@ NHS, NIMH, OMS, sources officielles…). Ils s'affichent sur la fiche du test
 (« En bref » et « Pour aller plus loin »), sont inclus dans l'export catalogue
 et sont repris dans `docs/test-summaries.md`.
 
-Pour le NSS (30 items) et le NSS court (9 items), la fiche affiche aussi le
-guide du spectre narcissique de Craig Malkin (`src/data/nss-guide.json`) :
-trois sous-échelles — **ND** (déficits de narcissisme / échoïsme), **HN**
-(narcissisme sain), **EN** (narcissisme extrême) — et les degrés du spectre
-0–10 (abstinence, habitude, modération, habitude, addiction).
+Pour le NSS court (9 items, test public officiel de Craig Malkin) et le NSS
+complet (30 items, local uniquement), la fiche affiche aussi le guide du spectre
+narcissique (`src/data/nss-guide.json`) : trois sous-échelles — **ND**
+(déficits de narcissisme / échoïsme), **HN** (narcissisme sain), **EN**
+(narcissisme extrême) — et les degrés du spectre 0–10 (abstinence, habitude,
+modération, habitude, addiction).
+
+## Mentions de droits et tests locaux
+
+Chaque test qui a une mention de droits ou d'attribution a un champ `credit`
+bilingue, affiché dans la fiche sous **« Mentions et droits »** (©, licence,
+citation requise, domaine public, etc.).
+
+Les tests dont les items ne peuvent pas être diffusés publiquement (copyright,
+autorisation requise, usage recherche/clinique seulement) portent
+`restricted: true` : **25 tests** aujourd'hui, dont le NSS complet (30 items),
+l'AQ-10/AQ-50, l'EQ-10/EQ-40, le TEIQue-SF, le BPAQ, le PCS, le TAI, le SIR, etc.
+
+Le build est piloté par un feature flag, `VITE_SHOW_RESTRICTED_TESTS` :
+
+| Commande | Tests restreints |
+| --- | --- |
+| `bun dev` | inclus (défaut en développement) |
+| `bun run build` | **exclus** du bundle public (défaut en production) |
+| `VITE_SHOW_RESTRICTED_TESTS=false bun dev` | masqués aussi en local |
+| `VITE_SHOW_RESTRICTED_TESTS=true bun run build` | inclus dans un build de test local |
+
+Le plugin Vite (`vite.config.ts`) filtre `tests.json` au chargement : les items
+restreints ne sont pas seulement masqués, ils sont absents du JavaScript de
+`dist/`. `bun run check`, `bun run docs` et le test de fumée travaillent sur le
+catalogue complet ; le test de fumée vérifie que le build public contient
+**65 tests** (90 − 25) et que le NSS 30 items est bien absent.
 
 ## Profils et stockage
 
@@ -171,13 +202,14 @@ bun run build
 - **Publication directe** : `bunx gh-pages -d dist` (pousse le dossier construit
   sur la branche `gh-pages`), puis choisir cette branche dans Settings → Pages.
 
-> **Avant de rendre le dépôt ou le site public** : plusieurs questionnaires
-> reproduisent des items protégés par copyright. Leur fiche contient la mention
-> correspondante (par ex. « à retirer avant publication publique »). Ces
-> avertissements informent mais ne remplacent pas une autorisation : pour une
-> diffusion publique, il faut soit retirer/remplacer ces items, soit obtenir les
-> autorisations nécessaires. Le détail figure dans `docs/test-summaries.md` et
-> dans le champ `limit` de chaque test.
+> **Droits et diffusion publique** : les 25 tests `restricted` (items sous
+> copyright ou soumis à autorisation, dont le NSS complet 30 items) sont
+> automatiquement exclus du build de production ; leurs items ne sont pas dans
+> `dist/`. Les 65 tests publics restent disponibles avec leurs mentions
+> (`credit`). Avant de rendre le dépôt public, vérifie aussi les fiches sans
+> items qui citent des instruments protégés (BPI, PANAS, PG-13, CDS, MISS…) :
+> elles ne reproduisent aucun item, mais leur texte de limite mentionne les
+> conditions d'utilisation. Le détail est dans `docs/test-summaries.md`.
 
 Les profils et résultats sont stockés par origine dans le `localStorage` :
 changer d'adresse (local → GitHub Pages) ne les transfère pas. Exportez-les en
@@ -186,6 +218,7 @@ JSON puis réimportez-les depuis **À propos → Importer des résultats**.
 ## Provenance et limites
 
 - Page d'origine conservée : `/home/hades/auto-test.html`.
-- Les questionnaires citent leurs auteurs et des sources ; plusieurs sont
-  protégés par copyright (voir chaque fiche dans l'application).
+- Les questionnaires citent leurs auteurs et des sources ; 45 tests portent une
+  mention `credit` (dont 25 `restricted` visibles uniquement en local) et les
+  autres sont libres ou du domaine public (voir chaque fiche dans l'application).
 - Aucune donnée n'est transmise : les profils et résultats restent sur la machine.

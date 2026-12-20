@@ -428,7 +428,11 @@
         "Souvent",
         "Très souvent"
       ]
-    ]
+    ],
+    "credit": {
+      "fr": "© WHO 2003 — ASRS v1.1 (Kessler et al., 2005).",
+      "en": "© WHO 2003 — ASRS v1.1 (Kessler et al., 2005)."
+    }
   },
   {
     "id": "wurs25",
@@ -1183,7 +1187,12 @@
         "Plutôt pas d'accord",
         "Pas du tout d'accord"
       ]
-    ]
+    ],
+    "restricted": true,
+    "credit": {
+      "fr": "© Autism Research Centre, Université de Cambridge — AQ-10 (Baron-Cohen et al., 2012). Usage libre pour la recherche non commerciale avec attribution ; reproduction publique non autorisée, retiré de la version publique.",
+      "en": "© Autism Research Centre, University of Cambridge — AQ-10 (Baron-Cohen et al., 2012). Free for non-commercial research with attribution; not licensed for public reproduction, removed from the public build."
+    }
   },
   {
     "id": "aq50",
@@ -2060,7 +2069,12 @@
         "Plutôt pas d'accord",
         "Pas du tout d'accord"
       ]
-    ]
+    ],
+    "restricted": true,
+    "credit": {
+      "fr": "© Autism Research Centre, Université de Cambridge — AQ-50 (Baron-Cohen et al., 2001). Usage libre pour la recherche non commerciale avec attribution ; reproduction publique non autorisée, retiré de la version publique.",
+      "en": "© Autism Research Centre, University of Cambridge — AQ-50 (Baron-Cohen et al., 2001). Free for non-commercial research with attribution; not licensed for public reproduction, removed from the public build."
+    }
   },
   {
     "id": "raads-r",
@@ -3689,7 +3703,11 @@
         "Oui",
         "Non"
       ]
-    ]
+    ],
+    "credit": {
+      "fr": "© 2001 Mary C. Zanarini — McLean Screening Instrument for Borderline Personality Disorder (MSI-BPD).",
+      "en": "© 2001 Mary C. Zanarini — McLean Screening Instrument for Borderline Personality Disorder (MSI-BPD)."
+    }
   },
   {
     "id": "npi16",
@@ -4025,7 +4043,11 @@
         "Je suis plus compétent que les autres",
         "J'ai beaucoup à apprendre des autres"
       ]
-    ]
+    ],
+    "credit": {
+      "fr": "Source : Ames, Rose & Anderson (2006), NPI-16 — Columbia University.",
+      "en": "Source: Ames, Rose & Anderson (2006), NPI-16 — Columbia University."
+    }
   },
   {
     "id": "npdcheck",
@@ -4204,7 +4226,11 @@
         "Oui, cela me correspond",
         "Non, cela ne me correspond pas"
       ]
-    ]
+    ],
+    "credit": {
+      "fr": "D'après les critères du DSM-5 (American Psychiatric Association, 2013) — reformulation non officielle.",
+      "en": "Paraphrase of DSM-5 criteria (American Psychiatric Association, 2013) — unofficial checklist."
+    }
   },
   {
     "id": "nss",
@@ -4621,8 +4647,8 @@
       "en": "30 items rated 1–5. Subscales: Deficit (1–10, mean 28), Healthy (11–20, mean 39), Extreme (21–30, mean 27). Bands: Deficit ≥35 = echoism; Healthy ≥43 = healthy centre; Extreme 35–41 ≈ 7, ≥42 ≈ 8 on the 0–10 spectrum. High Deficit AND High Extreme suggests introverted narcissism."
     },
     "limit": {
-      "fr": "Auto-évaluation éducative : elle ne peut pas diagnostiquer un trouble de la personnalité. Les items complets sont publiés en ligne par l'auteur et des sites tiers, avec une mention de copyright APA — à retirer avant toute diffusion publique du fichier.",
-      "en": "Educational self-report: it cannot diagnose a personality disorder. The full items are published online by the author and third-party sites with an APA copyright notice — remove them before any public distribution of the file."
+      "fr": "Auto-évaluation éducative : elle ne peut pas diagnostiquer un trouble de la personnalité.",
+      "en": "Educational self-report: it cannot diagnose a personality disorder."
     },
     "links": [
       [
@@ -4853,7 +4879,12 @@
         "4 D'accord",
         "5 Tout à fait d'accord"
       ]
-    ]
+    ],
+    "restricted": true,
+    "credit": {
+      "fr": "© Craig Malkin — Narcissism Spectrum Scale (Rethinking Narcissism, Harper, 2015). Les items complets portent une mention de copyright APA ; reproduction publique non autorisée, retirés de la version publique.",
+      "en": "© Craig Malkin — Narcissism Spectrum Scale (Rethinking Narcissism, Harper, 2015). The full items carry an APA copyright notice; public reproduction is not authorized, so they are removed from the public build."
+    }
   },
   {
     "id": "hsns",
@@ -5579,7 +5610,11 @@
         "5 Plutôt d'accord",
         "6 Tout à fait d'accord"
       ]
-    ]
+    ],
+    "credit": {
+      "fr": "Source : Back et al. (2013), NARQ — items publiés dans l'article original (Table 1).",
+      "en": "Source: Back et al. (2013), NARQ — items published in the original article (Table 1)."
+    }
   },
   {
     "id": "sd3n",
@@ -6003,7 +6038,11 @@
         "Souvent",
         "Très souvent"
       ]
-    ]
+    ],
+    "credit": {
+      "fr": "© WHO / Harvard (Ustun et al., 2017) — ASRS-5. Le score simple 0–24 est libre d'usage pour un usage non clinique ; l'algorithme pondéré officiel nécessite une autorisation.",
+      "en": "© WHO / Harvard (Ustun et al., 2017) — ASRS-5. The simple 0–24 score is free to use for non-clinical use; the official weighted algorithm requires permission."
+    }
   },
   {
     "id": "raads14",
@@ -13018,7 +13057,11 @@
         "2 D'accord",
         "3 Tout à fait d'accord"
       ]
-    ]
+    ],
+    "credit": {
+      "fr": "Domaine public — Rosenberg Self-Esteem Scale (Rosenberg, 1965).",
+      "en": "Public domain — Rosenberg Self-Esteem Scale (Rosenberg, 1965)."
+    }
   },
   {
     "id": "swls",
@@ -15034,7 +15077,11 @@
         "4 D'accord",
         "5 Tout à fait d'accord"
       ]
-    ]
+    ],
+    "credit": {
+      "fr": "© Dr. Craig Malkin — version courte publique du Narcissism Spectrum Scale (test officiel sur drcraigmalkin.com).",
+      "en": "© Dr. Craig Malkin — public short form of the Narcissism Spectrum Scale (official test on drcraigmalkin.com)."
+    }
   },
   {
     "id": "catq",
@@ -15475,7 +15522,11 @@
         "Grille de score",
         "https://novopsych.com/assessments/formulation/camouflaging-autistic-traits-questionnaire-cat-q"
       ]
-    ]
+    ],
+    "credit": {
+      "fr": "© Hull et al. 2019 — CAT-Q, distribué sous licence Creative Commons CC BY ; attribution requise.",
+      "en": "© Hull et al. 2019 — CAT-Q, distributed under a Creative Commons CC BY licence; attribution required."
+    }
   },
   {
     "id": "iesr",
@@ -16421,8 +16472,8 @@
       "en": "Answer by comparing your current state with a time you felt well. Two scorings exist: the 'bimodal' one (0,0,1,1 — score 0–11, cut-off ≥4) and the 'Likert' one (0,1,2,3 — score 0–33). We show both."
     },
     "limit": {
-      "fr": "La fatigue a de nombreuses causes : manque de sommeil, dépression, hypothyroïdie, anémie, infection, médicaments, SFC/EM. Un score élevé ne distingue pas ces causes et ne pose pas de diagnostic. © Cella & Chalder 2010 — items reproduits à des fins d'information ; retirez-les avant une publication publique.",
-      "en": "Fatigue has many causes: lack of sleep, depression, hypothyroidism, anaemia, infection, medication, CFS/ME. A high score cannot distinguish them and is not a diagnosis. © Cella & Chalder 2010 — items reproduced for information only; remove before public hosting."
+      "fr": "La fatigue a de nombreuses causes : manque de sommeil, dépression, hypothyroïdie, anémie, infection, médicaments, SFC/EM. Un score élevé ne distingue pas ces causes et ne pose pas de diagnostic.",
+      "en": "Fatigue has many causes: lack of sleep, depression, hypothyroidism, anaemia, infection, medication, CFS/ME. A high score cannot distinguish them and is not a diagnosis."
     },
     "links": [
       [
@@ -16437,7 +16488,12 @@
         "Chalder et al. 1993 — Development of a fatigue scale",
         "https://pubmed.ncbi.nlm.nih.gov/8463867/"
       ]
-    ]
+    ],
+    "restricted": true,
+    "credit": {
+      "fr": "© Cella & Chalder 2010 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.",
+      "en": "© Cella & Chalder 2010 — items not licensed for public reproduction; removed from the public build."
+    }
   },
   {
     "id": "cpq",
@@ -16617,8 +16673,8 @@
       "en": "Answer about the past month. Each response scores 1–4; items 2 and 8 are reversed (4,3,2,1). Total 12–48. The ≥30 cut-off is a research benchmark, not a diagnosis."
     },
     "limit": {
-      "fr": "Viser l'excellence n'est pas un trouble. Ce qui compte, c'est la souffrance, la perte de temps et l'évitement que cela entraîne. Le CPQ est une échelle de recherche publiée sans licence formelle : © Fairburn, Cooper & Shafran 2003 — items reproduits à des fins d'information ; retirez-les avant une publication publique.",
-      "en": "Striving for excellence is not a disorder. What matters is the distress, time lost and avoidance it causes. The CPQ is a research scale with no formal licence: © Fairburn, Cooper & Shafran 2003 — items reproduced for information only; remove before public hosting."
+      "fr": "Viser l'excellence n'est pas un trouble. Ce qui compte, c'est la souffrance, la perte de temps et l'évitement que cela entraîne. Le CPQ est une échelle de recherche publiée sans licence formelle :",
+      "en": "Striving for excellence is not a disorder. What matters is the distress, time lost and avoidance it causes. The CPQ is a research scale with no formal licence:"
     },
     "links": [
       [
@@ -16633,7 +16689,12 @@
         "Dodd et al. 2022 — seuil ≥30 et version à 10 items",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC9395729/"
       ]
-    ]
+    ],
+    "restricted": true,
+    "credit": {
+      "fr": "© Fairburn, Cooper & Shafran 2003 — échelle de recherche sans licence formelle ; reproduction publique non autorisée, retirée de la version publique.",
+      "en": "© Fairburn, Cooper & Shafran 2003 — research scale with no formal licence; not licensed for public reproduction, removed from the public build."
+    }
   },
   {
     "id": "dar5",
@@ -16750,8 +16811,8 @@
       "en": "For each statement, rate how much of the time you felt that way over the past 4 weeks. Sum the 5 answers (5–25). The published cut-off is ≥12: above it, anger may warrant clinical attention."
     },
     "limit": {
-      "fr": "Ce score mesure la colère ressentie, pas un trouble ni un danger. Une envie de frapper (item 4) est un signal d'alerte à discuter, pas un passage à l'acte. Le seuil ≥12 est indicatif et varie selon les populations (militaires, patients TSPT). © Forbes et al. — items reproduits à des fins d'information ; retirez-les avant une publication publique.",
-      "en": "This score measures felt anger, not a disorder or a danger. Wanting to hit someone (item 4) is a warning sign to discuss, not an action. The ≥12 cut-off is indicative and varies across populations (military, PTSD patients). © Forbes et al. — items reproduced for information only; remove before public hosting."
+      "fr": "Ce score mesure la colère ressentie, pas un trouble ni un danger. Une envie de frapper (item 4) est un signal d'alerte à discuter, pas un passage à l'acte. Le seuil ≥12 est indicatif et varie selon les populations (militaires, patients TSPT).",
+      "en": "This score measures felt anger, not a disorder or a danger. Wanting to hit someone (item 4) is a warning sign to discuss, not an action. The ≥12 cut-off is indicative and varies across populations (military, PTSD patients)."
     },
     "links": [
       [
@@ -16766,7 +16827,12 @@
         "Forbes et al. 2014 — validation originale",
         "https://pubmed.ncbi.nlm.nih.gov/23801571"
       ]
-    ]
+    ],
+    "restricted": true,
+    "credit": {
+      "fr": "© Forbes et al. 2014 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.",
+      "en": "© Forbes et al. 2014 — items not licensed for public reproduction; removed from the public build."
+    }
   },
   {
     "id": "ftnd",
@@ -16940,8 +17006,8 @@
       "en": "Answer for a typical day. Each response scores 0–3 points; the total ranges 0–10. Questions 2, 3, 5 and 6 score 0 or 1."
     },
     "limit": {
-      "fr": "Ce test ne s'applique pas si vous fumez occasionnellement ou avez déjà arrêté. Il mesure la dépendance, pas les maladies causées par le tabac, et ne prédit pas à lui seul votre capacité à arrêter. © Heatherton et al. 1991 — items reproduits à des fins d'information ; retirez-les avant une publication publique.",
-      "en": "This test does not apply to occasional smokers or those who have already quit. It measures dependence, not tobacco-related disease, and alone does not predict whether you can quit. © Heatherton et al. 1991 — items reproduced for information only; remove before public hosting."
+      "fr": "Ce test ne s'applique pas si vous fumez occasionnellement ou avez déjà arrêté. Il mesure la dépendance, pas les maladies causées par le tabac, et ne prédit pas à lui seul votre capacité à arrêter.",
+      "en": "This test does not apply to occasional smokers or those who have already quit. It measures dependence, not tobacco-related disease, and alone does not predict whether you can quit."
     },
     "links": [
       [
@@ -16956,7 +17022,12 @@
         "Heatherton et al. 1991 — original validation",
         "https://pubmed.ncbi.nlm.nih.gov/2021484/"
       ]
-    ]
+    ],
+    "restricted": true,
+    "credit": {
+      "fr": "© Heatherton et al. 1991 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.",
+      "en": "© Heatherton et al. 1991 — items not licensed for public reproduction; removed from the public build."
+    }
   },
   {
     "id": "igds9sf",
@@ -17117,8 +17188,8 @@
       "en": "Answer about your gaming over the last 12 months, on computer, console or mobile, online or offline. Sum the 9 answers (9–45). Several cut-offs are published: ≥21, ≥32 and ≥36 depending on the population; there is no single universal cut-off."
     },
     "limit": {
-      "fr": "Un score élevé signale une possible perte de contrôle, pas un diagnostic. jouer beaucoup n'est pas jouer de façon problématique : ce sont les conséquences et l'incapacité à arrêter qui comptent. © Pontes & Griffiths — items diffusés gratuitement par l'auteur pour un usage non commercial ; retirez-les avant une publication publique.",
-      "en": "A high score signals possible loss of control, not a diagnosis. Gaming a lot is not the same as problematic gaming: consequences and inability to stop are what matter. © Pontes & Griffiths — items distributed free by the author for non-commercial use; remove before public hosting."
+      "fr": "Un score élevé signale une possible perte de contrôle, pas un diagnostic. jouer beaucoup n'est pas jouer de façon problématique : ce sont les conséquences et l'incapacité à arrêter qui comptent.",
+      "en": "A high score signals possible loss of control, not a diagnosis. Gaming a lot is not the same as problematic gaming: consequences and inability to stop are what matter."
     },
     "links": [
       [
@@ -17133,7 +17204,12 @@
         "Pontes et al. 2020 — comparison of cut-offs 21/32/36",
         "https://www.frontiersin.org/articles/10.3389/fpsyt.2020.00470/full"
       ]
-    ]
+    ],
+    "restricted": true,
+    "credit": {
+      "fr": "© Pontes & Griffiths 2017 — items diffusés gratuitement pour un usage non commercial ; reproduction publique non autorisée, retirés de la version publique.",
+      "en": "© Pontes & Griffiths 2017 — items distributed free for non-commercial use; not licensed for public reproduction, removed from the public build."
+    }
   },
   {
     "id": "pdsssr",
@@ -17374,8 +17450,8 @@
       "en": "A panic attack is a sudden rush of fear with at least 4 symptoms (racing heart, sweating, trembling, breathlessness, chest pain, nausea, dizziness, fear of dying…) peaking within 10 minutes. Each answer scores 0–4; total 0–28, composite = total ÷ 7."
     },
     "limit": {
-      "fr": "Il n'existe pas de seuil de dépistage validé pour la version auto-administrée : les bandes ci-dessous sont indicatives. Un score élevé ne remplace pas un entretien, et une crise isolée n'est pas un trouble panique. © M. Katherine Shear — reproduction autorisée aux cliniciens et chercheurs ; retirez les items avant une publication publique.",
-      "en": "There is no validated screening cut-off for the self-report version: the bands below are indicative. A high score does not replace an interview, and a single attack is not panic disorder. © M. Katherine Shear — reproduction permitted for clinicians and researchers; remove the items before public hosting."
+      "fr": "Il n'existe pas de seuil de dépistage validé pour la version auto-administrée : les bandes ci-dessous sont indicatives. Un score élevé ne remplace pas un entretien, et une crise isolée n'est pas un trouble panique.",
+      "en": "There is no validated screening cut-off for the self-report version: the bands below are indicative. A high score does not replace an interview, and a single attack is not panic disorder."
     },
     "links": [
       [
@@ -17390,7 +17466,12 @@
         "Furukawa et al. 2009 — sévérité et réponse au traitement",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC2760657/"
       ]
-    ]
+    ],
+    "restricted": true,
+    "credit": {
+      "fr": "© M. Katherine Shear — reproduction autorisée aux cliniciens et chercheurs uniquement ; retirée de la version publique.",
+      "en": "© M. Katherine Shear — reproduction permitted for clinicians and researchers only; removed from the public build."
+    }
   },
   {
     "id": "scs",
@@ -17566,7 +17647,11 @@
         "PMC4310754 — seuil 24, analyses factorielles",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC4310754"
       ]
-    ]
+    ],
+    "credit": {
+      "fr": "Domaine public — Sexual Compulsivity Scale (Kalichman & Rompa, 2001).",
+      "en": "Public domain — Sexual Compulsivity Scale (Kalichman & Rompa, 2001)."
+    }
   },
   {
     "id": "shai",
@@ -18014,8 +18099,8 @@
       "en": "For each group of 4 statements, choose the one that best describes your feelings over the past six months (for the last 4, imagine a serious illness affecting you). Each statement scores 0–3. Total 0–54; 'health anxiety' subscale 0–42 (items 1–14) and 'negative consequences' 0–12 (items 15–18)."
     },
     "limit": {
-      "fr": "Se faire du souci pour sa santé est normal ; ce score ne pose pas de diagnostic et ne vérifie pas si une maladie est réellement présente. Les seuils publiés varient beaucoup selon les populations (15, 18, 27, voire 38). © Salkovskis et al. 2002 — items reproduits à des fins d'information ; retirez-les avant une publication publique.",
-      "en": "Worrying about your health is normal; this score is not a diagnosis and does not check whether a disease is actually present. Published cut-offs vary widely across populations (15, 18, 27, even 38). © Salkovskis et al. 2002 — items reproduced for information only; remove before public hosting."
+      "fr": "Se faire du souci pour sa santé est normal ; ce score ne pose pas de diagnostic et ne vérifie pas si une maladie est réellement présente. Les seuils publiés varient beaucoup selon les populations (15, 18, 27, voire 38).",
+      "en": "Worrying about your health is normal; this score is not a diagnosis and does not check whether a disease is actually present. Published cut-offs vary widely across populations (15, 18, 27, even 38)."
     },
     "links": [
       [
@@ -18034,7 +18119,12 @@
         "Österman et al. 2022 — seuils du SHAI-14",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC9664720/"
       ]
-    ]
+    ],
+    "restricted": true,
+    "credit": {
+      "fr": "© Salkovskis et al. 2002 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.",
+      "en": "© Salkovskis et al. 2002 — items not licensed for public reproduction; removed from the public build."
+    }
   },
   {
     "id": "bfi10",
@@ -18206,8 +18296,8 @@
       "en": "Rate how well each statement describes you, from 1 to 5. Items 1, 3, 4, 5 and 7 are reversed. Each trait = mean of 2 items (1–5): extraversion (1 reversed, 6), agreeableness (2, 7 reversed), conscientiousness (3 reversed, 8), neuroticism (4 reversed, 9), openness (5 reversed, 10). The displayed score is neuroticism; all five traits are detailed in the result."
     },
     "limit": {
-      "fr": "Avec seulement 2 items par trait, ce test donne un aperçu, pas un profil fiable : la fidélité est plus faible que celle du BFI complet (44 items). Il n'existe pas de seuil clinique : un trait n'est ni bon ni mauvais en soi. © Rammstedt & John 2007 — items reproduits à des fins d'information.",
-      "en": "With only 2 items per trait, this gives an overview, not a reliable profile: reliability is lower than the full 44-item BFI. There is no clinical cut-off: a trait is neither good nor bad in itself. © Rammstedt & John 2007 — items reproduced for information only."
+      "fr": "Avec seulement 2 items par trait, ce test donne un aperçu, pas un profil fiable : la fidélité est plus faible que celle du BFI complet (44 items). Il n'existe pas de seuil clinique : un trait n'est ni bon ni mauvais en soi.",
+      "en": "With only 2 items per trait, this gives an overview, not a reliable profile: reliability is lower than the full 44-item BFI. There is no clinical cut-off: a trait is neither good nor bad in itself."
     },
     "links": [
       [
@@ -18222,7 +18312,11 @@
         "Rammstedt & John 2007 — article original",
         "https://www.academia.edu/88142027/Measuring_personality_in_one_minute_or_less_A_10_item_short_version_of_the_Big_Five_Inventory_in_English_and_German"
       ]
-    ]
+    ],
+    "credit": {
+      "fr": "© Rammstedt & John 2007 — BFI-10. Items reproduits à des fins d'information.",
+      "en": "© Rammstedt & John 2007 — BFI-10. Items reproduced for information purposes."
+    }
   },
   {
     "id": "bpi",
@@ -18525,7 +18619,11 @@
         "Adamson et al. 2010 — validation originale",
         "https://pubmed.ncbi.nlm.nih.gov/20347232/"
       ]
-    ]
+    ],
+    "credit": {
+      "fr": "Domaine public — CUDIT-R (Adamson et al., 2010).",
+      "en": "Public domain — CUDIT-R (Adamson et al., 2010)."
+    }
   },
   {
     "id": "eq10",
@@ -18678,8 +18776,8 @@
       "en": "Rate how much you agree with each statement. Items 1, 2, 4, 6 and 9 score 2/1/0/0; the others 0/0/1/2. Total 0–20. There is no validated cut-off for this short version: do not compare it with the EQ-40 cut-off of ≤30."
     },
     "limit": {
-      "fr": "Ce score reflète votre perception de vous-même, pas forcément ce que les autres perçoivent. Un score bas n'est pas un diagnostic d'autisme : le NICE recommande l'AQ-10 pour le repérage chez l'adulte. © Autism Research Centre, Université de Cambridge — items diffusés gratuitement pour la recherche ; retirez-les avant une publication publique.",
-      "en": "This score reflects your self-perception, not necessarily how others see you. A low score is not an autism diagnosis: NICE recommends AQ-10 for adult screening. © Autism Research Centre, University of Cambridge — items distributed free for research; remove before public hosting."
+      "fr": "Ce score reflète votre perception de vous-même, pas forcément ce que les autres perçoivent. Un score bas n'est pas un diagnostic d'autisme : le NICE recommande l'AQ-10 pour le repérage chez l'adulte.",
+      "en": "This score reflects your self-perception, not necessarily how others see you. A low score is not an autism diagnosis: NICE recommends AQ-10 for adult screening."
     },
     "links": [
       [
@@ -18694,7 +18792,12 @@
         "Baron-Cohen & Wheelwright 2004 — EQ complet et seuil 30",
         "https://docs.autismresearchcentre.com/papers/2004_BCandSW_EQ.pdf"
       ]
-    ]
+    ],
+    "restricted": true,
+    "credit": {
+      "fr": "© Autism Research Centre, Université de Cambridge — EQ-10 (Baron-Cohen & Wheelwright, 2004). Usage libre pour la recherche non commerciale avec attribution ; reproduction publique non autorisée, retiré de la version publique.",
+      "en": "© Autism Research Centre, University of Cambridge — EQ-10 (Baron-Cohen & Wheelwright, 2004). Free for non-commercial research with attribution; not licensed for public reproduction, removed from the public build."
+    }
   },
   {
     "id": "mlq",
@@ -18890,8 +18993,8 @@
       "en": "Rate each statement from 1 ('absolutely untrue') to 7 ('absolutely true'). Two separate scores, each 5–35: Presence (items 1, 4, 5, 6, 9 — item 9 reversed) and Search (items 2, 3, 7, 8, 10). Do not sum them. There is no clinical cut-off: published means are ≈23.5 and ≈23.1."
     },
     "limit": {
-      "fr": "L'échelle mesure un sentiment subjectif, pas la valeur de votre vie. Une présence basse et une recherche élevée sont fréquentes en période de transition, de deuil ou de dépression. © Université du Minnesota — usage gratuit en recherche et en clinique non commerciale après contact de l'auteur ; pas d'usage commercial.",
-      "en": "The scale measures a subjective feeling, not the value of your life. Low presence with high search is common during transitions, bereavement or depression. © University of Minnesota — free for research and non-commercial clinical use after contacting the author; no commercial use."
+      "fr": "L'échelle mesure un sentiment subjectif, pas la valeur de votre vie. Une présence basse et une recherche élevée sont fréquentes en période de transition, de deuil ou de dépression.",
+      "en": "The scale measures a subjective feeling, not the value of your life. Low presence with high search is common during transitions, bereavement or depression."
     },
     "links": [
       [
@@ -18906,7 +19009,12 @@
         "Steger et al. 2006 — article original et annexe",
         "https://singteach.nie.edu.sg/wp-content/uploads/2021/12/Steger-et-al-2006_The-meaning-in-life-questionnaire.pdf"
       ]
-    ]
+    ],
+    "restricted": true,
+    "credit": {
+      "fr": "© University of Minnesota — MLQ. Usage gratuit en recherche et en clinique non commerciale après contact de l'auteur ; pas d'usage commercial. Reproduction publique non couverte, retirée de la version publique.",
+      "en": "© University of Minnesota — MLQ. Free for research and non-commercial clinical use after contacting the author; no commercial use. Public reproduction is not covered, so it is removed from the public build."
+    }
   },
   {
     "id": "panas",
@@ -19165,8 +19273,8 @@
       "en": "Rate each item on 6 levels, from 'strongly disagree' (1) to 'strongly agree' (6). Total 10–60. The most cited cut-offs are ≥31 for men and ≥33 for women; they come from Korean adolescents and vary by age and country."
     },
     "limit": {
-      "fr": "Cette échelle mesure une dépendance ressentie, pas un temps d'écran : un usage intense peut être sans problème, et inversement. Les seuils ne s'appliquent pas directement aux adultes. © Kwon et al. 2013 — items reproduits à des fins d'information ; retirez-les avant une publication publique.",
-      "en": "This scale measures felt dependence, not screen time: heavy use may be harmless, and vice versa. The cut-offs do not apply directly to adults. © Kwon et al. 2013 — items reproduced for information only; remove before public hosting."
+      "fr": "Cette échelle mesure une dépendance ressentie, pas un temps d'écran : un usage intense peut être sans problème, et inversement. Les seuils ne s'appliquent pas directement aux adultes.",
+      "en": "This scale measures felt dependence, not screen time: heavy use may be harmless, and vice versa. The cut-offs do not apply directly to adults."
     },
     "links": [
       [
@@ -19181,7 +19289,12 @@
         "Normes internationales 41 pays (Olson et al.)",
         "https://pubmed.ncbi.nlm.nih.gov/36914668/"
       ]
-    ]
+    ],
+    "restricted": true,
+    "credit": {
+      "fr": "© Kwon et al. 2013 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.",
+      "en": "© Kwon et al. 2013 — items not licensed for public reproduction; removed from the public build."
+    }
   },
   {
     "id": "suppsp",
@@ -19336,8 +19449,8 @@
       "en": "Choose the answer you think is correct. The right answers are 5 cents, 5 minutes and 47 days. Score 0–3. Caution: 44–51% of people already know these problems, which inflates scores; this is not an IQ test or a diagnosis."
     },
     "limit": {
-      "fr": "Le CRT est très court et sensible à la familiarité : une personne qui a vu les réponses aura un score élevé sans être plus intelligente. Il contient aussi une part de numératie. © Shane Frederick 2005 — items très largement diffusés ; retirez-les avant une publication publique.",
-      "en": "The CRT is very short and sensitive to familiarity: someone who has seen the answers will score high without being more intelligent. It also has a numeracy component. © Shane Frederick 2005 — widely reproduced items; remove before public hosting."
+      "fr": "Le CRT est très court et sensible à la familiarité : une personne qui a vu les réponses aura un score élevé sans être plus intelligente. Il contient aussi une part de numératie.",
+      "en": "The CRT is very short and sensitive to familiarity: someone who has seen the answers will score high without being more intelligent. It also has a numeracy component."
     },
     "links": [
       [
@@ -19352,7 +19465,12 @@
         "Frederick 2005 — article original",
         "https://www.sciencedirect.com/science/article/abs/pii/S0022103105000702"
       ]
-    ]
+    ],
+    "restricted": true,
+    "credit": {
+      "fr": "© Shane Frederick 2005 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.",
+      "en": "© Shane Frederick 2005 — items not licensed for public reproduction; removed from the public build."
+    }
   },
   {
     "id": "eq40",
@@ -19812,8 +19930,8 @@
       "en": "Scoring: 'strongly agree' = 2, 'slightly agree' = 1, otherwise 0; reversed for this page's items 2, 4, 5, 6, 7, 8, 9, 10, 12, 16, 17, 18, 19, 20, 25, 30, 31, 32 and 33. Total 0–80. The authors report a ≤30 cut-off (81% of AS/HFA adults, 12% of controls) and ≥62 for very high empathy. This is not a screening test: NICE recommends AQ-10."
     },
     "limit": {
-      "fr": "Les auteurs déconseillent explicitement son usage pour dépister la population générale : 2 % au moins des personnes non autistes tombent dans ces plages. Un score bas n'est pas un diagnostic. © Baron-Cohen & Wheelwright 2004 / ARC — items diffusés gratuitement pour la recherche ; retirez-les avant une publication publique.",
-      "en": "The authors explicitly advise against general-population screening: at least 2% of non-autistic people fall in these ranges. A low score is not a diagnosis. © Baron-Cohen & Wheelwright 2004 / ARC — items distributed free for research; remove before public hosting."
+      "fr": "Les auteurs déconseillent explicitement son usage pour dépister la population générale : 2 % au moins des personnes non autistes tombent dans ces plages. Un score bas n'est pas un diagnostic.",
+      "en": "The authors explicitly advise against general-population screening: at least 2% of non-autistic people fall in these ranges. A low score is not a diagnosis."
     },
     "links": [
       [
@@ -19828,7 +19946,12 @@
         "PubMed — Baron-Cohen & Wheelwright 2004",
         "https://pubmed.ncbi.nlm.nih.gov/15162935/"
       ]
-    ]
+    ],
+    "restricted": true,
+    "credit": {
+      "fr": "© Baron-Cohen & Wheelwright 2004 / Autism Research Centre, Université de Cambridge — EQ-40. Usage libre pour la recherche non commerciale avec attribution ; reproduction publique non autorisée, retiré de la version publique.",
+      "en": "© Baron-Cohen & Wheelwright 2004 / Autism Research Centre, University of Cambridge — EQ-40. Free for non-commercial research with attribution; not licensed for public reproduction, removed from the public build."
+    }
   },
   {
     "id": "eqi2",
@@ -20387,8 +20510,8 @@
       "en": "Rate from 1 ('completely disagree') to 7 ('completely agree') without thinking too long. Reverse the 15 negative items (2, 4, 5, 7, 8, 10, 12, 13, 14, 16, 18, 22, 25, 26, 28) by computing 8 − response. Global score = mean of the 30 items (1–7). The full 153-item questionnaire yields 4 factors and 15 facets; the short form only gives a reliable global score."
     },
     "limit": {
-      "fr": "Ce score mesure une auto-perception, pas une habileté objective : on peut se croire doué et ne pas l'être, ou l'inverse. Il ne faut pas le confondre avec un test d'aptitude comme le MSCEIT. © K. V. Petrides — tout usage commercial ou œuvre dérivée est interdit sans autorisation ; items reproduits à des fins d'information, à retirer avant publication publique.",
-      "en": "This score measures self-perception, not objective ability: you may believe you are skilled and not be, or vice versa. It must not be confused with an ability test such as MSCEIT. © K. V. Petrides — all commercial use or derivative works are prohibited without permission; items reproduced for information only, remove before public hosting."
+      "fr": "Ce score mesure une auto-perception, pas une habileté objective : on peut se croire doué et ne pas l'être, ou l'inverse. Il ne faut pas le confondre avec un test d'aptitude comme le MSCEIT.",
+      "en": "This score measures self-perception, not objective ability: you may believe you are skilled and not be, or vice versa. It must not be confused with an ability test such as MSCEIT."
     },
     "links": [
       [
@@ -20403,7 +20526,12 @@
         "Cooper & Petrides 2010 — analyse IRT du TEIQue-SF",
         "https://psychology.me/instruments/emotional-intelligence-social/teique-sf"
       ]
-    ]
+    ],
+    "restricted": true,
+    "credit": {
+      "fr": "© K. V. Petrides — TEIQue-SF. Tout usage commercial ou œuvre dérivée est interdit sans autorisation ; reproduction publique des items non autorisée, retirés de la version publique.",
+      "en": "© K. V. Petrides — TEIQue-SF. Commercial use or derivative works are prohibited without permission; public reproduction of the items is not authorized, so they are removed from the public build."
+    }
   },
   {
     "id": "wleis",
@@ -20641,8 +20769,8 @@
       "en": "Rate from 1 ('totally disagree') to 5 ('totally agree'). Four scores of 4–20: self-emotion appraisal (1–4), others' emotion appraisal (5–8), use of emotion (9–12), regulation of emotion (13–16). The displayed score is the overall mean across 16 items (1–5). No clinical cut-off."
     },
     "limit": {
-      "fr": "C'est une auto-perception, pas un test d'aptitude : contrairement au MSCEIT, il n'y a pas de bonne ou mauvaise réponse. Développé auprès de salariés, il est surtout pertinent en contexte professionnel. © Wong & Law 2002 — items reproduits à des fins d'information ; retirez-les avant une publication publique.",
-      "en": "This is self-perception, not an ability test: unlike MSCEIT, there are no right or wrong answers. Developed with employees, it is mainly relevant at work. © Wong & Law 2002 — items reproduced for information only; remove before public hosting."
+      "fr": "C'est une auto-perception, pas un test d'aptitude : contrairement au MSCEIT, il n'y a pas de bonne ou mauvaise réponse. Développé auprès de salariés, il est surtout pertinent en contexte professionnel.",
+      "en": "This is self-perception, not an ability test: unlike MSCEIT, there are no right or wrong answers. Developed with employees, it is mainly relevant at work."
     },
     "links": [
       [
@@ -20653,7 +20781,12 @@
         "Wong & Law 2002 — article original (thèse, PDF)",
         "http://ir.canterbury.ac.nz/bitstream/10092/5185/2/thesis_fulltext.pdf"
       ]
-    ]
+    ],
+    "restricted": true,
+    "credit": {
+      "fr": "© Wong & Law 2002 — reproduction des items non autorisée pour une diffusion publique ; retirés de la version publique.",
+      "en": "© Wong & Law 2002 — items not licensed for public reproduction; removed from the public build."
+    }
   },
   {
     "id": "bpaq",
@@ -21034,8 +21167,8 @@
       "en": "Rate from 1 ('extremely uncharacteristic') to 5 ('extremely characteristic'). Total 29–145. Subscales: physical aggression (9 items), verbal aggression (5), anger (7), hostility (8). No diagnostic cut-off: compare with age and sex norms."
     },
     "limit": {
-      "fr": "Ce score décrit des tendances, pas un danger : dire ce qu'on pense n'est pas une agression. Les items sont protégés par copyright (© Buss & Perry 1992) et reproduits ici à des fins d'information, à retirer avant publication publique.",
-      "en": "This score describes tendencies, not danger: speaking your mind is not aggression. Items are copyrighted (© Buss & Perry 1992) and reproduced here for information only, remove before public hosting."
+      "fr": "Ce score décrit des tendances, pas un danger : dire ce qu'on pense n'est pas une agression.",
+      "en": "This score describes tendencies, not danger: speaking your mind is not aggression."
     },
     "links": [
       [
@@ -21046,7 +21179,12 @@
         "BPAQ — NovoPsych (interprétation)",
         "https://novopsych.com/assessments/formulation/buss-perry-aggression-questionnaire-bpaq/"
       ]
-    ]
+    ],
+    "restricted": true,
+    "credit": {
+      "fr": "© Buss & Perry 1992 — items protégés par copyright ; reproduction publique non autorisée, retirés de la version publique.",
+      "en": "© Buss & Perry 1992 — copyrighted items; not licensed for public reproduction, removed from the public build."
+    }
   },
   {
     "id": "bsq8",
@@ -21213,8 +21351,8 @@
       "en": "Rate from 1 ('never') to 6 ('always'). Total 8–48. Classification guides: <19 low, 19–25 mild, 26–33 moderate, >33 marked. These cut-offs are not official and vary across cultures."
     },
     "limit": {
-      "fr": "Une préoccupation pour la silhouette n'est pas un trouble du comportement alimentaire : le SCOFF, déjà présent, dépiste les TCA. © Cooper, Taylor, Cooper & Fairburn 1987 — reproduction inchangée autorisée à but non lucratif, mais toute traduction nécessite une autorisation écrite ; retirez ces items avant publication publique.",
-      "en": "Concern about body shape is not an eating disorder: the SCOFF, already on this page, screens for those. © Cooper, Taylor, Cooper & Fairburn 1987 — unchanged reproduction allowed for non-profit use, but translation requires written permission; remove these items before public hosting."
+      "fr": "Une préoccupation pour la silhouette n'est pas un trouble du comportement alimentaire : le SCOFF, déjà présent, dépiste les TCA.",
+      "en": "Concern about body shape is not an eating disorder: the SCOFF, already on this page, screens for those."
     },
     "links": [
       [
@@ -21225,7 +21363,12 @@
         "Evans & Dolan 1993 — versions courtes",
         "https://pubmed.ncbi.nlm.nih.gov/8477304/"
       ]
-    ]
+    ],
+    "restricted": true,
+    "credit": {
+      "fr": "© Cooper, Taylor, Cooper & Fairburn 1987 — reproduction inchangée autorisée à but non lucratif, traduction soumise à autorisation écrite ; reproduction publique non autorisée, retirée de la version publique.",
+      "en": "© Cooper, Taylor, Cooper & Fairburn 1987 — unchanged reproduction allowed for non-profit use, translation requires written permission; not licensed for public reproduction, removed from the public build."
+    }
   },
   {
     "id": "cds",
@@ -21418,8 +21561,8 @@
       "en": "Sum the 4 answers (0–21). A score below 13.5 indicates relationship distress according to the authors. This is not a diagnosis or a measure of objective relationship 'quality': it is your own experience."
     },
     "limit": {
-      "fr": "Conçu pour une relation de couple actuelle. Une mauvaise période, un conflit ponctuel ou une séparation peuvent abaisser le score sans que la relation soit en danger durable. © Funk & Rogge 2007 — article source sous copyright APA, mais échelle non protégée selon les auteurs.",
-      "en": "Designed for a current couple relationship. A difficult period, a one-off conflict or a separation can lower the score without lasting harm. © Funk & Rogge 2007 — article under APA copyright, but the scale itself is not copyrighted according to the authors."
+      "fr": "Conçu pour une relation de couple actuelle. Une mauvaise période, un conflit ponctuel ou une séparation peuvent abaisser le score sans que la relation soit en danger durable.",
+      "en": "Designed for a current couple relationship. A difficult period, a one-off conflict or a separation can lower the score without lasting harm."
     },
     "links": [
       [
@@ -21434,7 +21577,11 @@
         "CSI-4 — Mapi ePROVIDE (statut copyright)",
         "https://eprovide.mapi-trust.org/instruments/couples-satisfaction-index-4-items"
       ]
-    ]
+    ],
+    "credit": {
+      "fr": "© Funk & Rogge 2007 — l'échelle CSI-4 n'est pas protégée par copyright selon les auteurs (l'article source est sous copyright APA).",
+      "en": "© Funk & Rogge 2007 — the CSI-4 scale is not copyrighted according to the authors (the source article is under APA copyright)."
+    }
   },
   {
     "id": "ecrr",
@@ -21968,8 +22115,8 @@
       "en": "Rate from 1 ('strongly disagree') to 7 ('strongly agree'). 14 items are reversed. Two 1–7 means: anxiety (items 1–18) and avoidance (19–36). Published means: anxiety ≈3.56 (SD 1.12), avoidance ≈2.92 (SD 1.19). The displayed score is anxiety; avoidance is detailed in the result."
     },
     "limit": {
-      "fr": "L'auteur indique qu'il n'existe pas de façon « naturelle » de classer les gens en styles d'attachement : les quatre catégories (sécure, détaché, craintif, préoccupé) reposent sur des médianes d'échantillon. © Fraley, Waller & Brennan — échelle publiée pour un usage public non commercial.",
-      "en": "The author states there is no 'natural' way to assign attachment styles: the four categories (secure, dismissing, fearful, preoccupied) rely on sample medians. © Fraley, Waller & Brennan — scale published for non-commercial public use."
+      "fr": "L'auteur indique qu'il n'existe pas de façon « naturelle » de classer les gens en styles d'attachement : les quatre catégories (sécure, détaché, craintif, préoccupé) reposent sur des médianes d'échantillon.",
+      "en": "The author states there is no 'natural' way to assign attachment styles: the four categories (secure, dismissing, fearful, preoccupied) rely on sample medians."
     },
     "links": [
       [
@@ -21980,7 +22127,11 @@
         "ECR-R — FAQ, normes et permission",
         "https://labs.psychology.illinois.edu/~rcfraley/measures/ecrr.htm"
       ]
-    ]
+    ],
+    "credit": {
+      "fr": "© Fraley, Waller & Brennan 2000 — ECR-R, publié pour un usage public non commercial.",
+      "en": "© Fraley, Waller & Brennan 2000 — ECR-R, published for non-commercial public use."
+    }
   },
   {
     "id": "eds21",
@@ -22296,8 +22447,8 @@
       "en": "Rate from 1 ('never') to 6 ('always'). Total 21–126. Each subscale = 3 items (6–18): 15–18 = dependent range, 7–14 = symptomatic, ≤6 = asymptomatic. At least 3 subscales in the dependent range suggests exercise dependence."
     },
     "limit": {
-      "fr": "Faire beaucoup de sport n'est pas une dépendance : ce qui compte, c'est la perte de contrôle, la poursuite malgré la blessure et l'abandon des autres activités. © 2002 Hausenblas & Symons Downs — formulaire PhenX gratuit, mais autorisation à confirmer pour une reproduction publique.",
-      "en": "Exercising a lot is not dependence: what matters is loss of control, continuing despite injury and giving up other activities. © 2002 Hausenblas & Symons Downs — PhenX form is free, but permission should be confirmed for public reproduction."
+      "fr": "Faire beaucoup de sport n'est pas une dépendance : ce qui compte, c'est la perte de contrôle, la poursuite malgré la blessure et l'abandon des autres activités.",
+      "en": "Exercising a lot is not dependence: what matters is loss of control, continuing despite injury and giving up other activities."
     },
     "links": [
       [
@@ -22308,7 +22459,12 @@
         "EDS-21 — protocole PhenX",
         "https://www.phenxtoolkit.org/protocols/view/650201"
       ]
-    ]
+    ],
+    "restricted": true,
+    "credit": {
+      "fr": "© 2002 Hausenblas & Symons Downs — EDS-21. Formulaire PhenX gratuit, autorisation à confirmer pour une reproduction publique ; retiré de la version publique par prudence.",
+      "en": "© 2002 Hausenblas & Symons Downs — EDS-21. Free PhenX form, but permission to confirm for public reproduction; removed from the public build as a precaution."
+    }
   },
   {
     "id": "gq6",
@@ -22452,8 +22608,8 @@
       "en": "Rate from 1 ('strongly disagree') to 7 ('strongly agree'). Items 3 and 6 are reversed. Sum 6–42. Published benchmarks: 25th percentile 35, median 38, 75th percentile 41. No clinical cut-off."
     },
     "limit": {
-      "fr": "La gratitude n'est pas une obligation ni un remède : elle ne doit pas servir à minimiser une situation difficile ou une injustice. © McCullough, Emmons & Tsang 2002 — usage non commercial autorisé par l'auteur avec citation.",
-      "en": "Gratitude is not an obligation or a cure: it should not be used to minimise a difficult situation or an injustice. © McCullough, Emmons & Tsang 2002 — non-commercial use permitted by the author with citation."
+      "fr": "La gratitude n'est pas une obligation ni un remède : elle ne doit pas servir à minimiser une situation difficile ou une injustice.",
+      "en": "Gratitude is not an obligation or a cure: it should not be used to minimise a difficult situation or an injustice."
     },
     "links": [
       [
@@ -22464,7 +22620,11 @@
         "GQ-6 — Penn Positive Psychology Center",
         "https://ppc.sas.upenn.edu/resources/questionnaires-researchers/gratitude-questionnaire"
       ]
-    ]
+    ],
+    "credit": {
+      "fr": "© McCullough, Emmons & Tsang 2002 — GQ-6. Usage non commercial autorisé par l'auteur avec citation.",
+      "en": "© McCullough, Emmons & Tsang 2002 — GQ-6. Non-commercial use permitted by the author with citation."
+    }
   },
   {
     "id": "hfs",
@@ -22764,8 +22924,8 @@
       "en": "Rate from 1 ('almost always false of me') to 7 ('almost always true of me'). Nine items are reversed. Total 18–126; each subscale 6–42. Official bands: 18–54 usually unforgiving, 55–89 intermediate, 90–126 usually forgiving. Subscales should always be reported."
     },
     "limit": {
-      "fr": "Pardoner n'est pas excuser ni oublier, et cela ne doit jamais être exigé d'une personne blessée. Ce score décrit une tendance générale, pas un devoir moral. © Laura Y. Thompson & C. R. Snyder — usage non commercial autorisé selon le site officiel.",
-      "en": "Forgiving is not excusing or forgetting, and should never be demanded of someone who was hurt. This score describes a general tendency, not a moral duty. © Laura Y. Thompson & C. R. Snyder — non-commercial use permitted per the official site."
+      "fr": "Pardoner n'est pas excuser ni oublier, et cela ne doit jamais être exigé d'une personne blessée. Ce score décrit une tendance générale, pas un devoir moral.",
+      "en": "Forgiving is not excusing or forgetting, and should never be demanded of someone who was hurt. This score describes a general tendency, not a moral duty."
     },
     "links": [
       [
@@ -22776,7 +22936,11 @@
         "Heartland Forgiveness Scale — téléchargement",
         "https://www.heartlandforgiveness.com/download-the-hfs"
       ]
-    ]
+    ],
+    "credit": {
+      "fr": "© Laura Y. Thompson & C. R. Snyder — HFS. Usage non commercial autorisé selon le site officiel.",
+      "en": "© Laura Y. Thompson & C. R. Snyder — HFS. Non-commercial use permitted per the official site."
+    }
   },
   {
     "id": "hope",
@@ -23012,8 +23176,8 @@
       "en": "Rate from 1 ('definitely false') to 8 ('definitely true'). Only items 2, 9, 10, 12 (agency) and 1, 4, 6, 8 (pathways) are summed: total 8–64, each subscale 4–32. No clinical cut-off; general mean ≈48 on this 8-point version."
     },
     "limit": {
-      "fr": "L'espoir ici est une stratégie cognitive face aux objectifs, pas une émotion positive permanente. Un score bas peut refléter une période difficile, une dépression ou un manque de soutien. © 1991 American Psychological Association — copies gratuites diffusées par l'Université de Pennsylvanie ; usage non commercial avec citation.",
-      "en": "Hope here is a cognitive strategy towards goals, not a permanent positive emotion. A low score may reflect a difficult period, depression or lack of support. © 1991 American Psychological Association — free copies hosted by the University of Pennsylvania; non-commercial use with citation."
+      "fr": "L'espoir ici est une stratégie cognitive face aux objectifs, pas une émotion positive permanente. Un score bas peut refléter une période difficile, une dépression ou un manque de soutien.",
+      "en": "Hope here is a cognitive strategy towards goals, not a permanent positive emotion. A low score may reflect a difficult period, depression or lack of support."
     },
     "links": [
       [
@@ -23024,7 +23188,11 @@
         "Adult Hope Scale — Penn Positive Psychology Center",
         "https://ppc.sas.upenn.edu/resources/questionnaires-researchers/adult-hope-scale"
       ]
-    ]
+    ],
+    "credit": {
+      "fr": "© 1991 American Psychological Association — Adult Hope Scale (Snyder et al.). Copies gratuites diffusées par l'Université de Pennsylvanie ; usage non commercial avec citation.",
+      "en": "© 1991 American Psychological Association — Adult Hope Scale (Snyder et al.). Free copies hosted by the University of Pennsylvania; non-commercial use with citation."
+    }
   },
   {
     "id": "indecision",
@@ -23251,8 +23419,8 @@
       "en": "Rate from 1 ('strongly disagree') to 5 ('strongly agree'). Items 2, 3, 5, 6, 8 and 9 are reversed. Total 15–75. No published diagnostic cut-off: dimensional interpretation."
     },
     "limit": {
-      "fr": "Hésiter peut être prudent selon les enjeux ; ce score mesure une tendance générale, pas un défaut. Items reproduits depuis une publication en accès ouvert (Bratko & Cetina, 2021, CC BY-NC-SA) ; retirez-les avant publication publique.",
-      "en": "Hesitating can be prudent depending on the stakes; this score measures a general tendency, not a flaw. Items reproduced from an open-access publication (Bratko & Cetina, 2021, CC BY-NC-SA); remove before public hosting."
+      "fr": "Hésiter peut être prudent selon les enjeux ; ce score mesure une tendance générale, pas un défaut.",
+      "en": "Hesitating can be prudent depending on the stakes; this score measures a general tendency, not a flaw."
     },
     "links": [
       [
@@ -23263,7 +23431,12 @@
         "Frost & Shows 1993 — article original",
         "https://pubmed.ncbi.nlm.nih.gov/8216169"
       ]
-    ]
+    ],
+    "restricted": true,
+    "credit": {
+      "fr": "© Bratko & Cetina 2021 — items publiés en accès ouvert sous licence CC BY-NC-SA (attribution, non commercial, partage à l'identique) ; retirés de la version publique par prudence.",
+      "en": "© Bratko & Cetina 2021 — items published open access under CC BY-NC-SA (attribution, non-commercial, share-alike); removed from the public build as a precaution."
+    }
   },
   {
     "id": "miss",
@@ -23652,7 +23825,11 @@
         "Parker, Tupling & Brown 1979 — article original",
         "https://bpspsychub.onlinelibrary.wiley.com/doi/10.1111/j.2044-8341.1979.tb02487.x"
       ]
-    ]
+    ],
+    "credit": {
+      "fr": "Échelle non protégée par copyright — Parental Bonding Instrument (Parker, Tupling & Brown, 1979).",
+      "en": "Scale not protected by copyright — Parental Bonding Instrument (Parker, Tupling & Brown, 1979)."
+    }
   },
   {
     "id": "pcs",
@@ -23850,8 +24027,8 @@
       "en": "Answer about what you feel when you are in pain. Each item scores 0 ('not at all') to 4 ('all the time'). Total 0–52; cut-off ≥30. Subscales: rumination (items 8–11, ≥11), magnification (6, 7, 13, ≥5), helplessness (1–5, 12, ≥13). The total is most often used."
     },
     "limit": {
-      "fr": "Ce score ne mesure pas la cause de la douleur, mais la manière dont vous y répondez : un score élevé ne veut pas dire que la douleur est « imaginaire ». © 1995 Michael J. L. Sullivan — diffusion via Mapi Research Trust, autorisation requise pour toute reproduction ; items reproduits à des fins d'information, à retirer avant publication publique.",
-      "en": "This score does not measure the cause of pain but how you respond to it: a high score does not mean the pain is 'imaginary'. © 1995 Michael J. L. Sullivan — distributed via Mapi Research Trust, permission required for reproduction; items reproduced for information only, remove before public hosting."
+      "fr": "Ce score ne mesure pas la cause de la douleur, mais la manière dont vous y répondez : un score élevé ne veut pas dire que la douleur est « imaginaire ».",
+      "en": "This score does not measure the cause of pain but how you respond to it: a high score does not mean the pain is 'imaginary'."
     },
     "links": [
       [
@@ -23866,7 +24043,12 @@
         "Sullivan — page de recherche McGill",
         "https://sullivan-painresearch.mcgill.ca/pcs.php"
       ]
-    ]
+    ],
+    "restricted": true,
+    "credit": {
+      "fr": "© 1995 Michael J. L. Sullivan — diffusion via Mapi Research Trust, autorisation requise pour toute reproduction ; items retirés de la version publique.",
+      "en": "© 1995 Michael J. L. Sullivan — distributed via Mapi Research Trust, permission required for any reproduction; items removed from the public build."
+    }
   },
   {
     "id": "pps",
@@ -24072,7 +24254,11 @@
         "Svartdal & Steel 2017 — items et structure",
         "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2017.01927/full"
       ]
-    ]
+    ],
+    "credit": {
+      "fr": "Usage libre autorisé par l'auteur (Piers Steel) à des fins de recherche ou cliniques — Pure Procrastination Scale.",
+      "en": "Free use permitted by the author (Piers Steel) for research or clinical purposes — Pure Procrastination Scale."
+    }
   },
   {
     "id": "scsc",
@@ -24420,8 +24606,8 @@
       "en": "Rate how often you act this way in difficult times, from 1 ('almost never') to 5 ('almost always'). 13 items are reversed. Compute the mean of each facet then the mean of the six: score 1–5. No official norms; informal benchmarks: <2.5 low, 2.5–3.5 moderate, >3.5 high."
     },
     "limit": {
-      "fr": "L'auto-compassion n'est ni l'estime de soi ni l'indulgence : elle consiste à être présent à sa souffrance sans se juger. Ce score décrit une habitude, pas un diagnostic. © Kristin Neff / Self-Compassion LLC — utilisation autorisée avec citation (Neff, 2003).",
-      "en": "Self-compassion is neither self-esteem nor indulgence: it is being present with one's suffering without judging it. This score describes a habit, not a diagnosis. © Kristin Neff / Self-Compassion LLC — use permitted with citation (Neff, 2003)."
+      "fr": "L'auto-compassion n'est ni l'estime de soi ni l'indulgence : elle consiste à être présent à sa souffrance sans se juger. Ce score décrit une habitude, pas un diagnostic.",
+      "en": "Self-compassion is neither self-esteem nor indulgence: it is being present with one's suffering without judging it. This score describes a habit, not a diagnosis."
     },
     "links": [
       [
@@ -24436,7 +24622,11 @@
         "Neff 2003 — article original",
         "https://self-compassion.org/self-compassion-scales-for-researchers/"
       ]
-    ]
+    ],
+    "credit": {
+      "fr": "© Kristin Neff / Self-Compassion LLC — SCS. Utilisation autorisée avec citation (Neff, 2003).",
+      "en": "© Kristin Neff / Self-Compassion LLC — SCS. Use permitted with citation (Neff, 2003)."
+    }
   },
   {
     "id": "sir",
@@ -25063,8 +25253,8 @@
       "en": "Answer about the past week. Three response sets: items 1–5 (amount), 6–16 (severity), 17–23 (frequency), each 0–4. Total 0–92. Cut-off ≥41 for clinical hoarding. Subscales: clutter (9 items), difficulty discarding (7), acquisition (7)."
     },
     "limit": {
-      "fr": "Accumuler des objets n'est pas un trouble : ce qui compte, c'est l'encombrement des espaces de vie et la détresse. Les items sont protégés par copyright ; reproduits ici à des fins d'information, à retirer avant publication publique.",
-      "en": "Collecting things is not a disorder: what matters is cluttered living spaces and distress. Items are copyrighted; reproduced here for information only, remove before public hosting."
+      "fr": "Accumuler des objets n'est pas un trouble : ce qui compte, c'est l'encombrement des espaces de vie et la détresse.",
+      "en": "Collecting things is not a disorder: what matters is cluttered living spaces and distress."
     },
     "links": [
       [
@@ -25075,7 +25265,12 @@
         "Frost, Steketee & Grisham 2004 — PubMed",
         "https://pubmed.ncbi.nlm.nih.gov/15350856/"
       ]
-    ]
+    ],
+    "restricted": true,
+    "credit": {
+      "fr": "© Frost, Steketee & Grisham 2004 — items protégés par copyright ; reproduction publique non autorisée, retirés de la version publique.",
+      "en": "© Frost, Steketee & Grisham 2004 — copyrighted items; not licensed for public reproduction, removed from the public build."
+    }
   },
   {
     "id": "tai",
@@ -25335,8 +25530,8 @@
       "en": "Rate from 1 ('almost never') to 4 ('almost always'). Total 20–80. Item 1 is reversed. Subscales: worry (3, 4, 5, 6, 7, 14, 17, 20) and emotionality (2, 8, 9, 10, 11, 15, 16, 18), each 8–32. Items 1, 12, 13, 19 count toward the total only."
     },
     "limit": {
-      "fr": "Une certaine nervosité avant un examen est normale et peut même être utile. Ce score ne mesure pas vos connaissances. © 1980 Charles D. Spielberger — échelle diffusée par Mind Garden sous licence ; items reproduits à des fins d'information, à retirer avant publication publique.",
-      "en": "Some nervousness before an exam is normal and can even help. This score does not measure your knowledge. © 1980 Charles D. Spielberger — scale licensed via Mind Garden; items reproduced for information only, remove before public hosting."
+      "fr": "Une certaine nervosité avant un examen est normale et peut même être utile. Ce score ne mesure pas vos connaissances.",
+      "en": "Some nervousness before an exam is normal and can even help. This score does not measure your knowledge."
     },
     "links": [
       [
@@ -25347,7 +25542,12 @@
         "Mind Garden — licence officielle",
         "https://www.mindgarden.com/150-test-anxiety-inventory"
       ]
-    ]
+    ],
+    "restricted": true,
+    "credit": {
+      "fr": "© 1980 Charles D. Spielberger — échelle diffusée par Mind Garden sous licence ; reproduction publique non autorisée, items retirés de la version publique.",
+      "en": "© 1980 Charles D. Spielberger — scale licensed via Mind Garden; not licensed for public reproduction, items removed from the public build."
+    }
   },
   {
     "id": "zbi12",
@@ -25541,8 +25741,8 @@
       "en": "Answer about the person you care for. Each item scores 0 ('never') to 4 ('nearly always'). Total 0–48. Bédard's cut-off is ≥17 for clinically significant burden; other studies suggest ≥10, ≥12 or ≥13 — no universal cut-off."
     },
     "limit": {
-      "fr": "Prendre soin d'un proche peut être épuisant sans être vécu comme un fardeau, et inversement. Ce score ne juge pas votre engagement. © Steven H. Zarit et Judy M. Zarit — usage gratuit pour les cliniciens et la recherche non financée ; autres usages sur autorisation.",
-      "en": "Caring for a relative can be exhausting without feeling like a burden, and vice versa. This score does not judge your commitment. © Steven H. Zarit and Judy M. Zarit — free for clinicians and non-funded research; other uses require permission."
+      "fr": "Prendre soin d'un proche peut être épuisant sans être vécu comme un fardeau, et inversement. Ce score ne juge pas votre engagement.",
+      "en": "Caring for a relative can be exhausting without feeling like a burden, and vice versa. This score does not judge your commitment."
     },
     "links": [
       [
@@ -25553,6 +25753,11 @@
         "Bédard et al. 2001 — validation du ZBI-12",
         "https://pubmed.ncbi.nlm.nih.gov/11574710/"
       ]
-    ]
+    ],
+    "restricted": true,
+    "credit": {
+      "fr": "© Steven H. Zarit et Judy M. Zarit — ZBI-12. Usage gratuit pour les cliniciens et la recherche non financée ; autres usages sur autorisation. Retiré de la version publique par prudence.",
+      "en": "© Steven H. Zarit and Judy M. Zarit — ZBI-12. Free for clinicians and non-funded research; other uses require permission. Removed from the public build as a precaution."
+    }
   }
 ]

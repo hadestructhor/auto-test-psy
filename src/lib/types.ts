@@ -40,6 +40,10 @@ export interface Test {
   desc: Localized
   what: Localized
   limit: Localized
+  /** Legal / attribution notice shown on the test sheet. */
+  credit?: Localized
+  /** Copyrighted or permission-only test: hidden from the public build, kept in local dev. */
+  restricted?: boolean
   links: [string, string][]
 }
 

@@ -8,12 +8,15 @@
  * journey: browse → take a test → score → save → results → profile → export.
  * Requires a Chrome/Chromium binary (CHROME_PATH, default /usr/bin/google-chrome).
  */
+import { readFileSync } from 'node:fs'
 import { chromium, type Page } from 'playwright-core'
 
 const ROOT = new URL('..', import.meta.url).pathname
 const PORT = 4173
 const BASE = `http://localhost:${PORT}/`
 const CHROME = process.env.CHROME_PATH ?? '/usr/bin/google-chrome'
+const ALL_TESTS = JSON.parse(readFileSync(`${ROOT}src/data/tests.json`, 'utf8')) as { restricted?: boolean }[]
+const PUBLIC_COUNT = ALL_TESTS.filter((t) => !t.restricted).length
 
 const server = Bun.spawn(['bunx', 'vite', 'preview', '--port', String(PORT), '--strictPort'], {
   cwd: ROOT,
@@ -62,7 +65,7 @@ try {
   await page.goto(BASE)
   await page.waitForSelector('[data-slot=card]')
   const cards = await page.locator('[data-slot=card]').count()
-  check(`home shows 90 test cards (got ${cards})`, cards === 90)
+  check(`home shows ${PUBLIC_COUNT} public test cards (got ${cards})`, cards === PUBLIC_COUNT)
 
   // 2. Search + open the PHQ-9, answer everything, score
   await page.getByPlaceholder(/Rechercher/).fill('PHQ-9')
@@ -107,14 +110,21 @@ try {
   check('export JSON contains 1 result with a score', payload.length === 1 && typeof payload[0].score === 'number')
   check('export JSON has test name and band', Boolean(payload[0].test.fr) && Boolean(payload[0].band.fr))
 
-  // 5b. The NSS sheet shows its summary, further reading and the spectrum guide
+  // 5b. Restricted tests stay out of the public build
   await page.goto(BASE)
-  await page.getByPlaceholder(/Rechercher/).fill('Spectre narcissique')
+  await page.getByPlaceholder(/Rechercher/).fill('NSS — Spectre narcissique')
   await page.waitForTimeout(150)
-  await page.locator('[data-slot=card]').filter({ hasText: 'NSS' }).first().getByRole('button', { name: /Commencer/ }).click()
+  const restrictedCards = await page.locator('[data-slot=card]').count()
+  check(`restricted 30-item NSS hidden from public build (got ${restrictedCards})`, restrictedCards === 0)
+
+  // 5c. The public NSS short form shows its summary, credit, further reading and guide
+  await page.getByPlaceholder(/Rechercher/).fill('NSS court')
+  await page.waitForTimeout(150)
+  await page.locator('[data-slot=card]').filter({ hasText: 'NSS court' }).first().getByRole('button', { name: /Commencer/ }).click()
   await page.getByText('En bref').first().waitFor()
-  check('NSS summary shown', (await page.getByText('En bref').count()) > 0)
-  check('NSS further reading shown', (await page.getByText('Pour aller plus loin').count()) > 0)
+  check('NSS-9 summary shown', (await page.getByText('En bref').count()) > 0)
+  check('NSS-9 credit shown', (await page.getByText('Mentions et droits').count()) > 0)
+  check('NSS-9 further reading shown', (await page.getByText('Pour aller plus loin').count()) > 0)
   check(
     'NSS spectrum guide shown (ND/HN/EN + degrees)',
     (await page.getByText('Narcissisme sain').count()) > 0 &&

@@ -83,6 +83,8 @@ export const strings = {
   'test.about': { fr: 'À propos du test', en: 'About the test' },
   'test.howItWorks': { fr: 'Comment il fonctionne', en: 'How it works' },
   'test.limits': { fr: 'Limites', en: 'Limits' },
+  'test.credits': { fr: 'Mentions et droits', en: 'Credits and permissions' },
+  'test.localOnly': { fr: 'Local uniquement', en: 'Local only' },
   'test.restart': { fr: 'Recommencer', en: 'Start over' },
   'test.needAll': { fr: 'Répondez à toutes les questions pour calculer.', en: 'Answer every question to calculate.' },
   'test.savedTo': { fr: 'Enregistré pour', en: 'Saved for' },

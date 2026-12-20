@@ -112,6 +112,11 @@ export function TestView({ testId, onBack }: Props) {
         <div className="mb-2 flex flex-wrap items-center gap-2">
           <Badge variant="secondary">{categoryName(test.cat, lang)}</Badge>
           {infoOnly && <Badge variant="outline">{t('common.info')}</Badge>}
+          {test.restricted && (
+            <Badge variant="outline" className="border-amber-300 bg-amber-50 text-amber-800">
+              {t('test.localOnly')}
+            </Badge>
+          )}
           {!infoOnly && (
             <Badge variant="outline" className="gap-1">
               <Clock className="size-3" /> {time[test.id]}
@@ -144,6 +149,7 @@ export function TestView({ testId, onBack }: Props) {
             <Separator />
             <Section title={t('test.howItWorks')} body={txt(test.what, lang)} />
             <Section title={t('test.limits')} body={txt(test.limit, lang)} />
+            {test.credit && <Section title={t('test.credits')} body={txt(test.credit, lang)} />}
             {summary && (
               <FurtherReading
                 links={summary.links}
@@ -283,6 +289,7 @@ export function TestView({ testId, onBack }: Props) {
           <Section title={t('test.about')} body={txt(test.desc, lang)} />
           <Section title={t('test.howItWorks')} body={txt(test.what, lang)} />
           <Section title={t('test.limits')} body={txt(test.limit, lang)} />
+          {test.credit && <Section title={t('test.credits')} body={txt(test.credit, lang)} />}
           {summary && (
             <FurtherReading
               links={summary.links}

@@ -45,6 +45,8 @@ export interface CatalogTest {
   category: string
   itemCount: number
   max: number
+  restricted: boolean
+  credit: { fr: string; en: string } | null
   summary: { fr: string; en: string }
   furtherReading: { fr: LinkItem[]; en: LinkItem[] }
   links: [string, string][]
@@ -58,6 +60,8 @@ export function catalog(): CatalogTest[] {
     category: test.cat,
     itemCount: test.items.length,
     max: test.max,
+    restricted: test.restricted === true,
+    credit: test.credit ? { fr: textOf(test.credit, 'fr'), en: textOf(test.credit, 'en') } : null,
     summary: summaries[test.id]?.summary ?? { fr: '', en: '' },
     furtherReading: summaries[test.id]?.links ?? { fr: [], en: [] },
     links: test.links,
@@ -98,6 +102,9 @@ export function exportCatalogCsv() {
         options_fr: '',
         options_en: '',
         max: test.max,
+        restricted: test.restricted,
+        credit_fr: test.credit?.fr ?? '',
+        credit_en: test.credit?.en ?? '',
         summary_fr: test.summary.fr,
         summary_en: test.summary.en,
         links_fr: linkList(test.furtherReading.fr),
@@ -118,6 +125,9 @@ export function exportCatalogCsv() {
         options_fr: (q.options.fr ?? []).join(' | '),
         options_en: (q.options.en ?? []).join(' | '),
         max: test.max,
+        restricted: test.restricted,
+        credit_fr: test.credit?.fr ?? '',
+        credit_en: test.credit?.en ?? '',
         summary_fr: test.summary.fr,
         summary_en: test.summary.en,
         links_fr: linkList(test.furtherReading.fr),
