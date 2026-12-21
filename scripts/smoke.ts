@@ -80,18 +80,21 @@ try {
     homeBody.includes('point de départ à partager avec un professionnel') &&
       !homeBody.includes('disponibilités et tarifs'),
   )
-  const startButtons = await page.getByRole('button', { name: /Commencer/ }).count()
-  check(`home shows ${INTERACTIVE_COUNT} interactive tests (got ${startButtons})`, startButtons === INTERACTIVE_COUNT)
-  const readButtons = await page.getByRole('button', { name: /Lire/ }).count()
+  const startButtons = await page.getByRole('button', { name: /Prendre le test/ }).count()
+  check(`home shows ${INTERACTIVE_COUNT} "take the test" buttons (got ${startButtons})`, startButtons === INTERACTIVE_COUNT)
+  const sheetButtons = await page.getByRole('button', { name: /^Fiche/ }).count()
+  check(`home shows ${TOTAL_COUNT} sheet buttons (got ${sheetButtons})`, sheetButtons === TOTAL_COUNT)
   const infoSheets = ALL_TESTS.filter((t) => t.items.length === 0 || isReference(t)).length
-  check(`home shows ${infoSheets} reference/info sheets (got ${readButtons})`, readButtons === infoSheets)
+  const onlineLinks = await page.getByRole('link', { name: /Test en ligne/ }).count()
+  const resourceLinks = await page.getByRole('link', { name: /Ressource/ }).count()
+  check(`home shows ${REFERENCE_COUNT} online-test links and ${infoSheets - REFERENCE_COUNT} resource links (got ${onlineLinks} / ${resourceLinks})`, onlineLinks === REFERENCE_COUNT && resourceLinks === infoSheets - REFERENCE_COUNT)
   check(`catalogue has ${REFERENCE_COUNT} restricted reference sheets`, REFERENCE_COUNT === 11)
 
   // 2. Search + open the PHQ-9, answer everything, score
   await page.getByPlaceholder(/Rechercher/).fill('PHQ-9')
   await page.waitForTimeout(150)
   const phq = page.locator('[data-slot=card]').filter({ hasText: 'PHQ-9' }).first()
-  await phq.getByRole('button', { name: /Commencer/ }).click()
+  await phq.getByRole('button', { name: /Prendre le test/ }).click()
   const answered = await answerAll(page)
   check(`PHQ-9 has 9 questions (got ${answered})`, answered === 9)
   await page.getByRole('button', { name: /Calculer mon score/ }).first().click()
@@ -172,7 +175,7 @@ try {
   check(`restricted 30-item NSS shown as one public reference card (got ${restrictedCards})`, restrictedCards === 1)
   const nssCard = page.locator('[data-slot=card]').filter({ hasText: 'NSS — Spectre narcissique' }).first()
   check('restricted NSS card is a reference sheet', (await nssCard.innerText()).includes('Fiche de référence'))
-  await nssCard.getByRole('button', { name: /Lire/ }).click()
+  await nssCard.getByRole('button', { name: /Fiche/ }).click()
   await page.getByText('ne sont pas reproduits dans la version publique').waitFor()
   check('restricted NSS shows the not-reproduced notice', true)
   check('restricted NSS shows its credit', (await page.getByText('Mentions et droits').count()) > 0)
@@ -184,21 +187,25 @@ try {
   )
   check('restricted NSS has no questions', (await page.locator('[role=radiogroup]').count()) === 0)
 
-  // 5c. The public NSS short form shows its summary, credit, further reading and guide
+  // 5c. The in-test "?" dialog shows the sheet content, guide and online links
   await page.goto(BASE)
   await page.getByPlaceholder(/Rechercher/).fill('NSS court')
   await page.waitForTimeout(150)
-  await page.locator('[data-slot=card]').filter({ hasText: 'NSS court' }).first().getByRole('button', { name: /Commencer/ }).click()
-  await page.getByText('En bref').first().waitFor()
-  check('NSS-9 summary shown', (await page.getByText('En bref').count()) > 0)
-  check('NSS-9 credit shown', (await page.getByText('Mentions et droits').count()) > 0)
-  check('NSS-9 further reading shown', (await page.getByText('Pour aller plus loin').count()) > 0)
+  await page.locator('[data-slot=card]').filter({ hasText: 'NSS court' }).first().getByRole('button', { name: /Prendre le test/ }).click()
+  await page.getByRole('button', { name: 'Aide et fiche du test' }).click()
+  const helpDialog = page.getByRole('dialog')
+  await helpDialog.getByText('En bref').first().waitFor()
+  const helpText = (await helpDialog.innerText()).toLowerCase()
+  check('help dialog shows NSS-9 summary', helpText.includes('en bref'))
+  check('help dialog shows credit', helpText.includes('mentions et droits'))
+  check('help dialog shows further reading', helpText.includes('pour aller plus loin'))
   check(
-    'NSS spectrum guide shown (ND/HN/EN + degrees)',
-    (await page.getByText('Narcissisme sain').count()) > 0 &&
-      (await page.getByText('Les degrés du spectre').count()) > 0 &&
-      (await page.getByText('Addiction').count()) > 0,
+    'help dialog shows NSS spectrum guide (ND/HN/EN + degrees)',
+    helpText.includes('narcissisme sain') &&
+      helpText.includes('les degrés du spectre') &&
+      helpText.includes('addiction'),
   )
+  await page.keyboard.press('Escape')
 
   // 5d. Complete backup export + import dialog
   await page.goto(BASE)

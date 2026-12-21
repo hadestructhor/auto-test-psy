@@ -290,6 +290,13 @@ https://<user>.github.io/auto-test-psy/#/r/all/<code>?name=Sophie%20Martinez
 
 - Palette sobre teal/surface claire inspirée de Material Design 3 (hiérarchie,
   cartes, surfaces tonales, états actifs visibles), sans surcharge décorative.
+- **Cartes de tests** : deux actions distinctes — **Fiche** (page dédiée avec
+  résumé, présentation, limites, mentions, liens et ressources) et **Prendre le
+  test**. Pour les fiches sans items : **Test en ligne** (lien officiel/gratuit)
+  ou **Ressource** (lien source) à la place du test.
+- **Pendant un test** : bouton **?** dans la barre de progression, ouvrant une
+  dialogue avec toute la fiche du test, les tests en ligne, les liens et le guide
+  NSS le cas échéant, plus un accès à la fiche complète.
 - **Mobile** : navigation principale en barre inférieure fixe (4 onglets avec
   labels), en-tête compact (profil + langue), filtres en grille 2 colonnes,
   cibles tactiles agrandies (`h-10`/`h-11`), listes en accordéons.

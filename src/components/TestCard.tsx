@@ -1,23 +1,28 @@
-import { ArrowRight, CheckCircle2, Clock, FileText, ListChecks } from 'lucide-react'
+import { BookOpen, CheckCircle2, Clock, ExternalLink, FileText, ListChecks, Play } from 'lucide-react'
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card'
 import { categoryName, txt, time } from '@/lib/data'
 import { useApp } from '@/lib/app-context'
+import { externalActionFor } from '@/lib/test-links'
 import type { Test } from '@/lib/types'
 
 interface Props {
   test: Test
   done: boolean
   onStart: () => void
+  onOpenSheet: () => void
 }
 
-export function TestCard({ test, done, onStart }: Props) {
+export function TestCard({ test, done, onStart, onOpenSheet }: Props) {
   const { t, lang } = useApp()
   const isInfo = test.items.length === 0
   const name = txt(test.name, lang)
+  const external = isInfo ? externalActionFor(test, lang) : null
+  const referenceOnly = isInfo && test.restricted && !test.publicAllowed
+
   return (
-    <Card className="group h-full rounded-2xl shadow-sm ring-foreground/8 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md">
+    <Card className="group h-full rounded-2xl shadow-sm ring-foreground/10 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-md">
       <CardHeader className="gap-2 pb-2">
         <div className="flex flex-wrap items-center gap-1.5">
           <Badge variant="secondary" className="font-normal">
@@ -57,17 +62,49 @@ export function TestCard({ test, done, onStart }: Props) {
           </span>
         )}
       </CardContent>
-      <CardFooter className="border-t bg-muted/30 pt-3">
+      <CardFooter className="grid grid-cols-2 gap-2 border-t bg-muted/30 pt-3">
         <Button
           type="button"
-          variant={done ? 'outline' : 'default'}
-          className="h-10 w-full rounded-xl font-medium"
-          onClick={onStart}
-          aria-label={`${isInfo ? t('home.read') : t('home.start')} — ${name}`}
+          variant={isInfo && !referenceOnly ? 'default' : 'outline'}
+          className="h-10 w-full rounded-xl px-2.5 text-sm font-medium"
+          onClick={onOpenSheet}
+          aria-label={`${t('home.sheet')} — ${name}`}
         >
-          {isInfo ? t('home.read') : t('home.start')}
-          <ArrowRight className="size-4 transition-transform group-hover:translate-x-0.5" />
+          <BookOpen className="size-4" /> {t('home.sheet')}
         </Button>
+
+        {isInfo ? (
+          external ? (
+            <Button
+              asChild
+              variant={referenceOnly ? 'default' : 'outline'}
+              className="h-10 w-full rounded-xl px-2.5 text-sm font-medium"
+            >
+              <a
+                href={external.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${external.kind === 'official' ? t('home.onlineTest') : t('home.resource')} — ${name}`}
+              >
+                <ExternalLink className="size-4" />
+                {external.kind === 'official' ? t('home.onlineTest') : t('home.resource')}
+              </a>
+            </Button>
+          ) : (
+            <Button variant="outline" className="h-10 w-full rounded-xl" disabled>
+              {t('home.resource')}
+            </Button>
+          )
+        ) : (
+          <Button
+            type="button"
+            className="h-10 w-full rounded-xl px-2.5 text-sm font-medium"
+            onClick={onStart}
+            aria-label={`${t('home.takeTest')} — ${name}`}
+          >
+            <Play className="size-4" /> {t('home.takeTest')}
+          </Button>
+        )}
       </CardFooter>
     </Card>
   )

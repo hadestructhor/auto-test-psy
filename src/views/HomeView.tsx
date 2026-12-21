@@ -14,10 +14,11 @@ type Status = 'all' | 'done' | 'todo'
 
 interface Props {
   onOpenTest: (id: string) => void
+  onOpenSheet: (id: string) => void
   onOpenResults: () => void
 }
 
-export function HomeView({ onOpenTest, onOpenResults }: Props) {
+export function HomeView({ onOpenTest, onOpenSheet, onOpenResults }: Props) {
   const { t, lang, results, activeProfileId } = useApp()
   const [search, setSearch] = useState('')
   const [category, setCategory] = useState('all')
@@ -194,6 +195,7 @@ export function HomeView({ onOpenTest, onOpenResults }: Props) {
               test={test}
               done={doneIds.has(test.id)}
               onStart={() => onOpenTest(test.id)}
+              onOpenSheet={() => onOpenSheet(test.id)}
             />
           ))}
         </div>

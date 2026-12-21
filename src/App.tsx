@@ -2,15 +2,17 @@ import { useEffect, useState } from 'react'
 import { AppHeader, type ViewName } from '@/components/AppHeader'
 import { Toaster } from '@/components/ui/sonner'
 import { useApp } from '@/lib/app-context'
+import { testsById } from '@/lib/data'
 import { parseShareHash, type ShareRoute } from '@/lib/share-url'
 import { AboutView } from '@/views/AboutView'
 import { HomeView } from '@/views/HomeView'
 import { ProfilesView } from '@/views/ProfilesView'
 import { ResultsView } from '@/views/ResultsView'
 import { SharedResultView } from '@/views/SharedResultView'
+import { SheetView } from '@/views/SheetView'
 import { TestView } from '@/views/TestView'
 
-type View = { name: ViewName } | { name: 'test'; testId: string }
+type View = { name: ViewName } | { name: 'test'; testId: string } | { name: 'sheet'; testId: string }
 
 export default function App() {
   const { t, lang } = useApp()
@@ -27,7 +29,7 @@ export default function App() {
       return
     }
     const titleKey =
-      view.name === 'test'
+      view.name === 'test' || view.name === 'sheet'
         ? 'nav.tests'
         : ({ home: 'nav.tests', results: 'nav.results', profiles: 'nav.profiles', about: 'nav.about' } as const)[
             view.name
@@ -56,10 +58,18 @@ export default function App() {
     clearShareHash()
     setView({ name })
   }
+  const openSheet = (testId: string) => {
+    clearShareHash()
+    setView({ name: 'sheet', testId })
+  }
   const openTest = (testId: string) => {
     clearShareHash()
-    setView({ name: 'test', testId })
+    const test = testsById.get(testId)
+    if (!test || test.items.length === 0) setView({ name: 'sheet', testId })
+    else setView({ name: 'test', testId })
   }
+
+  const headerView = view.name === 'test' || view.name === 'sheet' ? 'home' : view.name
 
   return (
     <div className="flex min-h-dvh flex-col bg-background">
@@ -69,17 +79,34 @@ export default function App() {
       >
         {t('app.skipToContent')}
       </a>
-      <AppHeader view={view.name === 'test' ? 'home' : view.name} onNavigate={navigate} />
+      <AppHeader view={headerView} onNavigate={navigate} />
       <main id="main-content" className="flex-1">
         {shareRoute ? (
           <SharedResultView route={shareRoute} onLeave={() => navigate('home')} />
         ) : (
           <>
             {view.name === 'home' && (
-              <HomeView onOpenTest={openTest} onOpenResults={() => navigate('results')} />
+              <HomeView
+                onOpenTest={openTest}
+                onOpenSheet={openSheet}
+                onOpenResults={() => navigate('results')}
+              />
+            )}
+            {view.name === 'sheet' && (
+              <SheetView
+                key={view.testId}
+                testId={view.testId}
+                onBack={() => navigate('home')}
+                onStart={openTest}
+              />
             )}
             {view.name === 'test' && (
-              <TestView key={view.testId} testId={view.testId} onBack={() => navigate('home')} />
+              <TestView
+                key={view.testId}
+                testId={view.testId}
+                onBack={() => navigate('home')}
+                onOpenSheet={() => openSheet(view.testId)}
+              />
             )}
             {view.name === 'results' && <ResultsView onOpenTest={openTest} />}
             {view.name === 'profiles' && <ProfilesView onOpenResults={() => navigate('results')} />}
