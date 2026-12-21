@@ -11,6 +11,7 @@ import {
   Trash2,
 } from 'lucide-react'
 import { toast } from 'sonner'
+import { CategoryMultiSelect } from '@/components/CategoryMultiSelect'
 import { ShareDialog } from '@/components/ShareDialog'
 import {
   AlertDialog,
@@ -68,7 +69,7 @@ import type { SavedResult } from '@/lib/types'
 export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }) {
   const { t, lang, results, profiles, deleteResult, deleteResults } = useApp()
   const [profileFilter, setProfileFilter] = useState('all')
-  const [categoryFilter, setCategoryFilter] = useState('all')
+  const [categoryFilters, setCategoryFilters] = useState<string[]>([])
   const [testFilter, setTestFilter] = useState('all')
   const [search, setSearch] = useState('')
   const [detail, setDetail] = useState<SavedResult | null>(null)
@@ -86,7 +87,7 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
     return results.filter((r) => {
       if (profileFilter !== 'all' && r.profileId !== profileFilter) return false
       const test = testsById.get(r.testId)
-      if (categoryFilter !== 'all' && test?.cat !== categoryFilter) return false
+      if (categoryFilters.length > 0 && (!test || !categoryFilters.includes(test.cat))) return false
       if (testFilter !== 'all' && r.testId !== testFilter) return false
       if (!q) return true
       const hay = [test ? txt(test.name, lang) : r.testId, r.bandLabelFr, r.bandLabelEn, profileName(r.profileId)]
@@ -94,7 +95,7 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
         .toLowerCase()
       return hay.includes(q)
     })
-  }, [results, profileFilter, categoryFilter, testFilter, search, lang, profiles])
+  }, [results, profileFilter, categoryFilters, testFilter, search, lang, profiles])
 
   const groups = useMemo(() => groupHistory(filtered), [filtered])
 
@@ -108,10 +109,10 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
     return tests.filter((x) => used.has(x.id))
   }, [results])
 
-  const hasFilters = profileFilter !== 'all' || categoryFilter !== 'all' || testFilter !== 'all' || search !== ''
+  const hasFilters = profileFilter !== 'all' || categoryFilters.length > 0 || testFilter !== 'all' || search !== ''
   const reset = () => {
     setProfileFilter('all')
-    setCategoryFilter('all')
+    setCategoryFilters([])
     setTestFilter('all')
     setSearch('')
   }
@@ -238,17 +239,14 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
               ))}
             </SelectContent>
           </Select>
-          <Select value={categoryFilter} onValueChange={setCategoryFilter}>
-            <SelectTrigger aria-label={t('results.filterCategory')} className="w-full">
-              <SelectValue placeholder={t('results.filterCategory')} />
-            </SelectTrigger>
-            <SelectContent>
-              <SelectItem value="all">{t('results.filterCategory')} · {t('results.all')}</SelectItem>
-              {usedCategories.map((c) => (
-                <SelectItem key={c.id} value={c.id}>{lang === 'fr' ? c.fr : c.en}</SelectItem>
-              ))}
-            </SelectContent>
-          </Select>
+          <div className="min-w-0">
+            <CategoryMultiSelect
+              categories={usedCategories}
+              selected={categoryFilters}
+              onChange={setCategoryFilters}
+              compactOnMobile
+            />
+          </div>
           <Select value={testFilter} onValueChange={setTestFilter}>
             <SelectTrigger aria-label={t('results.filterTest')} className="col-span-2 w-full lg:col-span-1">
               <SelectValue placeholder={t('results.filterTest')} />

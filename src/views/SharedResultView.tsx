@@ -114,12 +114,12 @@ export function SharedResultView({ route, onLeave }: Props) {
           <p className="mt-1 text-sm text-muted-foreground">{t('shared.subtitle')}</p>
         </div>
         {decoded.ok && (
-          <div className="grid w-full grid-cols-2 gap-2 print:hidden sm:flex sm:w-auto sm:flex-wrap">
-            <Button variant="outline" onClick={exportSharedPdf} disabled={pdfBusy}>
+          <div className="grid w-full grid-cols-1 gap-2 print:hidden sm:flex sm:w-auto sm:flex-wrap">
+            <Button variant="outline" onClick={exportSharedPdf} disabled={pdfBusy} className="w-full sm:w-auto">
               {pdfBusy ? <Loader2 className="size-4 animate-spin" /> : <FileDown className="size-4" />}
               {pdfBusy ? t('pdf.exporting') : t('results.pdf')}
             </Button>
-            <Button onClick={importIntoApp}>
+            <Button onClick={importIntoApp} className="w-full sm:w-auto">
               <Download className="size-4" /> {t('shared.import')}
             </Button>
           </div>

@@ -343,6 +343,18 @@ export const strings = {
   'about.importError': { fr: 'Fichier invalide : aucun résultat importé.', en: 'Invalid file: no results imported.' },
   'about.imported': { fr: 'résultat(s) importé(s).', en: 'result(s) imported.' },
 
+  'filters.categories': { fr: 'Thèmes', en: 'Themes' },
+  'filters.allCategories': { fr: 'Tous les thèmes', en: 'All themes' },
+  'filters.allCategoriesShort': { fr: 'Tous', en: 'All' },
+  'filters.oneCategory': { fr: '1 thème', en: '1 theme' },
+  'filters.categoriesSelected': { fr: 'thèmes sélectionnés', en: 'themes selected' },
+  'filters.categoriesSelectedShort': { fr: 'thèmes', en: 'themes' },
+  'filters.clearCategories': { fr: 'Tout effacer', en: 'Clear' },
+  'filters.allCategoriesHint': {
+    fr: 'Aucun thème coché = tous les thèmes',
+    en: 'No theme ticked = all themes',
+  },
+  'filters.done': { fr: 'Valider', en: 'Done' },
   'common.cancel': { fr: 'Annuler', en: 'Cancel' },
   'common.delete': { fr: 'Supprimer', en: 'Delete' },
   'common.close': { fr: 'Fermer', en: 'Close' },

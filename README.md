@@ -303,6 +303,10 @@ https://<user>.github.io/auto-test-psy/#/r/all/<code>?name=Sophie%20Martinez
 - **Pendant un test** : bouton **?** dans la barre de progression, ouvrant une
   dialogue avec toute la fiche du test, les tests en ligne, les liens et le guide
   NSS le cas échéant, plus un accès à la fiche complète.
+- **Filtres de thèmes multi-sélection** sur l’Accueil et les Résultats :
+  popover avec cases à cocher (plusieurs thèmes cumulables), compteur, « Tout
+  effacer » et « Valider », largeur limitée à l’écran, grille 2 colonnes sur
+  desktop — plus de rangée de puces qui déborde.
 - **Mobile** : navigation principale en barre inférieure fixe (4 onglets avec
   labels), en-tête compact (profil + langue), filtres en grille 2 colonnes,
   cibles tactiles agrandies (`h-10`/`h-11`), listes en accordéons.
@@ -312,10 +316,11 @@ https://<user>.github.io/auto-test-psy/#/r/all/<code>?name=Sophie%20Martinez
   questions défilant seul (`max-height` adapté au viewport), options tactiles
   de 44 px minimum.
 - Accessibilité : labels `aria-label` sur les contrôles icônes, `aria-current`
-  sur la navigation, `aria-pressed` sur les filtres, focus visible, contrastes
-  renforcés, `lang` du document mis à jour avec la langue, titres de page
-  dynamiques, textes d'alerte lisibles, dialogues limités en hauteur avec
-  défilement. Aucune information critique n'est portée par la couleur seule.
+  sur la navigation, `aria-expanded` sur les menus, cases à cocher étiquetées,
+  focus visible, contrastes renforcés, `lang` du document mis à jour avec la
+  langue, titres de page dynamiques, textes d'alerte lisibles, dialogues
+  limités en hauteur avec défilement. Aucune information critique n'est portée
+  par la couleur seule.
 
 ## Déploiement GitHub Pages
 

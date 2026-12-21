@@ -90,6 +90,26 @@ try {
   check(`home shows ${REFERENCE_COUNT} online-test links and ${infoSheets - REFERENCE_COUNT} resource links (got ${onlineLinks} / ${resourceLinks})`, onlineLinks === REFERENCE_COUNT && resourceLinks === infoSheets - REFERENCE_COUNT)
   check(`catalogue has ${REFERENCE_COUNT} restricted reference sheets`, REFERENCE_COUNT === 11)
 
+  // 1b. Multi-select theme filter (several categories at once, responsive popover)
+  await page.getByRole('combobox', { name: /Thèmes/ }).click()
+  await page.getByRole('checkbox', { name: 'Autisme / ASD' }).click()
+  await page.getByRole('checkbox', { name: 'Anxiété' }).click()
+  await page.getByRole('button', { name: 'Valider' }).click()
+  await page.waitForTimeout(150)
+  const filteredCards = await page.locator('[data-slot=card]').count()
+  check(
+    `theme multi-select keeps several categories (got ${filteredCards} cards)`,
+    filteredCards > 0 &&
+      filteredCards < TOTAL_COUNT &&
+      (await page.getByRole('combobox', { name: /Thèmes — 2 thèmes/ }).count()) === 1,
+  )
+  await page.getByRole('combobox', { name: /Thèmes/ }).click()
+  await page.getByRole('button', { name: /Tout effacer/ }).click()
+  await page.getByRole('button', { name: 'Valider' }).click()
+  await page.waitForTimeout(150)
+  const restoredCards = await page.locator('[data-slot=card]').count()
+  check(`clearing theme filter restores ${TOTAL_COUNT} cards (got ${restoredCards})`, restoredCards === TOTAL_COUNT)
+
   // 2. Search + open the PHQ-9, answer everything, score
   await page.getByPlaceholder(/Rechercher/).fill('PHQ-9')
   await page.waitForTimeout(150)

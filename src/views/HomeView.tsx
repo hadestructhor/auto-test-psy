@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import { AlertTriangle, Info, ListChecks, RotateCcw, Search, SearchX, ShieldCheck } from 'lucide-react'
+import { CategoryMultiSelect } from '@/components/CategoryMultiSelect'
 import { TestCard } from '@/components/TestCard'
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert'
 import { Badge } from '@/components/ui/badge'
@@ -8,7 +9,6 @@ import { Input } from '@/components/ui/input'
 import { Tabs, TabsList, TabsTrigger } from '@/components/ui/tabs'
 import { useApp } from '@/lib/app-context'
 import { categories, categoryName, summaries, tests, txt, ui } from '@/lib/data'
-import { cn } from '@/lib/utils'
 
 type Status = 'all' | 'done' | 'todo'
 
@@ -21,7 +21,7 @@ interface Props {
 export function HomeView({ onOpenTest, onOpenSheet, onOpenResults }: Props) {
   const { t, lang, results, activeProfileId } = useApp()
   const [search, setSearch] = useState('')
-  const [category, setCategory] = useState('all')
+  const [selectedCategories, setSelectedCategories] = useState<string[]>([])
   const [status, setStatus] = useState<Status>('all')
 
   const doneIds = useMemo(
@@ -32,7 +32,7 @@ export function HomeView({ onOpenTest, onOpenSheet, onOpenResults }: Props) {
   const filtered = useMemo(() => {
     const q = search.trim().toLowerCase()
     return tests.filter((test) => {
-      if (category !== 'all' && test.cat !== category) return false
+      if (selectedCategories.length > 0 && !selectedCategories.includes(test.cat)) return false
       if (status === 'done' && !doneIds.has(test.id)) return false
       if (status === 'todo' && doneIds.has(test.id)) return false
       if (!q) return true
@@ -48,7 +48,7 @@ export function HomeView({ onOpenTest, onOpenSheet, onOpenResults }: Props) {
         .toLowerCase()
       return hay.includes(q)
     })
-  }, [search, category, status, doneIds, lang])
+  }, [search, selectedCategories, status, doneIds, lang])
 
   const usedCategories = useMemo(() => {
     const used = new Set(tests.map((x) => x.cat))
@@ -59,10 +59,10 @@ export function HomeView({ onOpenTest, onOpenSheet, onOpenResults }: Props) {
     () => results.filter((r) => r.profileId === activeProfileId).length,
     [results, activeProfileId],
   )
-  const hasFilters = search.trim() !== '' || category !== 'all' || status !== 'all'
+  const hasFilters = search.trim() !== '' || selectedCategories.length > 0 || status !== 'all'
   const reset = () => {
     setSearch('')
-    setCategory('all')
+    setSelectedCategories([])
     setStatus('all')
   }
 
@@ -126,54 +126,23 @@ export function HomeView({ onOpenTest, onOpenSheet, onOpenResults }: Props) {
           </Tabs>
         </div>
 
-        <div
-          className="-mx-1 flex gap-2 overflow-x-auto px-1 pb-1 no-scrollbar"
-          role="group"
-          aria-label={lang === 'fr' ? 'Filtrer par thème' : 'Filter by theme'}
-        >
-          <button
-            type="button"
-            onClick={() => setCategory('all')}
-            aria-pressed={category === 'all'}
-            className={cn(
-              'inline-flex min-h-9 shrink-0 items-center rounded-full border px-3.5 text-xs font-medium transition-colors outline-none focus-visible:ring-2 focus-visible:ring-ring/50 sm:text-sm',
-              category === 'all'
-                ? 'border-primary bg-primary text-primary-foreground shadow-sm'
-                : 'bg-background hover:bg-muted',
+        <div className="flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:items-center">
+          <CategoryMultiSelect
+            categories={usedCategories}
+            selected={selectedCategories}
+            onChange={setSelectedCategories}
+            className="sm:w-64"
+          />
+          <div className="flex min-w-0 flex-1 flex-wrap items-center justify-between gap-2 text-xs text-muted-foreground sm:justify-end">
+            <span>
+              <b className="text-foreground">{filtered.length}</b> {t('home.showing')}
+            </span>
+            {hasFilters && (
+              <Button variant="ghost" size="sm" onClick={reset} className="h-8 gap-1 text-xs">
+                <RotateCcw className="size-3.5" /> {t('common.clear')}
+              </Button>
             )}
-          >
-            {t('home.all')}
-          </button>
-          {usedCategories.map((c) => {
-            const active = category === c.id
-            return (
-              <button
-                key={c.id}
-                type="button"
-                onClick={() => setCategory(active ? 'all' : c.id)}
-                aria-pressed={active}
-                className={cn(
-                  'inline-flex min-h-9 shrink-0 items-center rounded-full border px-3.5 text-xs font-medium transition-colors outline-none focus-visible:ring-2 focus-visible:ring-ring/50 sm:text-sm',
-                  active
-                    ? 'border-primary bg-primary text-primary-foreground shadow-sm'
-                    : 'bg-background hover:bg-muted',
-                )}
-              >
-                {lang === 'fr' ? c.fr : c.en}
-              </button>
-            )
-          })}
-        </div>
-
-        <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-muted-foreground">
-          <span>
-            <b className="text-foreground">{filtered.length}</b> {t('home.showing')}
-          </span>
-          {hasFilters && (
-            <Button variant="ghost" size="sm" onClick={reset} className="h-8 gap-1 text-xs">
-              <RotateCcw className="size-3.5" /> {t('common.clear')}
-            </Button>
-          )}
+          </div>
         </div>
       </div>
 

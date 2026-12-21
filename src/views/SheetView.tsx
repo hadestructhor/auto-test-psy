@@ -60,11 +60,15 @@ export function SheetView({ testId, onBack, onStart }: Props) {
 
         <div className="flex shrink-0 flex-wrap gap-2">
           {canTake ? (
-            <Button className="h-10 sm:h-9" onClick={() => onStart(test.id)} aria-label={`${t('home.takeTest')} — ${txt(test.name, lang)}`}>
+            <Button
+              className="h-10 w-full sm:h-9 sm:w-auto"
+              onClick={() => onStart(test.id)}
+              aria-label={`${t('home.takeTest')} — ${txt(test.name, lang)}`}
+            >
               <Play className="size-4" /> {t('home.takeTest')}
             </Button>
           ) : external ? (
-            <Button asChild className="h-10 sm:h-9">
+            <Button asChild className="h-10 w-full sm:h-9 sm:w-auto">
               <a href={external.url} target="_blank" rel="noopener noreferrer">
                 <ExternalLink className="size-4" />
                 {external.kind === 'official' ? t('home.onlineTest') : t('home.resource')}
