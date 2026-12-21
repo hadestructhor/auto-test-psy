@@ -5,7 +5,7 @@ export interface ScoreResult {
   detail: string
 }
 
-/* Ported verbatim from the original auto-test.html (kept behaviour-identical).
+/* Ported verbatim from the original scoring function (kept behaviour-identical).
    Branches below handle tests whose scoring is not a plain sum. */
 
 export function computeScore(t: Test, answers: number[], lang: Lang): ScoreResult {

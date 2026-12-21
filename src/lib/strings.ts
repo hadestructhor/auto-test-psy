@@ -7,8 +7,8 @@ import type { Lang } from './types'
 export const strings = {
   appName: { fr: 'Auto-tests psy', en: 'Psych self-tests' },
   tagline: {
-    fr: 'Auto-évaluations validées, résultats enregistrés localement',
-    en: 'Validated self-assessments, results stored locally',
+    fr: 'Auto-évaluations bilingues, historique local et partage facile avec un professionnel',
+    en: 'Bilingual self-assessments, local history and easy sharing with a professional',
   },
   'nav.tests': { fr: 'Tests', en: 'Tests' },
   'nav.results': { fr: 'Résultats', en: 'Results' },
@@ -35,26 +35,28 @@ export const strings = {
     en: 'Delete this profile and ALL its results? This cannot be undone.',
   },
   'profile.setActive': { fr: 'Utiliser ce profil', en: 'Use this profile' },
+  'profile.openResults': { fr: 'Voir les résultats', en: 'View results' },
   'profile.activeBadge': { fr: 'Actif', en: 'Active' },
   'profile.resultsCount': { fr: 'résultat(s) enregistré(s)', en: 'saved result(s)' },
   'profile.manage': { fr: 'Gérer les profils', en: 'Manage profiles' },
   'profile.defaultName': { fr: 'Moi', en: 'Me' },
   'profile.empty': { fr: 'Aucun profil pour le moment.', en: 'No profile yet.' },
   'profile.savedOnDevice': {
-    fr: 'Les profils et résultats sont stockés dans ce navigateur, sur cette machine uniquement.',
-    en: 'Profiles and results are stored in this browser, on this machine only.',
+    fr: 'Les profils et résultats restent sur cette machine, pour suivre votre historique et le partager quand vous le souhaitez.',
+    en: 'Profiles and results stay on this machine so you can track history and share it whenever you choose.',
   },
 
   'home.title': { fr: 'Quel test voulez-vous explorer ?', en: 'Which test would you like to explore?' },
   'home.eyebrow': {
-    fr: 'Auto-évaluations · FR / EN · 100 % local',
-    en: 'Self-assessments · EN / FR · 100% local',
+    fr: 'Auto-évaluations · FR / EN · historique et partage',
+    en: 'Self-assessments · EN / FR · history and sharing',
   },
   'home.infoMeta': { fr: "Fiche d'information", en: 'Information sheet' },
   'home.subtitle': {
-    fr: 'Choisissez un thème ou cherchez un test. Les résultats sont enregistrés dans le profil actif.',
-    en: 'Pick a theme or search for a test. Results are saved to the active profile.',
+    fr: 'Choisissez un test : chaque résultat rejoint l’historique de votre profil et peut être partagé avec un professionnel (lien ou PDF).',
+    en: 'Pick a test: each result joins your profile history and can be shared with a professional (link or PDF).',
   },
+  'home.viewResults': { fr: 'Voir mon historique et partager', en: 'View history and share' },
   'home.searchPlaceholder': {
     fr: 'Rechercher (TDAH, autisme, anxiété, sommeil…)',
     en: 'Search (ADHD, autism, anxiety, sleep…)',
@@ -71,7 +73,7 @@ export const strings = {
   'home.categories': { fr: 'Thèmes', en: 'Themes' },
   'home.showing': { fr: 'test(s) affiché(s)', en: 'test(s) shown' },
 
-  'test.back': { fr: '← Retour aux tests', en: '← Back to tests' },
+  'test.back': { fr: 'Retour aux tests', en: 'Back to tests' },
   'test.answered': { fr: 'répondu', en: 'answered' },
   'test.calculate': { fr: 'Calculer mon score', en: 'Calculate my score' },
   'test.save': { fr: 'Enregistrer ce résultat', en: 'Save this result' },
@@ -131,8 +133,8 @@ export const strings = {
 
   'results.title': { fr: 'Mes résultats', en: 'My results' },
   'results.subtitle': {
-    fr: 'Tous les résultats enregistrés, filtrables et exportables.',
-    en: 'All saved results, filterable and exportable.',
+    fr: 'Historique par test : choisissez une tentative, puis partagez par lien ou PDF avec un professionnel.',
+    en: 'History by test: pick an attempt, then share it as a link or PDF with a professional.',
   },
   'results.empty': { fr: 'Aucun résultat enregistré.', en: 'No saved results.' },
   'results.emptyHint': {
@@ -182,6 +184,10 @@ export const strings = {
   'pdf.exporting': { fr: 'Génération du PDF…', en: 'Generating PDF…' },
   'test.pdf': { fr: 'PDF', en: 'PDF' },
   'test.resultSubtitle': { fr: 'Résultat d’auto-évaluation', en: 'Self-assessment result' },
+  'test.shareHint': {
+    fr: 'À partager avec votre professionnel : lien, PDF ou sauvegarde depuis Profils.',
+    en: 'To share with your professional: link, PDF or backup from Profiles.',
+  },
   'shared.pdfTitle': { fr: 'Résultats partagés', en: 'Shared results' },
   'shared.pdfSubtitle': {
     fr: 'Lien de résultat auto-déclaré, non certifié.',
@@ -236,8 +242,8 @@ export const strings = {
   'shared.badge': { fr: 'Résultat partagé', en: 'Shared result' },
   'shared.anonymous': { fr: 'Anonyme', en: 'Anonymous' },
   'shared.subtitle': {
-    fr: 'Lien auto-déclaré, à usage éducatif : ce n’est pas un document médical certifié.',
-    en: 'Self-declared link for educational use: not a certified medical document.',
+    fr: 'Lien auto-déclaré, à montrer à votre professionnel ; ce n’est pas un document médical certifié.',
+    en: 'Self-declared link to show your professional; not a certified medical document.',
   },
   'shared.import': { fr: 'Importer dans mes résultats', en: 'Import into my results' },
   'shared.importError': { fr: 'Aucun résultat importé.', en: 'No results imported.' },
@@ -282,13 +288,29 @@ export const strings = {
 
   'about.title': { fr: 'À propos', en: 'About' },
   'about.body': {
-    fr: 'Cette application regroupe des auto-évaluations de dépistage psychologique. Ce ne sont pas des diagnostics : un score indique seulement que quelque chose mérite d\'être exploré avec un professionnel. Vos données restent sur cette machine, dans le stockage local du navigateur, et ne sont jamais envoyées sur internet.',
-    en: 'This app collects psychological self-screening questionnaires. They are not diagnoses: a score only means something is worth exploring with a professional. Your data stays on this machine, in the browser\'s local storage, and is never uploaded.',
+    fr: 'Cette application donne accès à des auto-évaluations psychologiques, conserve leur historique par profil et facilite leur partage avec un professionnel (lien, PDF ou sauvegarde). Ce ne sont pas des diagnostics : un score indique seulement ce qui mérite d’être exploré.',
+    en: 'This app provides access to psychological self-assessments, keeps their history by profile and makes them easy to share with a professional (link, PDF or backup). They are not diagnoses: a score only points to what is worth exploring.',
+  },
+  'about.steps': { fr: 'Comment ça marche', en: 'How it works' },
+  'about.step1Title': { fr: '1. Choisir un test', en: '1. Pick a test' },
+  'about.step1Body': {
+    fr: 'Parmi 90 auto-évaluations bilingues classées par thème, avec une recherche.',
+    en: 'Browse 90 bilingual self-assessments by theme, with search.',
+  },
+  'about.step2Title': { fr: '2. Suivre son historique', en: '2. Track your history' },
+  'about.step2Body': {
+    fr: 'Chaque résultat est conservé par profil ; le plus récent s’affiche en premier et les tentatives plus anciennes restent consultables.',
+    en: 'Every result is kept per profile; the latest appears first and older attempts remain available.',
+  },
+  'about.step3Title': { fr: '3. Partager avec un professionnel', en: '3. Share with a professional' },
+  'about.step3Body': {
+    fr: 'Depuis la fiche d’un test ou l’onglet Résultats : lien compact, export PDF côté client, ou sauvegarde complète du profil.',
+    en: 'From a test sheet or the Results tab: compact link, client-side PDF export, or full profile backup.',
   },
   'about.data': { fr: 'Vos données', en: 'Your data' },
   'about.dataBody': {
-    fr: 'Profils et résultats sont enregistrés dans le navigateur (localStorage). Vider le cache les efface : exportez avant si vous y tenez. Rien n\'est transmis à un serveur.',
-    en: 'Profiles and results are stored in the browser (localStorage). Clearing site data erases them: export first if you care. Nothing is sent to a server.',
+    fr: 'Profils et résultats sont enregistrés dans le navigateur (localStorage). Rien n’est envoyé à un serveur tant que vous ne partagez pas vous-même un lien, un PDF ou une sauvegarde. Vider les données du site efface tout : exportez avant.',
+    en: 'Profiles and results are stored in the browser (localStorage). Nothing is sent to a server unless you share a link, PDF or backup yourself. Clearing site data erases everything: export first.',
   },
   'about.credit': {
     fr: 'Les questionnaires sont cités avec leurs auteurs et des sources dans chaque test. Plusieurs sont protégés par copyright : voir les conditions dans chaque fiche.',
@@ -297,8 +319,8 @@ export const strings = {
   'about.sources': { fr: 'Sources et droits', en: 'Sources and rights' },
   'about.import': { fr: 'Importer des résultats', en: 'Import results' },
   'about.importHint': {
-    fr: 'Importez un export JSON de résultats (même depuis une autre machine).',
-    en: 'Import a JSON results export (even from another machine).',
+    fr: 'Importez un export JSON de résultats (même depuis une autre machine). Pour une sauvegarde complète profils + résultats, utilisez Profils → Sauvegarde complète.',
+    en: 'Import a JSON results export (even from another machine). For a full profiles + results backup, use Profiles → Complete backup.',
   },
   'about.importError': { fr: 'Fichier invalide : aucun résultat importé.', en: 'Invalid file: no results imported.' },
   'about.imported': { fr: 'résultat(s) importé(s).', en: 'result(s) imported.' },
@@ -316,8 +338,8 @@ export const strings = {
   'common.info': { fr: 'Fiche', en: 'Information' },
 
   'footer.notice': {
-    fr: 'Page non médicale · données locales uniquement · les disponibilités et tarifs des professionnels changent, vérifiez avant de vous déplacer.',
-    en: 'Not a medical page · local data only · professional availability and prices change, verify before travelling.',
+    fr: 'Auto-tests psy — auto-évaluations à titre éducatif, sans but commercial. Un résultat est un point de départ à partager avec un professionnel, pas un diagnostic. Vos données restent sur cet appareil.',
+    en: 'Psych self-tests — self-assessments for educational purposes, non-commercial. A result is a starting point to share with a professional, not a diagnosis. Your data stays on this device.',
   },
 } satisfies Record<string, { fr: string; en: string }>
 

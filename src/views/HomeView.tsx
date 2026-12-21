@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { AlertTriangle, Info, RotateCcw, Search, SearchX, ShieldCheck } from 'lucide-react'
+import { AlertTriangle, Info, ListChecks, RotateCcw, Search, SearchX, ShieldCheck } from 'lucide-react'
 import { TestCard } from '@/components/TestCard'
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert'
 import { Badge } from '@/components/ui/badge'
@@ -14,9 +14,10 @@ type Status = 'all' | 'done' | 'todo'
 
 interface Props {
   onOpenTest: (id: string) => void
+  onOpenResults: () => void
 }
 
-export function HomeView({ onOpenTest }: Props) {
+export function HomeView({ onOpenTest, onOpenResults }: Props) {
   const { t, lang, results, activeProfileId } = useApp()
   const [search, setSearch] = useState('')
   const [category, setCategory] = useState('all')
@@ -74,7 +75,7 @@ export function HomeView({ onOpenTest }: Props) {
           </div>
           <h1 className="text-[22px] font-semibold tracking-tight sm:text-4xl">{t('home.title')}</h1>
           <p className="mt-1.5 max-w-2xl text-sm text-muted-foreground sm:mt-2 sm:text-base">{t('home.subtitle')}</p>
-          <div className="mt-3 flex flex-wrap gap-2 text-xs text-muted-foreground sm:mt-4">
+          <div className="mt-3 flex flex-wrap items-center gap-2 text-xs text-muted-foreground sm:mt-4">
             <Badge variant="secondary" className="font-normal">{tests.length} tests</Badge>
             <Badge variant="secondary" className="font-normal">
               {categories.length} {lang === 'fr' ? 'thèmes' : 'themes'}
@@ -82,6 +83,11 @@ export function HomeView({ onOpenTest }: Props) {
             <Badge variant="secondary" className="font-normal">
               {activeProfileResults} {t('results.count')}
             </Badge>
+            {activeProfileResults > 0 && (
+              <Button variant="outline" size="sm" onClick={onOpenResults} className="ml-0 h-8 gap-1.5 rounded-full bg-background text-xs sm:ml-1">
+                <ListChecks className="size-3.5" /> {t('home.viewResults')}
+              </Button>
+            )}
           </div>
         </div>
       </section>

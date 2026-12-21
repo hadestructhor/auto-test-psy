@@ -7,7 +7,7 @@
  * band ordering, metadata, links, and that every scored test produces a
  * finite score with a maximum answer key.
  */
-import { categoriesById, meanings, nssGuide, officialLinks, summaries, tests, time } from '../src/lib/data.ts'
+import { categoriesById, meanings, nssGuide, officialLinks, summaries, tests, time, ui } from '../src/lib/data.ts'
 import { computeScore } from '../src/lib/scoring.ts'
 
 const issues: string[] = []
@@ -130,6 +130,18 @@ for (const test of tests) {
     fail(`${test.id}: scoring threw ${(error as Error).message}`)
   }
 }
+
+const legacyCopy =
+  /auto-test\.html|plus haut dans cette page|déjà présent|disponibilités et tarifs|tarifs des professionnels|page non médicale/i
+for (const test of tests) {
+  for (const key of ['desc', 'what', 'limit', 'credit', 'sub'] as const) {
+    const value = test[key]
+    if (value && legacyCopy.test(JSON.stringify(value))) fail(`${test.id}: legacy page copy in ${key}`)
+  }
+  const summary = summaries[test.id]?.summary
+  if (summary && legacyCopy.test(JSON.stringify(summary))) fail(`${test.id}: legacy page copy in summary`)
+}
+if (legacyCopy.test(JSON.stringify(ui))) fail('legacy page copy in ui.json')
 
 for (const id of Object.keys(summaries)) {
   if (!ids.has(id)) fail(`summary for unknown test id: ${id}`)

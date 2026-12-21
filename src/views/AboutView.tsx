@@ -64,6 +64,24 @@ export function AboutView() {
       </Card>
 
       <Card className="mb-4">
+        <CardHeader className="pb-3">
+          <CardTitle className="text-base">{t('about.steps')}</CardTitle>
+        </CardHeader>
+        <CardContent className="grid gap-3 sm:grid-cols-3">
+          {[
+            { title: t('about.step1Title'), body: t('about.step1Body') },
+            { title: t('about.step2Title'), body: t('about.step2Body') },
+            { title: t('about.step3Title'), body: t('about.step3Body') },
+          ].map((step) => (
+            <div key={step.title} className="rounded-xl border bg-muted/25 p-3">
+              <p className="text-sm font-medium text-foreground">{step.title}</p>
+              <p className="mt-1 text-xs leading-relaxed text-muted-foreground sm:text-sm">{step.body}</p>
+            </div>
+          ))}
+        </CardContent>
+      </Card>
+
+      <Card className="mb-4">
         <CardHeader>
           <CardTitle className="flex items-center gap-2 text-base">
             <span className="flex size-8 items-center justify-center rounded-lg bg-primary/10 text-primary">

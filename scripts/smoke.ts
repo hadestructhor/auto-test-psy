@@ -74,6 +74,12 @@ try {
   await page.waitForSelector('[data-slot=card]')
   const cards = await page.locator('[data-slot=card]').count()
   check(`home shows all ${TOTAL_COUNT} test cards (got ${cards})`, cards === TOTAL_COUNT)
+  const homeBody = await page.locator('body').innerText()
+  check(
+    'footer reflects the self-test/history/sharing purpose',
+    homeBody.includes('point de départ à partager avec un professionnel') &&
+      !homeBody.includes('disponibilités et tarifs'),
+  )
   const startButtons = await page.getByRole('button', { name: /Commencer/ }).count()
   check(`home shows ${INTERACTIVE_COUNT} interactive tests (got ${startButtons})`, startButtons === INTERACTIVE_COUNT)
   const readButtons = await page.getByRole('button', { name: /Lire/ }).count()

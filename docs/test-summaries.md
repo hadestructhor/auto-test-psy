@@ -842,9 +842,9 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **EN —** This 7-item questionnaire rates panic disorder severity over the past 7 days: attacks, anticipatory anxiety, avoidance and impact on daily life. Each answer scores 0–4; the total ranges from 0 to 28 (index = total ÷ 7). With no validated cut-off for this self-report version, a high score does not replace an interview or establish a diagnosis.
 
-**Limite (FR) —** Il n'existe pas de seuil de dépistage validé pour la version auto-administrée : les bandes ci-dessous sont indicatives. Un score élevé ne remplace pas un entretien, et une crise isolée n'est pas un trouble panique.
+**Limite (FR) —** Il n'existe pas de seuil de dépistage validé pour la version auto-administrée : les bandes d'interprétation sont indicatives. Un score élevé ne remplace pas un entretien, et une crise isolée n'est pas un trouble panique.
 
-**Limit (EN) —** There is no validated screening cut-off for the self-report version: the bands below are indicative. A high score does not replace an interview, and a single attack is not panic disorder.
+**Limit (EN) —** There is no validated screening cut-off for the self-report version: the interpretation bands are indicative. A high score does not replace an interview, and a single attack is not panic disorder.
 
 **Mentions (FR) —** © M. Katherine Shear — reproduction autorisée aux cliniciens et chercheurs uniquement ; retirée de la version publique.
 
@@ -1113,9 +1113,9 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **EN —** The BSQ-8C measures concern about body shape over the past four weeks: fear of gaining weight, comparison and social self-consciousness. The total ranges from 8 to 48 and is read with indicative bands (low, mild, moderate, marked) that are not official and vary across cultures. Concern about body shape is not an eating disorder: this is not a diagnosis.
 
-**Limite (FR) —** Une préoccupation pour la silhouette n'est pas un trouble du comportement alimentaire : le SCOFF, déjà présent, dépiste les TCA.
+**Limite (FR) —** Une préoccupation pour la silhouette n'est pas un trouble du comportement alimentaire : le test SCOFF, disponible dans l'application, dépiste les TCA.
 
-**Limit (EN) —** Concern about body shape is not an eating disorder: the SCOFF, already on this page, screens for those.
+**Limit (EN) —** Concern about body shape is not an eating disorder: the SCOFF test, available in the app, screens for those.
 
 **Mentions (FR) —** © Cooper, Taylor, Cooper & Fairburn 1987 — BSQ-8C. Reproduction inchangée tolérée à but non lucratif ; traduction française réalisée pour l'auto-évaluation, sans but commercial.
 
@@ -1556,11 +1556,11 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **FR —** Le Brief Pain Inventory est une mesure de référence de la douleur (IMMPACT, British Pain Society, IASP). Cette fiche ne reproduit aucun item protégé par copyright et ne donne aucun score : elle renvoie au formulaire officiel, où sévérité (1–4 légère, 5–6 modérée, 7–10 sévère) et interférence (moyenne sous 2 légère, 2–5 modérée, au-delà de 5 sévère) sont cotées. Une douleur persistante doit toujours être évaluée par un médecin.
 
-**EN —** The Brief Pain Inventory is a reference pain measure (IMMPACT, British Pain Society, IASP). This page reproduces no copyrighted items and gives no score: it points to the official form, where severity (1–4 mild, 5–6 moderate, 7–10 severe) and interference (mean below 2 mild, 2–5 moderate, above 5 severe) are rated. Persistent pain should always be assessed by a doctor.
+**EN —** The Brief Pain Inventory is a reference pain measure (IMMPACT, British Pain Society, IASP). this sheet reproduces no copyrighted items and gives no score: it points to the official form, where severity (1–4 mild, 5–6 moderate, 7–10 severe) and interference (mean below 2 mild, 2–5 moderate, above 5 severe) are rated. Persistent pain should always be assessed by a doctor.
 
 **Limite (FR) —** © 1991 Charles S. Cleeland — le BPI ne peut être reproduit, traduit ou modifié sans autorisation écrite (symptomresearch@mdanderson.org). Cette fiche ne contient aucun item et ne donne pas de score : elle sert uniquement à vous orienter vers le formulaire officiel. Une douleur persistante doit toujours être évaluée par un médecin.
 
-**Limit (EN) —** © 1991 Charles S. Cleeland — the BPI may not be reproduced, translated or modified without written permission (symptomresearch@mdanderson.org). This page contains no items and gives no score: it only points you to the official form. Persistent pain should always be assessed by a doctor.
+**Limit (EN) —** © 1991 Charles S. Cleeland — the BPI may not be reproduced, translated or modified without written permission (symptomresearch@mdanderson.org). This sheet contains no items and gives no score: it only points you to the official form. Persistent pain should always be assessed by a doctor.
 
 - **Pour aller plus loin (FR) :** [Wikipédia — Douleur](https://fr.wikipedia.org/wiki/Douleur) · [Inserm — Dossier Douleur](https://www.inserm.fr/dossier/douleur/)
 - **Further reading (EN):** [Wikipedia — Pain scale](https://en.wikipedia.org/wiki/Pain_scale) · [Wikipedia — Pain](https://en.wikipedia.org/wiki/Pain)
@@ -1598,9 +1598,9 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **EN —** The PANAS measures two independent mood dimensions: positive affect (energy, enthusiasm, alertness) and negative affect (distress, irritability, nervousness). Each subscale is read separately, with no total score or diagnostic threshold, and can be compared with indicative norms. It is an information tool, not a diagnosis: low positive affect is not depression, nor is high negative affect anxiety.
 
-**Limite (FR) —** © 1988 American Psychological Association. L'APA autorise la reproduction à des fins pédagogiques avec citation complète, mais toute autre utilisation nécessite une autorisation (diffusion via Mapi Research Trust). Aucun item n'est reproduit sur cette page. Les deux dimensions sont indépendantes : un affect positif bas n'est pas la dépression, et un affect négatif élevé n'est pas l'anxiété.
+**Limite (FR) —** © 1988 American Psychological Association. L'APA autorise la reproduction à des fins pédagogiques avec citation complète, mais toute autre utilisation nécessite une autorisation (diffusion via Mapi Research Trust). Aucun item n'est reproduit sur cette fiche. Les deux dimensions sont indépendantes : un affect positif bas n'est pas la dépression, et un affect négatif élevé n'est pas l'anxiété.
 
-**Limit (EN) —** © 1988 American Psychological Association. APA permits reproduction for teaching with full citation, but any other use requires permission (distribution via Mapi Research Trust). No items are reproduced on this page. The two dimensions are independent: low positive affect is not depression, and high negative affect is not anxiety.
+**Limit (EN) —** © 1988 American Psychological Association. APA permits reproduction for teaching with full citation, but any other use requires permission (distribution via Mapi Research Trust). No items are reproduced on this sheet. The two dimensions are independent: low positive affect is not depression, and high negative affect is not anxiety.
 
 - **Pour aller plus loin (FR) :** [Affect (psychologie) — Wikipédia](https://fr.wikipedia.org/wiki/Affect) · [L'échelle PANAS abrégée en langue française — Em-consulte](https://www.em-consulte.com/article/1661186/l-echelle-positive-and-negative-affect-schedule-ab)
 - **Further reading (EN):** [Positive and Negative Affect Schedule — Wikipedia](https://en.wikipedia.org/wiki/Positive_and_Negative_Affect_Schedule) · [Watson, Clark & Tellegen (1988): original PANAS validation — PubMed](https://pubmed.ncbi.nlm.nih.gov/3397865/)
@@ -1613,9 +1613,9 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **EN —** The SUPPS-P is the short form of the UPPS-P, which breaks impulsivity into five dimensions: negative urgency, positive urgency, lack of premeditation, lack of perseverance and sensation seeking. Each 4-item subscale is scored separately and compared with reference means; there is no validated total score or diagnostic cut-off. Interpretation is dimensional, not diagnostic, and sensation seeking is not a problem in itself.
 
-**Limite (FR) —** © Lynam, Cyders et al. — l'ISRI diffuse le formulaire avec l'autorisation des auteurs pour la recherche ; aucune autorisation de reproduction sur un site public n'a été trouvée. Les items ont été retirés de cette page. La recherche de sensations n'est pas en soi un problème : ce sont les conséquences qui comptent.
+**Limite (FR) —** © Lynam, Cyders et al. — l'ISRI diffuse le formulaire avec l'autorisation des auteurs pour la recherche ; aucune autorisation de reproduction sur un site public n'a été trouvée. Les items ont été retirés de cette fiche. La recherche de sensations n'est pas en soi un problème : ce sont les conséquences qui comptent.
 
-**Limit (EN) —** © Lynam, Cyders et al. — ISRI distributes the form with the authors' permission for research; no permission for public website reproduction was found. Items have been left off this page. Sensation seeking is not a problem in itself: consequences are what matter.
+**Limit (EN) —** © Lynam, Cyders et al. — ISRI distributes the form with the authors' permission for research; no permission for public website reproduction was found. Items have been left off this sheet. Sensation seeking is not a problem in itself: consequences are what matter.
 
 - **Pour aller plus loin (FR) :** [Impulsivité — Wikipédia](https://fr.wikipedia.org/wiki/Impulsivit%C3%A9) · [Prise de risque — Wikipédia](https://fr.wikipedia.org/wiki/Prise_de_risque)
 - **Further reading (EN):** [Impulsivity — Wikipedia](https://en.wikipedia.org/wiki/Impulsivity) · [UPPS-P — International Society for Research on Impulsivity](https://www.impulsivity.org/measurement/upps-p)
@@ -1670,9 +1670,9 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **EN —** The EQ-i 2.0 is an emotional intelligence inventory used in business and coaching: 133 items rated 1–5, grouped into five composites (self-perception, self-expression, interpersonal relationships, decision making, stress management). It yields a global score (mean 100, SD 15) and subscale scores, but administration and scoring require certified professionals. It is not a clinical test or a diagnosis.
 
-**Limite (FR) —** Ce n'est pas un test clinique ni un diagnostic. Si vous cherchez une auto-évaluation gratuite de l'intelligence émotionnelle, le TEIQue-SF et le WLEIS sont disponibles plus haut dans cette page.
+**Limite (FR) —** Ce n'est pas un test clinique ni un diagnostic. Si vous cherchez une auto-évaluation gratuite de l'intelligence émotionnelle, le TEIQue-SF et le WLEIS sont disponibles dans l'application.
 
-**Limit (EN) —** This is not a clinical test or a diagnosis. If you want a free self-assessment of emotional intelligence, TEIQue-SF and WLEIS are available earlier on this page.
+**Limit (EN) —** This is not a clinical test or a diagnosis. If you want a free self-assessment of emotional intelligence, TEIQue-SF and WLEIS are available in the app.
 
 - **Pour aller plus loin (FR) :** [Intelligence émotionnelle — Wikipédia](https://fr.wikipedia.org/wiki/Intelligence_%C3%A9motionnelle) · [EQ-i 2.0 — annexe technique en français (Multi-Health Systems)](https://cdn.mhs.com/mhsdocs/EQi20Manual/FRC/print/ref/p_a11.html)
 - **Further reading (EN):** [Emotional intelligence — Wikipedia](https://en.wikipedia.org/wiki/Emotional_intelligence) · [EQ-i 2.0 — Multi-Health Systems (publisher)](https://mhs.com/eq-i-2-0/)

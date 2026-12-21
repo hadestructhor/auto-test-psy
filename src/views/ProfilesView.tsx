@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react'
-import { Check, Download, FileUp, Pencil, Plus, Trash2, UserRound } from 'lucide-react'
+import { Download, FileUp, ListChecks, Pencil, Plus, Trash2, UserRound } from 'lucide-react'
 import { toast } from 'sonner'
 import { ImportBackupDialog } from '@/components/ImportBackupDialog'
 import { ProfileDialog } from '@/components/ProfileDialog'
@@ -21,7 +21,7 @@ import { useApp } from '@/lib/app-context'
 import { buildBackup, downloadBackup, parseBackupText, type BackupFile } from '@/lib/backup'
 import type { Profile } from '@/lib/types'
 
-export function ProfilesView() {
+export function ProfilesView({ onOpenResults }: { onOpenResults?: () => void }) {
   const { t, lang, profiles, activeProfileId, setActiveProfile, deleteProfile, results } = useApp()
   const [dialogOpen, setDialogOpen] = useState(false)
   const [editing, setEditing] = useState<Profile | null>(null)
@@ -89,12 +89,13 @@ export function ProfilesView() {
               <CardFooter className="flex flex-wrap gap-2 bg-muted/30 pt-3">
                 <Button
                   size="sm"
-                  variant={p.id === activeProfileId ? 'secondary' : 'default'}
-                  disabled={p.id === activeProfileId}
-                  onClick={() => setActiveProfile(p.id)}
-                  className="h-9 flex-1 sm:flex-none"
+                  onClick={() => {
+                    if (p.id !== activeProfileId) setActiveProfile(p.id)
+                    onOpenResults?.()
+                  }}
+                  className="h-9 flex-1 gap-1.5 sm:flex-none"
                 >
-                  <Check className="size-4" /> {t('profile.setActive')}
+                  <ListChecks className="size-4" /> {t('profile.openResults')}
                 </Button>
                 <Button size="sm" variant="outline" className="size-9" onClick={() => { setEditing(p); setDialogOpen(true) }} aria-label={t('profile.rename')}>
                   <Pencil className="size-4" />

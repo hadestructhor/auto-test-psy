@@ -1,8 +1,11 @@
 # Auto-tests psy
 
-Application web de **90 auto-évaluations psychologiques** bilingues (FR/EN), avec
-profils, historique des résultats, filtres et exports. Entièrement côté navigateur :
-aucune donnée n'est envoyée à un serveur.
+Application web de **90 auto-évaluations psychologiques** bilingues (FR/EN),
+pensée pour **donner accès aux tests**, **suivre leur historique par profil** et
+**partager facilement les résultats avec un professionnel** : lien compact,
+export PDF côté client et sauvegarde complète (profils + résultats). Filtres,
+recherche et exports sont intégrés. Entièrement côté navigateur : aucune donnée
+n'est envoyée à un serveur.
 
 > Ces questionnaires sont des outils de **dépistage**, pas des diagnostics. Les
 > scores indiquent ce qui mérite d'être exploré avec un professionnel.

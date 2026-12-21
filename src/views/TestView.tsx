@@ -205,6 +205,7 @@ export function TestView({ testId, onBack }: Props) {
               />
             )}
             <Links links={test.links} title={t('test.links')} />
+            <Section title={t('test.digitalized')} body={t('test.digitalizedBody')} />
           </CardContent>
         </Card>
       ) : (
@@ -362,6 +363,7 @@ export function TestView({ testId, onBack }: Props) {
                     <span className="text-xs text-muted-foreground">
                       {t('test.savedTo')} : <b>{activeProfile?.name}</b>
                     </span>
+                    <p className="basis-full text-xs text-muted-foreground">{t('test.shareHint')}</p>
                   </div>
                 </CardContent>
               </Card>
@@ -430,26 +432,28 @@ export function TestView({ testId, onBack }: Props) {
         </Card>
       )}
 
-      <Card className="mt-8">
-        <CardContent className="space-y-4 pt-6 text-sm leading-relaxed">
-          {guide && <SpectrumGuide guide={guide} lang={lang} />}
-          {summary && !infoOnly && <Section title={t('test.summary')} body={summary.summary[lang]} />}
-          <Section title={t('test.about')} body={txt(test.desc, lang)} />
-          <Section title={t('test.howItWorks')} body={txt(test.what, lang)} />
-          <Section title={t('test.limits')} body={txt(test.limit, lang)} />
-          {test.credit && <Section title={t('test.credits')} body={txt(test.credit, lang)} />}
-          <Section title={t('test.digitalized')} body={t('test.digitalizedBody')} />
-          {summary && (
-            <FurtherReading
-              links={summary.links}
-              lang={lang}
-              title={t('test.furtherReading')}
-              otherTitle={t('test.otherLinks')}
-            />
-          )}
-          <Links links={test.links} title={t('test.links')} />
-        </CardContent>
-      </Card>
+      {!infoOnly && (
+        <Card className="mt-8">
+          <CardContent className="space-y-4 pt-6 text-sm leading-relaxed">
+            {guide && <SpectrumGuide guide={guide} lang={lang} />}
+            {summary && <Section title={t('test.summary')} body={summary.summary[lang]} />}
+            <Section title={t('test.about')} body={txt(test.desc, lang)} />
+            <Section title={t('test.howItWorks')} body={txt(test.what, lang)} />
+            <Section title={t('test.limits')} body={txt(test.limit, lang)} />
+            {test.credit && <Section title={t('test.credits')} body={txt(test.credit, lang)} />}
+            <Section title={t('test.digitalized')} body={t('test.digitalizedBody')} />
+            {summary && (
+              <FurtherReading
+                links={summary.links}
+                lang={lang}
+                title={t('test.furtherReading')}
+                otherTitle={t('test.otherLinks')}
+              />
+            )}
+            <Links links={test.links} title={t('test.links')} />
+          </CardContent>
+        </Card>
+      )}
 
       <ShareDialog
         open={!!shareTargets}

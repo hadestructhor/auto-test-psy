@@ -4,12 +4,12 @@
     "en": "Self-screens: ADHD, autism, borderline & narcissism"
   },
   "subtitle": {
-    "fr": "90 échelles de dépistage publiées, avec les vrais items et les grilles de score. Filtre par thème et recherche inclus. Tout fonctionne dans votre navigateur : rien n'est envoyé sur internet.",
-    "en": "90 published screening scales with original items and scoring rules. Theme filter and search included. Everything runs in your browser — nothing is uploaded."
+    "fr": "90 auto-évaluations bilingues, avec historique par profil et partage facile (lien, PDF, sauvegarde) pour préparer un échange avec un professionnel. Tout fonctionne dans votre navigateur.",
+    "en": "90 bilingual self-assessments with per-profile history and easy sharing (link, PDF, backup) to prepare a conversation with a professional. Everything runs in your browser."
   },
   "disclaimer": {
-    "fr": "Ce ne sont pas des diagnostics. Un score indique seulement « cela mérite d'être exploré ». Apportez vos résultats et une courte chronologie de votre enfance à un professionnel. Un score bas n'exclut rien si vous souffrez.",
-    "en": "These are not diagnoses. A score only means 'worth exploring'. Bring your results and a short childhood timeline to a professional. A low score never invalidates your suffering."
+    "fr": "Ce ne sont pas des diagnostics. Un score indique seulement « cela mérite d'être exploré ». Partagez vos résultats avec un professionnel (lien, PDF ou sauvegarde). Un score bas n'exclut rien si vous souffrez.",
+    "en": "These are not diagnoses. A score only means 'worth exploring'. Share your results with a professional (link, PDF or backup). A low score never invalidates your suffering."
   },
   "crisis": {
     "fr": "Si vous êtes en danger immédiat ou pensez à vous faire du mal, contactez le numéro d'urgence de votre pays ou une ligne d'écoute maintenant.",
@@ -116,12 +116,12 @@
     "en": "Date"
   },
   "footer": {
-    "fr": "Page indépendante, non médicale. Les items sont traduits à titre indicatif ; la version anglaise fait foi pour les instruments validés.",
-    "en": "Independent, non-medical page. Items are translated for information; the English wording is authoritative for validated instruments."
+    "fr": "Auto-évaluations à titre éducatif, sans but commercial. Un résultat est un point de départ à partager avec un professionnel, pas un diagnostic.",
+    "en": "Self-assessments for educational purposes, non-commercial. A result is a starting point to share with a professional, not a diagnosis."
   },
   "footer2": {
-    "fr": "Hébergement prévu sur GitHub : n'hésitez pas à partager, mais ne remplacez pas un avis professionnel.",
-    "en": "Intended for GitHub hosting: feel free to share, but never substitute professional advice."
+    "fr": "Vos données restent sur cet appareil ; le partage se fait uniquement par un lien, un PDF ou une sauvegarde que vous choisissez d'envoyer.",
+    "en": "Your data stays on this device; sharing only happens through a link, PDF or backup you choose to send."
   },
   "choose": {
     "fr": "Choisissez un dépistage",
@@ -156,8 +156,8 @@
     "en": "To do"
   },
   "doneNotice": {
-    "fr": "Vous avez déjà enregistré un résultat pour ce test. Le renregistrer écrasera le précédent.",
-    "en": "You already saved a result for this test. Saving again will overwrite it."
+    "fr": "Un résultat est déjà enregistré pour ce test : un nouvel enregistrement s'ajoutera à l'historique du profil.",
+    "en": "A result is already saved for this test: saving again adds a new attempt to the profile history."
   },
   "language": {
     "fr": "Langue",

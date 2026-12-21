@@ -17453,8 +17453,8 @@
       "en": "A panic attack is a sudden rush of fear with at least 4 symptoms (racing heart, sweating, trembling, breathlessness, chest pain, nausea, dizziness, fear of dying…) peaking within 10 minutes. Each answer scores 0–4; total 0–28, composite = total ÷ 7."
     },
     "limit": {
-      "fr": "Il n'existe pas de seuil de dépistage validé pour la version auto-administrée : les bandes ci-dessous sont indicatives. Un score élevé ne remplace pas un entretien, et une crise isolée n'est pas un trouble panique.",
-      "en": "There is no validated screening cut-off for the self-report version: the bands below are indicative. A high score does not replace an interview, and a single attack is not panic disorder."
+      "fr": "Il n'existe pas de seuil de dépistage validé pour la version auto-administrée : les bandes d'interprétation sont indicatives. Un score élevé ne remplace pas un entretien, et une crise isolée n'est pas un trouble panique.",
+      "en": "There is no validated screening cut-off for the self-report version: the interpretation bands are indicative. A high score does not replace an interview, and a single attack is not panic disorder."
     },
     "links": [
       [
@@ -18332,8 +18332,8 @@
     "items": [],
     "cat": "pain",
     "desc": {
-      "fr": "Le Brief Pain Inventory est la mesure de référence de la douleur, recommandée par IMMPACT, la British Pain Society, l'IASP et acceptée par la FDA pour les essais cliniques. Ses items sont protégés par copyright (© Charles S. Cleeland) : ils ne sont pas reproduits ici. Ouvrez le formulaire officiel ci-dessous et apportez vos résultats à votre médecin.",
-      "en": "The Brief Pain Inventory is the reference pain measure, recommended by IMMPACT, the British Pain Society and IASP, and accepted by the FDA for clinical trials. Its items are copyrighted (© Charles S. Cleeland) and are not reproduced here. Open the official form below and bring your results to your doctor."
+      "fr": "Le Brief Pain Inventory est la mesure de référence de la douleur, recommandée par IMMPACT, la British Pain Society, l'IASP et acceptée par la FDA pour les essais cliniques. Ses items sont protégés par copyright (© Charles S. Cleeland) : ils ne sont pas reproduits ici. Ouvrez le formulaire officiel dans les liens de cette fiche et apportez vos résultats à votre médecin.",
+      "en": "The Brief Pain Inventory is the reference pain measure, recommended by IMMPACT, the British Pain Society and IASP, and accepted by the FDA for clinical trials. Its items are copyrighted (© Charles S. Cleeland) and are not reproduced here. Open the official form from this sheet’s links and bring your results to your doctor."
     },
     "what": {
       "fr": "La version courte comporte 4 cotations de sévérité (pire, moindre, moyenne, maintenant) et 7 cotations d'interférence (activité générale, humeur, marche, travail, relations, sommeil, plaisir de vivre), chacune de 0 à 10. Repères publiés : sévérité 1–4 légère, 5–6 modérée, 7–10 sévère ; interférence <2 légère, 2–5 modérée, >5 sévère. L'indice d'interférence = moyenne des 7 items.",
@@ -18341,7 +18341,7 @@
     },
     "limit": {
       "fr": "© 1991 Charles S. Cleeland — le BPI ne peut être reproduit, traduit ou modifié sans autorisation écrite (symptomresearch@mdanderson.org). Cette fiche ne contient aucun item et ne donne pas de score : elle sert uniquement à vous orienter vers le formulaire officiel. Une douleur persistante doit toujours être évaluée par un médecin.",
-      "en": "© 1991 Charles S. Cleeland — the BPI may not be reproduced, translated or modified without written permission (symptomresearch@mdanderson.org). This page contains no items and gives no score: it only points you to the official form. Persistent pain should always be assessed by a doctor."
+      "en": "© 1991 Charles S. Cleeland — the BPI may not be reproduced, translated or modified without written permission (symptomresearch@mdanderson.org). This sheet contains no items and gives no score: it only points you to the official form. Persistent pain should always be assessed by a doctor."
     },
     "links": [
       [
@@ -19040,8 +19040,8 @@
       "en": "20 adjectives: 10 for positive affect (interested, excited, strong, enthusiastic, proud, alert, inspired, determined, attentive, active) and 10 for negative affect (distressed, upset, guilty, scared, hostile, irritable, ashamed, nervous, jittery, afraid). Rating 1 ('not at all') to 5 ('extremely') for a chosen time frame. Each subscale ranges 10–50; there is no total score or diagnostic cut-off. 'General' norms: positive affect ≈35.0 (SD 6.4), negative affect ≈18.1 (SD 5.9); past few days ≈33.3 / 17.4."
     },
     "limit": {
-      "fr": "© 1988 American Psychological Association. L'APA autorise la reproduction à des fins pédagogiques avec citation complète, mais toute autre utilisation nécessite une autorisation (diffusion via Mapi Research Trust). Aucun item n'est reproduit sur cette page. Les deux dimensions sont indépendantes : un affect positif bas n'est pas la dépression, et un affect négatif élevé n'est pas l'anxiété.",
-      "en": "© 1988 American Psychological Association. APA permits reproduction for teaching with full citation, but any other use requires permission (distribution via Mapi Research Trust). No items are reproduced on this page. The two dimensions are independent: low positive affect is not depression, and high negative affect is not anxiety."
+      "fr": "© 1988 American Psychological Association. L'APA autorise la reproduction à des fins pédagogiques avec citation complète, mais toute autre utilisation nécessite une autorisation (diffusion via Mapi Research Trust). Aucun item n'est reproduit sur cette fiche. Les deux dimensions sont indépendantes : un affect positif bas n'est pas la dépression, et un affect négatif élevé n'est pas l'anxiété.",
+      "en": "© 1988 American Psychological Association. APA permits reproduction for teaching with full citation, but any other use requires permission (distribution via Mapi Research Trust). No items are reproduced on this sheet. The two dimensions are independent: low positive affect is not depression, and high negative affect is not anxiety."
     },
     "links": [
       [
@@ -19319,8 +19319,8 @@
       "en": "5 subscales of 4 items: negative urgency (acting without thinking when sad or angry), positive urgency (losing control when very excited), lack of premeditation, lack of perseverance, and sensation seeking. Each item is scored 1–4; some are reversed. Each subscale is scored separately (4–16, or 0–12 on the 0–3 metric). There is no validated total score or diagnostic cut-off: interpretation is dimensional. Reference means (0–3 metric): negative urgency 1.35; sensation seeking 1.78; lack of premeditation 0.80; positive urgency 0.90; lack of perseverance 0.64."
     },
     "limit": {
-      "fr": "© Lynam, Cyders et al. — l'ISRI diffuse le formulaire avec l'autorisation des auteurs pour la recherche ; aucune autorisation de reproduction sur un site public n'a été trouvée. Les items ont été retirés de cette page. La recherche de sensations n'est pas en soi un problème : ce sont les conséquences qui comptent.",
-      "en": "© Lynam, Cyders et al. — ISRI distributes the form with the authors' permission for research; no permission for public website reproduction was found. Items have been left off this page. Sensation seeking is not a problem in itself: consequences are what matter."
+      "fr": "© Lynam, Cyders et al. — l'ISRI diffuse le formulaire avec l'autorisation des auteurs pour la recherche ; aucune autorisation de reproduction sur un site public n'a été trouvée. Les items ont été retirés de cette fiche. La recherche de sensations n'est pas en soi un problème : ce sont les conséquences qui comptent.",
+      "en": "© Lynam, Cyders et al. — ISRI distributes the form with the authors' permission for research; no permission for public website reproduction was found. Items have been left off this sheet. Sensation seeking is not a problem in itself: consequences are what matter."
     },
     "links": [
       [
@@ -19930,8 +19930,8 @@
       "en": "The full Empathy Quotient (EQ-40) is Cambridge's Autism Research Centre reference empathy questionnaire. 40 scored items, 21 keyed to agreement and 19 reversed. The original form also contains 20 unscored filler items."
     },
     "what": {
-      "fr": "Cotation : « tout à fait d'accord » = 2, « plutôt d'accord » = 1, sinon 0 ; inversé pour les items 2, 4, 5, 6, 7, 8, 9, 10, 12, 16, 17, 18, 19, 20, 25, 30, 31, 32 et 33 de cette page. Total 0–80. Les auteurs rapportent un seuil ≤30 (81 % des adultes AS/HFA, 12 % des témoins) et ≥62 pour une empathie très élevée. Ce n'est pas un test de dépistage : le NICE recommande l'AQ-10.",
-      "en": "Scoring: 'strongly agree' = 2, 'slightly agree' = 1, otherwise 0; reversed for this page's items 2, 4, 5, 6, 7, 8, 9, 10, 12, 16, 17, 18, 19, 20, 25, 30, 31, 32 and 33. Total 0–80. The authors report a ≤30 cut-off (81% of AS/HFA adults, 12% of controls) and ≥62 for very high empathy. This is not a screening test: NICE recommends AQ-10."
+      "fr": "Cotation : « tout à fait d'accord » = 2, « plutôt d'accord » = 1, sinon 0 ; inversé pour les items 2, 4, 5, 6, 7, 8, 9, 10, 12, 16, 17, 18, 19, 20, 25, 30, 31, 32 et 33 de ce questionnaire. Total 0–80. Les auteurs rapportent un seuil ≤30 (81 % des adultes AS/HFA, 12 % des témoins) et ≥62 pour une empathie très élevée. Ce n'est pas un test de dépistage : le NICE recommande l'AQ-10.",
+      "en": "Scoring: 'strongly agree' = 2, 'slightly agree' = 1, otherwise 0; reversed for items 2, 4, 5, 6, 7, 8, 9, 10, 12, 16, 17, 18, 19, 20, 25, 30, 31, 32 and 33 of this questionnaire. Total 0–80. The authors report a ≤30 cut-off (81% of AS/HFA adults, 12% of controls) and ≥62 for very high empathy. This is not a screening test: NICE recommends AQ-10."
     },
     "limit": {
       "fr": "Les auteurs déconseillent explicitement son usage pour dépister la population générale : 2 % au moins des personnes non autistes tombent dans ces plages. Un score bas n'est pas un diagnostic.",
@@ -19977,8 +19977,8 @@
       "en": "The questionnaire yields a global emotional quotient score (mean 100, SD 15) and subscale scores. Items are copyrighted and scoring requires licensed software: this sheet contains neither items nor a score."
     },
     "limit": {
-      "fr": "Ce n'est pas un test clinique ni un diagnostic. Si vous cherchez une auto-évaluation gratuite de l'intelligence émotionnelle, le TEIQue-SF et le WLEIS sont disponibles plus haut dans cette page.",
-      "en": "This is not a clinical test or a diagnosis. If you want a free self-assessment of emotional intelligence, TEIQue-SF and WLEIS are available earlier on this page."
+      "fr": "Ce n'est pas un test clinique ni un diagnostic. Si vous cherchez une auto-évaluation gratuite de l'intelligence émotionnelle, le TEIQue-SF et le WLEIS sont disponibles dans l'application.",
+      "en": "This is not a clinical test or a diagnosis. If you want a free self-assessment of emotional intelligence, TEIQue-SF and WLEIS are available in the app."
     },
     "links": [
       [
@@ -21357,8 +21357,8 @@
       "en": "Rate from 1 ('never') to 6 ('always'). Total 8–48. Classification guides: <19 low, 19–25 mild, 26–33 moderate, >33 marked. These cut-offs are not official and vary across cultures."
     },
     "limit": {
-      "fr": "Une préoccupation pour la silhouette n'est pas un trouble du comportement alimentaire : le SCOFF, déjà présent, dépiste les TCA.",
-      "en": "Concern about body shape is not an eating disorder: the SCOFF, already on this page, screens for those."
+      "fr": "Une préoccupation pour la silhouette n'est pas un trouble du comportement alimentaire : le test SCOFF, disponible dans l'application, dépiste les TCA.",
+      "en": "Concern about body shape is not an eating disorder: the SCOFF test, available in the app, screens for those."
     },
     "links": [
       [

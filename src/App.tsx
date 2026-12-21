@@ -75,12 +75,14 @@ export default function App() {
           <SharedResultView route={shareRoute} onLeave={() => navigate('home')} />
         ) : (
           <>
-            {view.name === 'home' && <HomeView onOpenTest={openTest} />}
+            {view.name === 'home' && (
+              <HomeView onOpenTest={openTest} onOpenResults={() => navigate('results')} />
+            )}
             {view.name === 'test' && (
               <TestView key={view.testId} testId={view.testId} onBack={() => navigate('home')} />
             )}
             {view.name === 'results' && <ResultsView onOpenTest={openTest} />}
-            {view.name === 'profiles' && <ProfilesView />}
+            {view.name === 'profiles' && <ProfilesView onOpenResults={() => navigate('results')} />}
             {view.name === 'about' && <AboutView />}
           </>
         )}
