@@ -25,6 +25,7 @@ import {
 import { Badge } from '@/components/ui/badge'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent } from '@/components/ui/card'
+import { Checkbox } from '@/components/ui/checkbox'
 import {
   Dialog,
   DialogContent,
@@ -74,6 +75,7 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
   const [toDelete, setToDelete] = useState<SavedResult | null>(null)
   const [confirmDeleteAll, setConfirmDeleteAll] = useState(false)
   const [selectedByTest, setSelectedByTest] = useState<Record<string, string>>({})
+  const [excludedTests, setExcludedTests] = useState<Set<string>>(new Set())
   const [shareTargets, setShareTargets] = useState<ShareResult[] | null>(null)
   const [pdfBusy, setPdfBusy] = useState(false)
 
@@ -122,19 +124,31 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
     return group.attempts.find((a) => a.id === wanted) ?? group.attempts[0]
   }
 
-  const selectedResults: ShareResult[] = groups.map((g) => {
-    const r = selectedFor(g)
-    return { testId: r.testId, score: r.score, date: r.date }
-  })
+  const includedGroups = groups.filter((g) => !excludedTests.has(g.testId))
+  const selectedRows: SavedResult[] = includedGroups.map((g) => selectedFor(g))
+  const selectedResults: ShareResult[] = selectedRows.map((r) => ({
+    testId: r.testId,
+    score: r.score,
+    date: r.date,
+  }))
 
-  const exportFilteredPdf = async () => {
-    if (!filtered.length) return
+  const toggleIncluded = (testId: string, included: boolean) => {
+    setExcludedTests((prev) => {
+      const next = new Set(prev)
+      if (included) next.delete(testId)
+      else next.add(testId)
+      return next
+    })
+  }
+
+  const exportSelectedPdf = async () => {
+    if (!selectedRows.length) return
     setPdfBusy(true)
     try {
-      const profileIds = new Set(filtered.map((r) => r.profileId))
+      const profileIds = new Set(selectedRows.map((r) => r.profileId))
       const singleProfile = profileIds.size === 1 ? profiles.find((p) => p.id === [...profileIds][0]) : undefined
       await exportPdf({
-        entries: filtered.map((r) => ({
+        entries: selectedRows.map((r) => ({
           testId: r.testId,
           score: r.score,
           date: r.date,
@@ -163,15 +177,22 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
         <div className="grid grid-cols-2 gap-2 sm:flex sm:flex-wrap sm:items-center">
           <Button
             variant="outline"
-            disabled={!filtered.length}
+            disabled={!selectedResults.length}
             onClick={() => setShareTargets(selectedResults)}
             className="h-10 sm:h-9"
           >
-            <Share2 className="size-4" /> {t('results.share')}
+            <Share2 className="size-4" /> {t('results.share')} ({selectedResults.length})
           </Button>
-          <Button variant="outline" onClick={exportFilteredPdf} disabled={!filtered.length || pdfBusy} className="h-10 sm:h-9">
+          <Button
+            variant="outline"
+            onClick={exportSelectedPdf}
+            disabled={!selectedRows.length || pdfBusy}
+            className="h-10 sm:h-9"
+          >
             {pdfBusy ? <Loader2 className="size-4 animate-spin" /> : <FileDown className="size-4" />}
-            <span className="truncate">{pdfBusy ? t('pdf.exporting') : t('results.pdf')}</span>
+            <span className="truncate">
+              {pdfBusy ? t('pdf.exporting') : `${t('results.pdf')} (${selectedRows.length})`}
+            </span>
           </Button>
           <DropdownMenu>
             <DropdownMenuTrigger asChild>
@@ -184,7 +205,7 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
               <DropdownMenuItem onClick={exportCatalogJson}>{t('results.exportCatalog')}</DropdownMenuItem>
               <DropdownMenuItem onClick={exportCatalogCsv}>{t('results.exportCatalogCsv')}</DropdownMenuItem>
               <DropdownMenuSeparator />
-              <DropdownMenuLabel>{t('nav.results')} ({filtered.length})</DropdownMenuLabel>
+              <DropdownMenuLabel>{lang === 'fr' ? 'Tous les résultats filtrés' : 'All filtered results'} ({filtered.length})</DropdownMenuLabel>
               <DropdownMenuItem onClick={() => exportResultsJson(filtered, profileName)}>
                 {t('results.exportResults')}
               </DropdownMenuItem>
@@ -255,6 +276,9 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
       <div className="mb-3 flex flex-wrap items-center gap-2 text-sm text-muted-foreground">
         <b className="text-foreground">{filtered.length}</b> {t('results.count')}
         <span className="text-xs">· {groups.length} {t('results.tests')}</span>
+        <span className="text-xs">
+          · <b className="text-foreground">{includedGroups.length}</b> {t('results.selectedTests')}
+        </span>
         {hasFilters && (
           <Button variant="ghost" size="sm" onClick={reset} className="h-7 text-xs">
             {t('common.clear')}
@@ -289,18 +313,32 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
             const latest = group.attempts[0]
             const selected = selectedFor(group)
             const latestBand = lang === 'fr' ? latest.bandLabelFr : latest.bandLabelEn
+            const included = !excludedTests.has(group.testId)
+            const testName = test ? txt(test.name, lang) : group.testId
             return (
               <details
                 key={group.testId}
                 open={groupIndex === 0}
-                className="group overflow-hidden rounded-2xl border bg-card shadow-sm"
+                className={`group overflow-hidden rounded-2xl border shadow-sm ${included ? 'bg-card' : 'bg-muted/40'}`}
               >
-                <summary className="flex cursor-pointer list-none items-start gap-2.5 p-3.5 outline-none focus-visible:ring-2 focus-visible:ring-ring/40 sm:gap-3 sm:p-4 [&::-webkit-details-marker]:hidden">
+                <summary
+                  className="flex cursor-pointer list-none items-start gap-2.5 p-3.5 outline-none focus-visible:ring-2 focus-visible:ring-ring/40 sm:gap-3 sm:p-4 [&::-webkit-details-marker]:hidden"
+                  onClick={(e) => {
+                    if ((e.target as HTMLElement).closest('[data-slot=checkbox]')) e.preventDefault()
+                  }}
+                >
+                  <span className="mt-0.5 shrink-0">
+                    <Checkbox
+                      checked={included}
+                      onCheckedChange={(value) => toggleIncluded(group.testId, value === true)}
+                      aria-label={`${t('results.includeTest')} — ${testName}`}
+                    />
+                  </span>
                   <ChevronDown className="mt-0.5 size-4 shrink-0 text-muted-foreground transition-transform group-open:rotate-180" />
                   <div className="min-w-0 flex-1">
                     <div className="flex flex-wrap items-center gap-1.5 sm:gap-2">
-                      <span className="text-[15px] font-semibold sm:text-base">
-                        {test ? txt(test.name, lang) : group.testId}
+                      <span className={`text-[15px] font-semibold sm:text-base ${included ? '' : 'text-muted-foreground'}`}>
+                        {testName}
                       </span>
                       {test && (
                         <Badge variant="secondary" className="font-normal">
@@ -310,6 +348,11 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
                       <Badge variant="outline" className="font-normal">
                         {group.attempts.length} {t('results.attempts')}
                       </Badge>
+                      {!included && (
+                        <Badge variant="outline" className="font-normal">
+                          {t('results.excluded')}
+                        </Badge>
+                      )}
                     </div>
                     <div className="mt-1 flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-muted-foreground">
                       <span>{t('history.latest')} : {fmtDate(latest.date)}</span>
@@ -356,7 +399,8 @@ export function ResultsView({ onOpenTest }: { onOpenTest: (id: string) => void }
                             onClick={() =>
                               setSelectedByTest((prev) => ({ ...prev, [group.testId]: attempt.id }))
                             }
-                            aria-label={t('history.selectForShare')}
+                            aria-pressed={isSelected}
+                            aria-label={`${t('history.selectForShare')} — ${fmtDate(attempt.date)}`}
                           >
                             {isSelected && <Check className="size-3.5" />}
                             {isSelected ? t('history.selected') : t('history.select')}

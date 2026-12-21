@@ -264,8 +264,14 @@ https://<user>.github.io/auto-test-psy/#/r/all/<code>?name=Sophie%20Martinez
 
 - **Bouton Partager** : sur la carte de résultat d'un test, sur chaque tentative
   de l'historique, sur chaque résultat dans **Résultats**, et en tête de
-  **Résultats** pour la sélection globale (par défaut le dernier résultat de
-  chaque test ; on peut choisir une tentative plus ancienne par test).
+  **Résultats** pour la sélection globale.
+- **Sélection dans Résultats** : chaque test possède une case « Inclure ce test »
+  (cochée par défaut) pour ne partager/exporter PDF qu'une partie des tests ; à
+  l'intérieur, la dernière tentative est choisie par défaut et l'on peut
+  sélectionner manuellement une tentative plus ancienne avec **Choisir**. Les
+  boutons **Partager (N)** et **Exporter PDF (N)** reflètent la sélection (un
+  résultat par test inclus) ; un test sans résultat inclus est ignoré. La
+  modale récapitule les tests inclus dans le lien.
 - **Modale** : nom affiché optionnel (vide = anonyme), case « Inclure les
   dates » (cochée par défaut ; le timestamp Unix est stocké en secondes), URL
   générée en direct avec compteur de caractères et bouton copier.

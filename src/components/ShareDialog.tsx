@@ -76,6 +76,24 @@ export function ShareDialog({ open, onOpenChange, results }: Props) {
         </DialogHeader>
 
         <div className="space-y-4">
+          {results.length > 1 && (
+            <div className="space-y-1">
+              <p className="text-xs font-medium text-muted-foreground">{t('share.selectedTests')}</p>
+              <ul className="max-h-28 space-y-1 overflow-y-auto rounded-lg border bg-muted/25 p-2 text-xs">
+                {results.map((r, i) => {
+                  const test = testsById.get(r.testId)
+                  return (
+                    <li key={`${r.testId}-${i}`} className="flex items-center justify-between gap-2">
+                      <span className="truncate">{test ? txt(test.name, lang) : r.testId}</span>
+                      <span className="shrink-0 font-mono text-muted-foreground">
+                        {r.score} / {test?.max ?? '?'}
+                      </span>
+                    </li>
+                  )
+                })}
+              </ul>
+            </div>
+          )}
           <div className="space-y-1.5">
             <Label htmlFor="share-name">{t('share.nameLabel')}</Label>
             <Input

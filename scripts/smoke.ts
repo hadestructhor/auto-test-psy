@@ -129,13 +129,30 @@ try {
   await page.getByText('Test E2E').first().waitFor()
   check('second profile created', (await page.getByText('Test E2E').count()) > 0)
 
-  // 5. Export the filtered results as JSON and verify the payload
+  // 5. Selection controls: include/exclude a test and pick an attempt (default latest)
   await page.getByRole('button', { name: 'Résultats', exact: true }).click()
+  await page.getByText('PHQ-9').first().waitFor()
+  check('default global share selects one test / one attempt', (await page.getByRole('button', { name: /^Partager \(1\)/ }).count()) > 0)
+  check('PDF export label reflects selection count', (await page.getByRole('button', { name: /Exporter PDF \(1\)/ }).count()) > 0)
+  const testCheckbox = page.getByRole('checkbox', { name: /Inclure ce test/ }).first()
+  await testCheckbox.click()
+  check('excluding the only test disables share (0)', (await page.getByRole('button', { name: /^Partager \(0\)/ }).isDisabled()))
+  check('excluding the only test disables PDF (0)', (await page.getByRole('button', { name: /Exporter PDF \(0\)/ }).isDisabled()))
+  check('checkbox click does not collapse the group', await page.locator('details').first().evaluate((el) => (el as HTMLDetailsElement).open))
+  await testCheckbox.click()
+  check('re-including the test restores selection', (await page.getByRole('button', { name: /^Partager \(1\)/ }).count()) > 0)
+  check('latest attempt is selected by default', (await page.locator('button[aria-pressed="true"]').count()) === 1)
+  const otherAttempt = page.locator('button[aria-pressed="false"]').first()
+  await otherAttempt.click()
+  check('an older attempt can be selected manually', (await page.locator('button[aria-pressed="true"]').count()) === 1)
+  check('selection still one test after choosing older attempt', (await page.getByRole('button', { name: /^Partager \(1\)/ }).count()) > 0)
+
+  // 5-pre. Export the filtered results as JSON and verify the payload
   const [download] = await Promise.all([
     page.waitForEvent('download'),
     (async () => {
       await page.getByRole('button', { name: 'Exporter', exact: true }).click()
-      await page.getByRole('menuitem', { name: 'Résultats filtrés (JSON)' }).click()
+      await page.getByRole('menuitem', { name: 'Tous les résultats filtrés (JSON)' }).click()
     })(),
   ])
   const file = await download.path()
@@ -153,7 +170,7 @@ try {
   check(`PDF export downloads a valid PDF (${pdfDownload.suggestedFilename()})`, pdfHead === '%PDF-')
 
   // 5a. Share modal -> shared URL -> decoded read-only page
-  await page.getByRole('button', { name: 'Partager', exact: true }).first().click()
+  await page.getByRole('button', { name: /^Partager \(1\)/ }).click()
   const shareDialog = page.getByRole('dialog')
   await shareDialog.getByLabel(/Nom affiché/).fill('Sophie Martinez')
   const sharedUrl = await shareDialog.locator('#share-url').inputValue()
