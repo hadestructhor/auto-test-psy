@@ -706,7 +706,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **EN —** The CUDIT-R is an 8-item questionnaire on cannabis use over the past 6 months: consumption, problems, dependence and psychological features. Sum the answers (0–32); official cut-offs are 8 for hazardous use and 12 for possible cannabis use disorder. A high score is a signal, not a diagnosis: frequency and loss of control matter more than quantity.
 
-**Limite (FR) —** Utilisé avant tout chez l'adulte. Un score élevé est un signal, pas un diagnostic : la fréquence et la perte de contrôle comptent plus que la quantité. Ce test ne mesure pas les effets médicaux du cannabis ni les interactions.
+**Limite (FR) —** Utilisé avant tout chez l'adulte. Un score élevé est un signal, pas un diagnostic : la fréquence et la perte de contrôle comptent plus que la quantité. Ce test ne mesure pas les effets médicaux du cannabis ni les interactions avec d'autres substances.
 
 **Limit (EN) —** Mainly intended for adults. A high score is a signal, not a diagnosis: frequency and loss of control matter more than quantity. This test does not measure medical effects of cannabis or drug interactions.
 
@@ -797,7 +797,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **EN —** The GAD-7 screens for generalized anxiety over the past two weeks with 7 items scored 0–3 (total 0–21). Cut-offs of 5, 10 and 15 correspond to mild, moderate and severe anxiety, and a score of 10 or more suggests further evaluation. It is a screening tool, not a diagnosis: anxiety can accompany many other conditions.
 
-**Limite (FR) —** Dépistage, pas diagnostic. L'anxiété peut accompagner de nombreuses autres situations.
+**Limite (FR) —** Dépistage, pas diagnostic. L'anxiété peut accompagner de nombreux autres troubles.
 
 **Limit (EN) —** Screening, not diagnosis. Anxiety can accompany many other conditions.
 
@@ -1049,7 +1049,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **EN —** The MDQ screens for bipolar disorder in 15 questions: 13 hypomanic or manic symptoms, whether they occurred in the same period, and the impairment they caused. A positive screen needs at least seven 'yes' answers and a moderate or serious problem. It is not a diagnosis, it detects bipolar II poorly, and a positive result requires psychiatric review.
 
-**Limite (FR) —** Dépistage seulement ; très peu sensible au bipolaire II. Un dépistage positif impose un avis psychiatrique.
+**Limite (FR) —** Dépistage seulement ; peu sensible au bipolaire II. Un dépistage positif impose un avis psychiatrique.
 
 **Limit (EN) —** Screening only; poorly sensitive to bipolar II. A positive screen requires psychiatric assessment.
 
@@ -1314,7 +1314,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **EN —** The NPI-16 is the short form of the Narcissistic Personality Inventory: 16 pairs of statements where you pick the one that fits you best. Each 'narcissistic' choice scores 1, for a total of 0–16; student samples average about 5–6, and no clinical cut-off exists. It measures subclinical traits, not a diagnosis.
 
-**Limite (FR) —** Mesure le narcissisme « subclinique » dans la population générale, pas le trouble narcissique (NPD). Ne confondez pas traits et diagnostic.
+**Limite (FR) —** Mesure le narcissisme « subclinique » dans la population générale, pas le trouble de la personnalité narcissique (NPD). Ne confondez pas traits et diagnostic.
 
 **Limit (EN) —** Measures subclinical narcissism in the general population, not narcissistic personality disorder (NPD). Traits are not a diagnosis.
 
@@ -1333,7 +1333,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **EN —** This checklist paraphrases the 9 DSM-5 criteria for narcissistic personality disorder as yes/no items, to help prepare an appointment. Scores range from 0 to 9; DSM-5 requires at least 5 criteria for diagnosis, but this list is neither validated nor diagnostic. Only a clinician can assess whether traits are pervasive and enduring.
 
-**Limite (FR) —** Ce n'est PAS un test validé. Un clinicien doit établir le caractère envahissant, durable, douloureux et non expliqué autrement.
+**Limite (FR) —** Ce n'est PAS un test validé. Un clinicien doit établir le caractère envahissant et durable, la détresse et l'absence d'autre explication.
 
 **Limit (EN) —** This is NOT a validated test. A clinician must establish pervasiveness, chronicity, distress and exclusion of other causes.
 
