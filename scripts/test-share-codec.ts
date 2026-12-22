@@ -29,6 +29,30 @@ for (const id of itemIds) {
   }
 }
 
+// Decimal scores (tests whose scoring returns means/ratios) round-trip exactly.
+const decimalInput: ShareResult[] = [
+  { testId: 'brs', score: 3.67, date: '2026-06-15T12:34:56.000Z' },
+  { testId: 'ecrr', score: 4.25, date: '2026-06-15T12:34:56.000Z' },
+  { testId: 'sd3n', score: 2.67, date: '2026-06-15T12:34:56.000Z' },
+  { testId: 'desii', score: 12.3, date: '2026-06-15T12:34:56.000Z' },
+  { testId: 'bfi10', score: 3.5, date: '2026-06-15T12:34:56.000Z' },
+  { testId: 'bsl23', score: 1.23, date: '2026-06-15T12:34:56.000Z' },
+  { testId: 'narq', score: 2.4, date: '2026-06-15T12:34:56.000Z' },
+  { testId: 'scsc', score: 3.21, date: '2026-06-15T12:34:56.000Z' },
+  { testId: 'teiquesf', score: 4.23, date: '2026-06-15T12:34:56.000Z' },
+  { testId: 'wleis', score: 3.8, date: '2026-06-15T12:34:56.000Z' },
+  { testId: 'phq9', score: 10, date: '2026-06-15T12:34:56.000Z' },
+]
+const decimalDecoded = decodeShareCode(encodeResults(decimalInput, true))
+assert.deepEqual(decimalDecoded.results, decimalInput)
+assert.equal(decimalDecoded.mode, 'list')
+
+// Legacy v2 links (all integer scores) still decode.
+assert.deepEqual(decodeShareCode('iprKo4_A', 'phq9'), {
+  mode: 'single',
+  results: [{ testId: 'phq9', score: 10, date: '2026-12-22T14:50:39.000Z' }],
+})
+
 // Score widths stay within each test's max.
 for (const id of itemIds) {
   const test = testsById.get(id)!
@@ -72,6 +96,7 @@ assert.deepEqual(allDecoded.results, all)
 
 // Invalid inputs / truncated codes fail cleanly.
 assert.throws(() => encodeSingleResult({ testId: 'phq9', score: 28 }, false))
+assert.throws(() => encodeSingleResult({ testId: 'phq9', score: 1.5 }, false))
 assert.throws(() => decodeShareCode('AAAA', 'phq9'))
 const validCode = encodeSingleResult({ testId: 'phq9', score: 12 }, false)
 assert.throws(() => decodeShareCode(validCode.slice(0, -1), 'phq9'))

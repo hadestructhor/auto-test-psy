@@ -65,7 +65,7 @@ src/
     app-context.tsx     Global React state (profiles, results, language)
     export.ts           JSON/CSV exports (catalogue, results, questions + answers)
     pdf.ts              Client-side PDF export (pdfmake, dynamic import)
-    share-codec.ts      Reversible binary codec for results in URLs (v2)
+    share-codec.ts      Reversible binary codec for results in URLs (v3, decodes v2)
     share-url.ts        Build / parse `#/r/...` links
     history.ts          Attempt grouping and sorting (latest per test)
     backup.ts           Profiles + results backup, validation and merge/conflicts
@@ -281,11 +281,12 @@ https://<user>.github.io/auto-test-psy/#/r/all/<code>?name=Sophie%20Martinez
   result", date, score, band, interpretation, summary), with client-side PDF
   export (`pdfmake`) and import into local results. An invalid code shows a
   clean message. Notice: self-reported result, not certified.
-- **Binary codec v2** (`src/lib/share-codec.ts`): 2-bit version, 2-bit mode
-  (single / list / bitmap / all), optional date, 7-bit test index (80 shareable
-  tests), score over `ceil(log2(max+1))` bits per test, date as a 32-bit Unix
-  timestamp, base64url **without checksum** (reversible encoding, not a
-  signature). The global mode automatically picks the shorter of list or
+- **Binary codec v3** (`src/lib/share-codec.ts`): 2-bit version (v2 links are
+  still decoded), 2-bit mode (single / list / bitmap / all), optional date, 7-bit
+  test index (80 shareable tests), integer scores over `ceil(log2(max+1))` bits
+  (decimal scores for ten mean/ratio tests use a 10 or 100 scale), date as a
+  32-bit Unix timestamp, base64url **without checksum** (reversible encoding,
+  not a signature). The global mode automatically picks the shorter of list or
   bitmap. The ordering table for the 80 tests is frozen and checked by
   `scripts/test-share-codec.ts`.
 - **History**: each save creates an attempt stored in `atp_results` (ISO date

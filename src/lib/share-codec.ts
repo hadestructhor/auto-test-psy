@@ -2,10 +2,10 @@ import { testsById } from './data'
 import type { SavedResult } from './types'
 
 /**
- * Compact reversible URL codec (v2).
+ * Compact reversible URL codec (v3, with v2 decoding for older links).
  *
  * Bit layout (MSB first):
- *   2 bits  version (2)
+ *   2 bits  version (3; version 2 links are still decoded)
  *   2 bits  mode: 0 = single (test id comes from the route), 1 = list,
  *                 2 = bitmap (one result per test, sorted by index),
  *                 3 = all shareable tests (80)
@@ -15,8 +15,10 @@ import type { SavedResult } from './types'
  *   mode 2: 80-bit bitmap, then for each set bit in index order: score (n bits), [timestamp]
  *   mode 3: for each of the 80 shareable tests in order: score (n bits), [timestamp]
  *
- * `n = ceil(log2(max + 1))` depends on the test. No checksum: this is a
- * reversible encoding, not an integrity or authentication mechanism.
+ * `n = ceil(log2(max + 1))` for integer-score tests. Tests whose scoring can
+ * return decimals use a fixed scale (10 or 100) so scores round-trip exactly.
+ * No checksum: this is a reversible encoding, not an integrity or
+ * authentication mechanism.
  */
 
 /** Frozen order of the 80 shareable tests (tests with items). Never reorder. */
@@ -31,8 +33,27 @@ export const SHAREABLE_ORDER = [
   'hfs', 'hope', 'indecision', 'pbi', 'pcs', 'pps', 'scsc', 'sir', 'tai', 'zbi12',
 ] as const
 
-export const VERSION = 2
+export const VERSION = 3
+const LEGACY_VERSION = 2
 const INDEX = new Map<string, number>(SHAREABLE_ORDER.map((id, i) => [id, i]))
+
+/** Scaling for tests whose scoring returns decimal values. */
+const SCORE_SCALE: Record<string, number> = {
+  bfi10: 10,
+  desii: 10,
+  narq: 10,
+  brs: 100,
+  bsl23: 100,
+  ecrr: 100,
+  scsc: 100,
+  sd3n: 100,
+  teiquesf: 100,
+  wleis: 100,
+}
+
+function scaleFor(testId: string): number {
+  return SCORE_SCALE[testId] ?? 1
+}
 
 export interface ShareResult {
   testId: string
@@ -57,7 +78,7 @@ function maxFor(testId: string): number {
 }
 
 function bitsFor(testId: string): number {
-  return scoreBits(maxFor(testId))
+  return scoreBits(maxFor(testId) * scaleFor(testId))
 }
 
 const B64URL = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_'
@@ -159,12 +180,17 @@ function readDate(reader: BitReader): string {
   return isoFromTimestamp(reader.read(32))
 }
 
-function checkedScore(testId: string, score: number): number {
+function encodedScore(testId: string, score: number): number {
   const max = maxFor(testId)
-  if (!Number.isInteger(score) || score < 0 || score > max) {
+  if (!Number.isFinite(score) || score < 0 || score > max) {
     throw new Error(`Invalid score for ${testId}: ${score}`)
   }
-  return score
+  const scale = scaleFor(testId)
+  const scaled = Math.round(score * scale)
+  if (Math.abs(score * scale - scaled) > 1e-6 || scaled > max * scale) {
+    throw new Error(`Invalid score for ${testId}: ${score}`)
+  }
+  return scaled
 }
 
 function header(mode: number, hasDate: boolean): BitWriter {
@@ -183,7 +209,7 @@ function encodeWithMode(
   const writer = header(mode, includeDate)
   if (mode === 0) {
     const result = results[0]
-    writer.write(checkedScore(result.testId, result.score), bitsFor(result.testId))
+    writer.write(encodedScore(result.testId, result.score), bitsFor(result.testId))
     if (includeDate) writeDate(writer, result.date)
   } else if (mode === 1) {
     if (results.length > 255) throw new Error('Too many results for one URL')
@@ -192,7 +218,7 @@ function encodeWithMode(
       const index = INDEX.get(result.testId)
       if (index === undefined) throw new Error(`Unknown shareable test "${result.testId}"`)
       writer.write(index, 7)
-      writer.write(checkedScore(result.testId, result.score), bitsFor(result.testId))
+      writer.write(encodedScore(result.testId, result.score), bitsFor(result.testId))
       if (includeDate) writeDate(writer, result.date)
     }
   } else if (mode === 2) {
@@ -208,7 +234,7 @@ function encodeWithMode(
     for (let i = 0; i < SHAREABLE_ORDER.length; i++) {
       const result = byIndex.get(i)
       if (!result) continue
-      writer.write(checkedScore(result.testId, result.score), bitsFor(result.testId))
+      writer.write(encodedScore(result.testId, result.score), bitsFor(result.testId))
       if (includeDate) writeDate(writer, result.date)
     }
   } else {
@@ -222,7 +248,7 @@ function encodeWithMode(
       const testId = SHAREABLE_ORDER[i]
       const result = byIndex.get(i)
       if (!result) throw new Error('All mode requires every shareable test')
-      writer.write(checkedScore(testId, result.score), bitsFor(testId))
+      writer.write(encodedScore(testId, result.score), bitsFor(testId))
       if (includeDate) writeDate(writer, result.date)
     }
   }
@@ -231,7 +257,7 @@ function encodeWithMode(
 
 /** Encode a single test result (test id is carried by the route). */
 export function encodeSingleResult(result: ShareResult, includeDate: boolean): string {
-  checkedScore(result.testId, result.score)
+  encodedScore(result.testId, result.score)
   if (!INDEX.has(result.testId)) throw new Error(`Test "${result.testId}" is not shareable`)
   return encodeWithMode(0, [result], includeDate)
 }
@@ -239,7 +265,7 @@ export function encodeSingleResult(result: ShareResult, includeDate: boolean): s
 /** Encode one or more results, automatically choosing list vs bitmap/all. */
 export function encodeResults(results: ShareResult[], includeDate: boolean): string {
   if (!results.length) throw new Error('No results to encode')
-  for (const r of results) checkedScore(r.testId, r.score)
+  for (const r of results) encodedScore(r.testId, r.score)
   const list = encodeWithMode(1, results, includeDate)
   const unique = new Set(results.map((r) => r.testId)).size === results.length
   if (!unique) return list
@@ -252,20 +278,28 @@ export function encodeResults(results: ShareResult[], includeDate: boolean): str
   return best
 }
 
+function readScore(reader: BitReader, testId: string, legacy: boolean): number {
+  const max = maxFor(testId)
+  const scale = legacy ? 1 : scaleFor(testId)
+  const raw = reader.read(scoreBits(max * scale))
+  if (raw > max * scale) throw new Error(`Invalid score for ${testId}: ${raw / scale}`)
+  return raw / scale
+}
+
 /** Decode a share code. `routeTestId` is required for single-result codes. */
 export function decodeShareCode(code: string, routeTestId?: string): DecodedShare {
   const bytes = fromBase64Url(code)
   const reader = new BitReader(bytes)
   const version = reader.read(2)
-  if (version !== VERSION) throw new Error('Unsupported share link version')
+  if (version !== VERSION && version !== LEGACY_VERSION) throw new Error('Unsupported share link version')
+  const legacy = version === LEGACY_VERSION
   const mode = reader.read(2)
   const hasDate = reader.read(1) === 1
 
   const results: ShareResult[] = []
   if (mode === 0) {
     if (!routeTestId || !INDEX.has(routeTestId)) throw new Error('Missing test id for single result')
-    const score = reader.read(bitsFor(routeTestId))
-    checkedScore(routeTestId, score)
+    const score = readScore(reader, routeTestId, legacy)
     results.push({ testId: routeTestId, score, ...(hasDate ? { date: readDate(reader) } : {}) })
   } else if (mode === 1) {
     const count = reader.read(8)
@@ -274,8 +308,7 @@ export function decodeShareCode(code: string, routeTestId?: string): DecodedShar
       const index = reader.read(7)
       if (index >= SHAREABLE_ORDER.length) throw new Error('Bad test index')
       const testId = SHAREABLE_ORDER[index]
-      const score = reader.read(bitsFor(testId))
-      checkedScore(testId, score)
+      const score = readScore(reader, testId, legacy)
       results.push({ testId, score, ...(hasDate ? { date: readDate(reader) } : {}) })
     }
   } else if (mode === 2) {
@@ -284,14 +317,12 @@ export function decodeShareCode(code: string, routeTestId?: string): DecodedShar
     if (!included.length) throw new Error('Empty share code')
     for (const index of included) {
       const testId = SHAREABLE_ORDER[index]
-      const score = reader.read(bitsFor(testId))
-      checkedScore(testId, score)
+      const score = readScore(reader, testId, legacy)
       results.push({ testId, score, ...(hasDate ? { date: readDate(reader) } : {}) })
     }
   } else {
     for (const testId of SHAREABLE_ORDER) {
-      const score = reader.read(bitsFor(testId))
-      checkedScore(testId, score)
+      const score = readScore(reader, testId, legacy)
       results.push({ testId, score, ...(hasDate ? { date: readDate(reader) } : {}) })
     }
   }
