@@ -11,7 +11,7 @@
       {
         "text": "How often do you have trouble wrapping up the final details of a project, once the challenging parts have been done?",
         "section": "PART A",
-        "textFr": "À quelle fréquence vous arrive-t-il d'avoir des difficultés à finaliser les derniers détails d'un projet, une fois les parties les plus stimulantes terminées ?"
+        "textFr": "À quelle fréquence vous arrive-t-il d'avoir des difficultés à finaliser les derniers détails d'un projet, une fois les parties les plus difficiles terminées ?"
       },
       {
         "text": "How often do you have difficulty getting things in order when you have to do a task that requires organization?",
@@ -76,7 +76,7 @@
       {
         "text": "How often do you have difficulty unwinding and relaxing when you have time to yourself?",
         "section": "PART B",
-        "textFr": "À quelle fréquence avez-vous du mal à vous détendre et à vous reposer quand vous avez du temps libre ?"
+        "textFr": "À quelle fréquence avez-vous du mal à décompresser et à vous détendre quand vous avez du temps libre ?"
       },
       {
         "text": "How often do you find yourself talking too much when you are in social situations?",
@@ -477,7 +477,7 @@
       },
       {
         "text": "Sad or blue, depressed, unhappy",
-        "textFr": "Triste ou déprimé, malheureux"
+        "textFr": "Triste ou cafardeux, déprimé, malheureux"
       },
       {
         "text": "Disobedient with parents, rebellious, sassy",
@@ -517,11 +517,11 @@
       },
       {
         "text": "Tendency to be or act irrational",
-        "textFr": "Tendance à agir de façon irrationnelle"
+        "textFr": "Tendance à être ou à agir de façon irrationnelle"
       },
       {
         "text": "Unpopular with other children, didn't keep friends for long, didn't get along with other children",
-        "textFr": "Impopulaire auprès des autres enfants, difficulté à garder des amis ou à s'entendre avec eux"
+        "textFr": "Impopulaire auprès des autres enfants, ne gardait pas ses amis longtemps, ne s'entendait pas avec les autres enfants"
       },
       {
         "text": "Trouble seeing things from someone else's point of view",
@@ -966,7 +966,7 @@
     "items": [
       {
         "text": "I often notice small sounds when others do not",
-        "textFr": "Je remarque souvent de petits sons que les autres n'entendent pas"
+        "textFr": "Je remarque souvent de petits sons que les autres ne remarquent pas"
       },
       {
         "text": "I usually concentrate more on the whole picture, rather than the small details",
@@ -986,7 +986,7 @@
       },
       {
         "text": "I know how to tell if someone listening to me is getting bored",
-        "textFr": "Je sais dire quand une personne qui m'écoute s'ennuie"
+        "textFr": "Je sais reconnaître si une personne qui m'écoute s'ennuie"
       },
       {
         "text": "When I'm reading a story I find it difficult to work out the characters' intentions",
@@ -1210,7 +1210,7 @@
       },
       {
         "text": "I prefer to do things the same way over and over again",
-        "textFr": "Je préfère faire les choses toujours de la même manière"
+        "textFr": "Je préfère faire les choses de la même manière, encore et encore."
       },
       {
         "text": "If I try to imagine something, I find it very easy to create a picture in my mind",
@@ -1222,7 +1222,7 @@
       },
       {
         "text": "I often notice small sounds when others do not",
-        "textFr": "Je remarque souvent de petits sons que les autres n'entendent pas"
+        "textFr": "Je remarque souvent de petits sons que les autres ne remarquent pas."
       },
       {
         "text": "I usually notice car number plates or similar strings of information",
@@ -1230,11 +1230,11 @@
       },
       {
         "text": "Other people frequently tell me that what I've said is impolite, even though I think it is polite",
-        "textFr": "Les autres me disent fréquemment que ce que j'ai dit était impoli, alors que je pensais l'être"
+        "textFr": "Les autres me disent fréquemment que ce que j'ai dit était impoli, alors que je pense que c'est poli."
       },
       {
         "text": "When I'm reading a story, I can easily imagine what the characters might look like",
-        "textFr": "Quand je lis une histoire, j'imagine facilement à quoi ressemblent les personnages"
+        "textFr": "Quand je lis une histoire, j'imagine facilement à quoi les personnages pourraient ressembler."
       },
       {
         "text": "I am fascinated by dates",
@@ -1250,7 +1250,7 @@
       },
       {
         "text": "I tend to notice details that others do not",
-        "textFr": "Je remarque des détails que les autres ne voient pas"
+        "textFr": "J'ai tendance à remarquer des détails que les autres ne remarquent pas."
       },
       {
         "text": "I would rather go to a library than a party",
@@ -1270,7 +1270,7 @@
       },
       {
         "text": "I enjoy social chit-chat",
-        "textFr": "J'aime les petites conversations mondaines"
+        "textFr": "J'aime les papotages en société."
       },
       {
         "text": "When I talk, it isn't always easy for others to get a word in edgeways",
@@ -1326,7 +1326,7 @@
       },
       {
         "text": "I know how to tell if someone listening to me is getting bored",
-        "textFr": "Je sais dire quand une personne qui m'écoute s'ennuie"
+        "textFr": "Je sais reconnaître si une personne qui m'écoute s'ennuie."
       },
       {
         "text": "I find it easy to do more than one thing at a time",
@@ -1334,7 +1334,7 @@
       },
       {
         "text": "When I talk on the phone, I'm not sure when it's my turn to speak",
-        "textFr": "Au téléphone, je ne sais pas toujours quand c'est à mon tour de parler"
+        "textFr": "Au téléphone, je ne suis pas sûr de savoir quand c'est mon tour de parler."
       },
       {
         "text": "I enjoy doing things spontaneously",
@@ -1354,7 +1354,7 @@
       },
       {
         "text": "I am good at social chit-chat",
-        "textFr": "Je suis doué pour les petites conversations mondaines"
+        "textFr": "Je suis doué pour les papotages en société."
       },
       {
         "text": "People often tell me that I keep going on and on about the same thing",
@@ -1398,7 +1398,7 @@
       },
       {
         "text": "I am not very good at remembering people's dates of birth",
-        "textFr": "Je ne suis pas très doué pour retenir la date d'anniversaire des gens"
+        "textFr": "Je ne suis pas très doué pour retenir les dates de naissance des gens."
       },
       {
         "text": "I find it very easy to play games with children that involve pretending",
@@ -1744,11 +1744,11 @@
     },
     "cat": "asd",
     "desc": {
-      "fr": "Questionnaire complet de 50 items couvrant 5 domaines : compétences sociales, attention, détails, communication, imagination.",
+      "fr": "Questionnaire complet de 50 items couvrant 5 domaines : compétences sociales, changement d'attention, attention aux détails, communication, imagination.",
       "en": "Full 50-item questionnaire covering 5 domains: social skill, attention switching, attention to detail, communication, imagination."
     },
     "what": {
-      "fr": "Chaque item vaut 1 point si la réponse va dans le sens autistique (accord ou désaccord selon l'item). Score 0–50. Seuil ≥32 = traits cliniquement significatifs ; <26 écarte en principe un diagnostic.",
+      "fr": "Chaque item vaut 1 point si la réponse va dans le sens autistique (accord ou désaccord selon l'item). Score 0–50. Seuil ≥32 = traits cliniquement significatifs ; <26 écarte en pratique un TSA dans l'article original.",
       "en": "Each item scores 1 if the answer is in the autistic direction (agree or disagree depending on the item). Score 0–50. ≥32 = clinically significant traits; <26 effectively rules out ASD in the original paper."
     },
     "limit": {
@@ -2120,12 +2120,12 @@
       {
         "text": "I have a hard time figuring out what some phrases mean, like \"you are the apple of my eye.\"",
         "group": "Language",
-        "textFr": "J'ai du mal à comprendre certaines expressions, comme « avoir le cœur sur la main »."
+        "textFr": "J'ai du mal à comprendre certaines expressions, comme « you are the apple of my eye »."
       },
       {
         "text": "I only like to talk to people who share my special interests.",
         "group": "Social",
-        "textFr": "Je n'aime parler qu'avec les gens qui partagent mes centres d'intérêt."
+        "textFr": "Je n'aime parler qu'avec les gens qui partagent mes centres d'intérêt particuliers."
       },
       {
         "text": "I focus on details rather than the overall idea.",
@@ -2140,7 +2140,7 @@
       {
         "text": "I miss my best friends or family when we are apart for a long time.",
         "group": "Social",
-        "textFr": "Je regrette mes meilleurs amis ou ma famille quand nous sommes séparés longtemps."
+        "textFr": "Mes meilleurs amis ou ma famille me manquent quand nous sommes séparés longtemps."
       },
       {
         "text": "Sometimes I offend others by saying what I am thinking, even if I don't mean to.",
@@ -2180,7 +2180,7 @@
       {
         "text": "I am very sensitive to the way my clothes feel when I touch them. How they feel is more important to me than how they look.",
         "group": "Sensory",
-        "textFr": "Je suis très sensible au toucher des vêtements ; leur texture compte plus pour moi que leur apparence."
+        "textFr": "Je suis très sensible à la sensation de mes vêtements lorsque je les touche ; ce qu'ils me font ressentir compte plus pour moi que leur apparence."
       },
       {
         "text": "I like to copy the way certain people speak and act. It helps me appear more normal.",
@@ -2205,7 +2205,7 @@
       {
         "text": "I get highly confused when someone interrupts me when I am talking about something I am very interested in.",
         "group": "Interests",
-        "textFr": "Je suis très perturbé quand quelqu'un m'interrompt alors que je parle d'un sujet qui me passionne."
+        "textFr": "Je suis très confus quand quelqu'un m'interrompt alors que je parle d'un sujet qui me passionne."
       },
       {
         "text": "It is difficult for me to understand how other people are feeling when we are talking.",
@@ -2220,7 +2220,7 @@
       {
         "text": "I take things too literally, so I often miss what people are trying to say.",
         "group": "Language",
-        "textFr": "Je prends les choses trop littéralement et je manque souvent ce que les autres veulent dire."
+        "textFr": "Je prends les choses trop littéralement, si bien que je saisis souvent mal ce que les autres veulent dire."
       },
       {
         "text": "It is very difficult for me to understand when someone is embarrassed or jealous.",
@@ -2235,7 +2235,7 @@
       {
         "text": "I get extremely upset when the way I like to do things is suddenly changed.",
         "group": "Interests",
-        "textFr": "Je suis très contrarié quand on change soudainement ma façon de faire les choses."
+        "textFr": "Je suis extrêmement contrarié quand on change soudainement la façon dont j'aime faire les choses."
       },
       {
         "text": "I have never wanted or needed to have what other people call an \"intimate relationship.\"",
@@ -2260,7 +2260,7 @@
       {
         "text": "The phrase \"I've got you under my skin\" makes me very uncomfortable.",
         "group": "Language",
-        "textFr": "L'expression « avoir le cœur sur la main » me met mal à l'aise."
+        "textFr": "L'expression « I've got you under my skin » me met très mal à l'aise."
       },
       {
         "text": "Sometimes the sound of a word or a high-pitched noise can be painful to my ears.",
@@ -2295,12 +2295,12 @@
       {
         "text": "When I feel overwhelmed by my senses, I have to isolate myself to shut them down.",
         "group": "Sensory",
-        "textFr": "Quand mes sens sont submergés, je dois m'isoler pour les éteindre."
+        "textFr": "Quand je me sens submergé par mes sens, je dois m'isoler pour les éteindre."
       },
       {
         "text": "I like to talk things over with my friends.",
         "group": "Social",
-        "textFr": "J'aime discuter de mes problèmes avec mes amis."
+        "textFr": "J'aime discuter de ce qui me préoccupe avec mes amis."
       },
       {
         "text": "I cannot tell if someone is interested or bored with what I am saying.",
@@ -2320,7 +2320,7 @@
       {
         "text": "I feel very comfortable with dating or being in social situations with others.",
         "group": "Social",
-        "textFr": "Je me sens très à l'aise pour sortir ou être en société."
+        "textFr": "Je me sens très à l'aise pour avoir des rendez-vous amoureux ou être en société avec d'autres."
       },
       {
         "text": "I try to be as helpful as I can when other people tell me their personal problems.",
@@ -2380,7 +2380,7 @@
       {
         "text": "Sometimes things that should feel painful are not (for instance when I hurt myself or burn my hand on a stove).",
         "group": "Sensory",
-        "textFr": "Parfois, des choses qui devraient faire mal ne me font pas mal (quand je me cogne ou me brûle la main sur le feu)."
+        "textFr": "Parfois, des choses qui devraient faire mal ne me font pas mal (par exemple quand je me blesse ou me brûle la main sur une cuisinière)."
       },
       {
         "text": "When talking to someone, I have a hard time telling when it is my turn to talk or to listen.",
@@ -2410,12 +2410,12 @@
       {
         "text": "It calms me to spin around or to rock in a chair when I am feeling stressed.",
         "group": "Sensory",
-        "textFr": "Cela me calme de tourner sur moi-même ou de bercer une chaise quand je suis stressé."
+        "textFr": "Cela me calme de tourner sur moi-même ou de me balancer sur une chaise quand je suis stressé."
       },
       {
         "text": "The phrase, \"He wears his heart on his sleeve,\" does not make sense to me.",
         "group": "Language",
-        "textFr": "L'expression « il porte son cœur sur sa manche » n'a pas de sens pour moi."
+        "textFr": "L'expression « He wears his heart on his sleeve » n'a pas de sens pour moi."
       },
       {
         "text": "If I am in a place where there are many smells, textures to feel, noises or bright lights, I feel anxious or frightened.",
@@ -2440,7 +2440,7 @@
       {
         "text": "The same sound sometimes seems very loud or very soft, even though I know it has not changed.",
         "group": "Sensory",
-        "textFr": "Un même son peut soudainement sembler très fort ou très faible, même si je sais qu'il n'a pas changé."
+        "textFr": "Un même son peut parfois sembler très fort ou très faible, même si je sais qu'il n'a pas changé."
       },
       {
         "text": "I enjoy spending time eating and talking with my family and friends.",
@@ -3527,7 +3527,7 @@
       },
       {
         "text": "Have you had at least two other problems with impulsivity (e.g., eating binges and spending sprees, drinking too much, verbal outbursts)?",
-        "textFr": "Avez-vous eu au moins deux autres problèmes d'impulsivité (par exemple crises de boulimie et dépenses excessives, consommation d'alcool, explosions verbales) ?"
+        "textFr": "Avez-vous eu au moins deux autres problèmes d'impulsivité (par exemple crises de boulimie et dépenses excessives, consommation excessive d'alcool, explosions verbales) ?"
       },
       {
         "text": "Have you been extremely moody?",
@@ -3535,7 +3535,7 @@
       },
       {
         "text": "Have you felt very angry a lot of the time? How about often acted in an angry or sarcastic manner?",
-        "textFr": "Avez-vous ressenti très souvent de la colère ? Ou agi fréquemment de manière colérique ou sarcastique ?"
+        "textFr": "Avez-vous été très en colère une bonne partie du temps ? Ou agi fréquemment de manière colérique ou sarcastique ?"
       },
       {
         "text": "Have you often been distrustful of other people?",
@@ -3555,7 +3555,7 @@
       },
       {
         "text": "Have you made desperate efforts to avoid feeling abandoned or being abandoned (e.g., repeatedly called someone to reassure yourself that he or she still cared, begged them not to leave you, clung to them physically)?",
-        "textFr": "Avez-vous fait des efforts désespérés pour ne pas ressentir l'abandon ou pour ne pas être abandonné (par exemple appeler quelqu'un à plusieurs reprises pour être rassuré, le supplier de ne pas partir, vous accrocher physiquement à lui) ?"
+        "textFr": "Avez-vous fait des efforts désespérés pour ne pas ressentir l'abandon ou pour ne pas être abandonné (par exemple appeler quelqu'un à plusieurs reprises pour vous rassurer qu'il tenait toujours à vous, le supplier de ne pas partir, vous accrocher physiquement à lui) ?"
       }
     ],
     "options": [
@@ -4030,11 +4030,11 @@
         "Je trouve facile de manipuler les gens"
       ],
       [
-        "Être une autorité ne signifie pas grand-chose pour moi",
+        "Avoir de l'autorité ne signifie pas grand-chose pour moi",
         "Les gens semblent toujours reconnaître mon autorité"
       ],
       [
-        "Je sais que je suis bien parce que tout le monde me le répète",
+        "Je sais que je suis quelqu'un de bien parce que tout le monde me le répète",
         "Quand on me complimente, je suis parfois gêné"
       ],
       [
@@ -4070,7 +4070,7 @@
       },
       {
         "text": "A belief of being 'special' and unique, and that only other special or high-status people can understand you or should be associated with you.",
-        "textFr": "La conviction d'être « spécial » et unique, et que seules les personnes spéciales ou de statut élevé peuvent vous comprendre ou doivent fréquenter."
+        "textFr": "La conviction d'être « spécial » et unique, et que seules d'autres personnes spéciales ou de statut élevé peuvent vous comprendre ou doivent vous fréquenter."
       },
       {
         "text": "A need for excessive admiration.",
@@ -4078,7 +4078,7 @@
       },
       {
         "text": "A sense of entitlement — unreasonable expectations of especially favourable treatment or automatic compliance with your expectations.",
-        "textFr": "Un sentiment d'avoir droit à tout — des attentes déraisonnables d'un traitement particulièrement favorable."
+        "textFr": "Un sentiment d'avoir droit à tout — des attentes déraisonnables d'un traitement particulièrement favorable ou d'une soumission automatique à vos attentes."
       },
       {
         "text": "Interpersonally exploitative behaviour — taking advantage of others to achieve your own ends.",
@@ -4086,7 +4086,7 @@
       },
       {
         "text": "A lack of empathy: unwilling or unable to recognise or identify with the feelings and needs of others.",
-        "textFr": "Un manque d'empathie : refusant ou incapable de reconnaître les sentiments et les besoins des autres."
+        "textFr": "Un manque d'empathie : peu disposé ou incapable de reconnaître ou de s'identifier aux sentiments et aux besoins des autres."
       },
       {
         "text": "Often envious of others, or believing that others are envious of you.",
@@ -4245,7 +4245,7 @@
       {
         "text": "It irritates me when someone gets ahead by being the star.",
         "group": "Deficit",
-        "textFr": "Cela m'irrite quand quelqu'un se distinguent en étant la star."
+        "textFr": "Cela m'irrite quand quelqu'un réussit en étant la star."
       },
       {
         "text": "I've missed out on opportunities because I was uncomfortable nominating myself (e.g., for promotion or leadership position).",
@@ -4375,7 +4375,7 @@
       {
         "text": "I'm apt to show off if I get the chance.",
         "group": "Extreme",
-        "textFr": "J'aime bien me montrer si j'en ai l'occasion."
+        "textFr": "J'ai tendance à frimer si j'en ai l'occasion."
       },
       {
         "text": "I have a strong will to power.",
@@ -4935,7 +4935,7 @@
       },
       {
         "text": "I am secretly \"put out\" or annoyed when other people come to me with their troubles, asking me for my time and sympathy.",
-        "textFr": "Secrètement, je suis agacé ou contrarié quand les autres viennent me voir avec leurs problèmes et me demandent du temps et de la compassion."
+        "textFr": "Secrètement, je suis « put out » (contrarié) ou agacé quand les autres viennent me voir avec leurs problèmes et me demandent du temps et de la compassion."
       }
     ],
     "options": [
@@ -5217,7 +5217,7 @@
       {
         "text": "I can barely stand it if another person is at the center of events.",
         "group": "Rivalry",
-        "textFr": "Je supporte à peine qu'une autre personne soit au centre de l'attention."
+        "textFr": "Je supporte à peine qu'une autre personne soit au centre des événements."
       },
       {
         "text": "Most people won't achieve anything.",
@@ -5242,7 +5242,7 @@
       {
         "text": "Most people are somehow losers.",
         "group": "Rivalry",
-        "textFr": "La plupart des gens sont assez nuls."
+        "textFr": "La plupart des gens sont, d'une manière ou d'une autre, des ratés."
       },
       {
         "text": "Mostly, I am very adept at dealing with other people.",
@@ -5637,11 +5637,11 @@
       },
       {
         "text": "Many group activities tend to be dull without me.",
-        "textFr": "Beaucoup d'activités de groupe seraient ennuyeuses sans moi."
+        "textFr": "Beaucoup d'activités de groupe ont tendance à être ennuyeuses sans moi."
       },
       {
         "text": "I know that I am special because everyone keeps telling me so.",
-        "textFr": "Je sais que je suis spécial parce que tout le monde me le dit."
+        "textFr": "Je sais que je suis spécial parce que tout le monde ne cesse de me le dire."
       },
       {
         "text": "I like to get acquainted with important people.",
@@ -5875,7 +5875,7 @@
       },
       {
         "text": "How often do you have difficulty unwinding and relaxing when you have time to yourself?",
-        "textFr": "À quelle fréquence avez-vous du mal à vous détendre et à vous reposer quand vous avez du temps libre ?"
+        "textFr": "À quelle fréquence avez-vous du mal à décompresser et à vous détendre quand vous avez du temps libre ?"
       },
       {
         "text": "When you're in a conversation, how often do you find yourself finishing the sentences of the people you are talking to before they can finish them themselves?",
@@ -6082,7 +6082,7 @@
       {
         "text": "When I feel overwhelmed by my senses, I have to isolate myself to shut them down.",
         "group": "Sensory",
-        "textFr": "Quand mes sens sont submergés, je dois m'isoler pour les éteindre."
+        "textFr": "Quand je me sens submergé par mes sens, je dois m'isoler pour les éteindre."
       },
       {
         "text": "How to make friends and socialize is a mystery to me.",
@@ -6112,12 +6112,12 @@
       {
         "text": "I take things too literally, so I often miss what people are trying to say.",
         "group": "Mentalizing",
-        "textFr": "Je prends les choses trop littéralement et je manque souvent ce que les autres veulent dire."
+        "textFr": "Je prends les choses trop littéralement, si bien que je saisis souvent mal ce que les autres veulent dire."
       },
       {
         "text": "I get extremely upset when the way I like to do things is suddenly changed.",
         "group": "Mentalizing",
-        "textFr": "Je suis très contrarié quand on change soudainement ma façon de faire les choses."
+        "textFr": "Je suis extrêmement contrarié quand on change soudainement la façon dont j'aime faire les choses."
       }
     ],
     "options": [
@@ -6416,7 +6416,7 @@
       },
       {
         "text": "I suffered from voices and noises from inside or outside my head",
-        "textFr": "J'ai entendu des voix et des bruits venant de l'intérieur ou de l'extérieur de ma tête"
+        "textFr": "J'ai souffert de voix et de bruits venant de l'intérieur ou de l'extérieur de ma tête"
       },
       {
         "text": "Criticism had a devastating effect on me",
@@ -7019,7 +7019,7 @@
     },
     "cat": "dep",
     "desc": {
-      "fr": "Le dépistage de dépression le plus utilisé au monde, recommandé par la HAS et le NICE.",
+      "fr": "Le dépistage de dépression le plus utilisé, recommandé par le NICE et de nombreuses recommandations.",
       "en": "The most widely used depression screener, recommended by NICE and many guidelines."
     },
     "what": {
@@ -7354,7 +7354,7 @@
       {
         "text": "I found it difficult to relax",
         "group": "Stress",
-        "textFr": "J'ai eu du mal à me calmer"
+        "textFr": "J'ai eu du mal à me détendre"
       },
       {
         "text": "I felt down-hearted and blue",
@@ -7823,12 +7823,12 @@
       {
         "text": "Being 'super-alert' or watchful or on guard?",
         "group": "E",
-        "textFr": "Être « sur vos gardes », vigilant ou en alerte ?"
+        "textFr": "Être « super-alerte », vigilant ou sur vos gardes ?"
       },
       {
         "text": "Feeling jumpy or easily startled?",
         "group": "E",
-        "textFr": "Être nerveux ou facilement surpris ?"
+        "textFr": "Être nerveux ou sursauter facilement ?"
       },
       {
         "text": "Having difficulty concentrating?",
@@ -8021,7 +8021,7 @@
       "en": "The reference checklist for DSM-5 post-traumatic stress disorder."
     },
     "what": {
-      "fr": "20 items cotés 0 (« pas du tout ») à 4 (« extrêmement »), total 0–80. Seuil indicatif 31–33. Sous-scores : intrusions (1–5), évitement (6–7), changements cognitifs (8–14), hypervigilance (15–20).",
+      "fr": "20 items cotés 0 (« pas du tout ») à 4 (« extrêmement »), total 0–80. Seuil indicatif 31–33. Sous-scores : intrusions (1–5), évitement (6–7), changements cognitifs (8–14), hyperactivation (15–20).",
       "en": "20 items rated 0 ('not at all') to 4 ('extremely'), total 0–80. Indicative cut-off 31–33. Subscales: intrusions (1–5), avoidance (6–7), cognitive changes (8–14), arousal (15–20)."
     },
     "limit": {
@@ -8194,7 +8194,7 @@
     "items": [
       {
         "text": "Having upsetting dreams that replay part of the experience or are clearly related to the experience?",
-        "textFr": "Avoir des cauchemars qui rejouent une partie de l'expérience ou qui y sont clairement liés ?"
+        "textFr": "Avoir des rêves bouleversants qui rejouent une partie de l'expérience ou qui y sont clairement liés ?"
       },
       {
         "text": "Having powerful images or memories that sometimes come into your mind in which you feel the experience is happening again in the here and now?",
@@ -8219,12 +8219,12 @@
       {
         "text": "Feeling jumpy or easily startled?",
         "group": "PTSD",
-        "textFr": "Être nerveux ou facilement surpris ?"
+        "textFr": "Être nerveux ou sursauter facilement ?"
       },
       {
         "text": "In the past month, have the above problems in your reactions to the stressful experience created concern or distress about your relationships or your social life?",
         "group": "PTSD",
-        "textFr": "Au cours du dernier mois, les problèmes ci-dessus liés à l'expérience stressante ont-ils créé de l'inquiétude ou de la détresse concernant vos relations ou votre vie sociale ?"
+        "textFr": "Au cours du dernier mois, les problèmes ci-dessus dans vos réactions à l'expérience stressante ont-ils créé de l'inquiétude ou de la détresse concernant vos relations ou votre vie sociale ?"
       },
       {
         "text": "In the past month, have the above problems affected your work or ability to work?",
@@ -8239,7 +8239,7 @@
       {
         "text": "When I am upset, it takes me a long time to calm down",
         "group": "PTSD-I",
-        "textFr": "Quand je suis contrarié, il me faut longtemps pour me calmer"
+        "textFr": "Quand je suis bouleversé, il me faut longtemps pour me calmer"
       },
       {
         "text": "I feel numb or emotionally shut down",
@@ -8596,7 +8596,7 @@
       },
       {
         "text": "…you were so irritable that you shouted at people or started fights or arguments?",
-        "textFr": "… vous étiez si irritable que vous criiez sur les gens ou commenciez des disputes ?"
+        "textFr": "… vous étiez si irritable que vous criiez sur les gens ou que vous déclenchiez des bagarres ou des disputes ?"
       },
       {
         "text": "…you felt much more self-confident than usual?",
@@ -8628,7 +8628,7 @@
       },
       {
         "text": "…you were much more social or outgoing than usual, for example, you telephoned friends in the middle of the night?",
-        "textFr": "… vous étiez beaucoup plus social ou extraverti, par exemple vous appeliez des amis au milieu de la nuit ?"
+        "textFr": "… vous étiez beaucoup plus social ou extraverti que d'habitude, par exemple vous appeliez des amis au milieu de la nuit ?"
       },
       {
         "text": "…you were much more interested in sex than usual?",
@@ -8648,7 +8648,7 @@
       },
       {
         "text": "How much of a problem did any of these cause you — like being unable to work; having family, money, or legal troubles; getting into arguments or fights?",
-        "textFr": "Quel problème cela vous a-t-il causé — par ex. ne pas pouvoir travailler, avoir des problèmes familiaux, financiers ou juridiques, des disputes ?"
+        "textFr": "À quel point cela vous a-t-il posé problème — par ex. ne pas pouvoir travailler, avoir des problèmes familiaux, financiers ou juridiques, des disputes ou des bagarres ?"
       }
     ],
     "options": [
@@ -9142,7 +9142,7 @@
       },
       {
         "text": "Do you worry you have lost control over how much you eat?",
-        "textFr": "Vous inquiétez-vous de perdre le contrôle de la quantité que vous mangez ?"
+        "textFr": "Vous inquiétez-vous d'avoir perdu le contrôle de la quantité que vous mangez ?"
       },
       {
         "text": "Have you recently lost more than 6 kg in a 3-month period?",
@@ -9444,7 +9444,7 @@
       },
       {
         "text": "In the last month, how often have you felt confident about your ability to handle your personal problems?",
-        "textFr": "Au cours du dernier mois, à quelle fréquence vous êtes-vous senti capable de gérer vos problèmes personnels ?"
+        "textFr": "Au cours du dernier mois, à quelle fréquence vous êtes-vous senti confiant quant à votre capacité à gérer vos problèmes personnels ?"
       },
       {
         "text": "In the last month, how often have you felt that things were going your way?",
@@ -9981,7 +9981,7 @@
       },
       {
         "text": "Have you ever had a drink first thing in the morning to steady your nerves or get rid of a hangover?",
-        "textFr": "Avez-vous déjà bu un verre dès le matin pour calmer vos nerfs ou éviter un lendemain de fête ?"
+        "textFr": "Avez-vous déjà bu un verre dès le matin pour calmer vos nerfs ou faire passer une gueule de bois ?"
       }
     ],
     "options": [
@@ -10078,7 +10078,7 @@
     "items": [
       {
         "text": "Have you used drugs other than those required for medical reasons?",
-        "textFr": "Avez-vous consommé des drogues autres que celles prescrites pour raison médicale ?"
+        "textFr": "Avez-vous consommé des drogues autres que celles nécessaires pour raison médicale ?"
       },
       {
         "text": "Do you abuse more than one drug at a time?",
@@ -10094,7 +10094,7 @@
       },
       {
         "text": "Do you ever feel bad or guilty about your drug use?",
-        "textFr": "Vous sentez-vous parfois coupable à propos de votre consommation de drogues ?"
+        "textFr": "Vous arrive-t-il de vous sentir mal ou coupable à propos de votre consommation de drogues ?"
       },
       {
         "text": "Does your spouse/partner or parents ever complain about your involvement with drugs?",
@@ -10412,7 +10412,7 @@
       "en": "Measures the chance of dozing off in eight everyday situations."
     },
     "what": {
-      "fr": "Chaque situation est cotée 0 (« jamais ») à 3 (« forte probabilité »), total 0–24. Score >10 : somnolence excessive.",
+      "fr": "Chaque situation est cotée 0 (« ne m'endormirais jamais ») à 3 (« forte probabilité »), total 0–24. Score >10 : somnolence excessive.",
       "en": "Each situation scores 0 ('would never doze') to 3 ('high chance'), total 0–24. Score >10: excessive daytime sleepiness."
     },
     "limit": {
@@ -10489,7 +10489,7 @@
       },
       {
         "text": "I am uncomfortable in situations in which I may be scrutinized by others.",
-        "textFr": "Je suis mal à l'aise dans les situations où je peux être observé par les autres."
+        "textFr": "Je suis mal à l'aise dans les situations où je peux être scruté par les autres."
       },
       {
         "text": "I worry about doing something embarrassing or humiliating in public.",
@@ -10604,7 +10604,7 @@
       {
         "text": "I have saved up so many things that they get in the way.",
         "group": "Hoarding",
-        "textFr": "J'ai accumulé tellement de choses qu'elles gênent mon quotidien."
+        "textFr": "J'ai accumulé tellement de choses qu'elles me gênent."
       },
       {
         "text": "I check things more often than necessary.",
@@ -10624,7 +10624,7 @@
       {
         "text": "I find it difficult to touch an object when I know it has been touched by strangers or certain people.",
         "group": "Washing",
-        "textFr": "J'ai du mal à toucher un objet quand je sais qu'une personne étrangère ou certaines personnes l'ont touché."
+        "textFr": "J'ai du mal à toucher un objet quand je sais qu'il a été touché par des inconnus ou certaines personnes."
       },
       {
         "text": "I find it difficult to control my own thoughts.",
@@ -10669,7 +10669,7 @@
       {
         "text": "I repeatedly check gas and water taps and light switches after turning them off.",
         "group": "Checking",
-        "textFr": "Je vérifie à plusieurs reprises les robinets de gaz et d'eau et les interrupteurs après les avoir éteints."
+        "textFr": "Je vérifie à plusieurs reprises les robinets de gaz et d'eau et les interrupteurs après les avoir fermés ou éteints."
       },
       {
         "text": "I need things to be arranged in a particular order.",
@@ -11013,7 +11013,7 @@
     "items": [
       {
         "text": "Some people have the experience of driving or riding in a car or bus and suddenly realizing that they don't remember what happened during all or part of the trip.",
-        "textFr": "Certaines personnes conduisent ou sont dans un bus ou un métro et réalisent soudain qu'elles ne se souviennent pas de ce qui s'est passé pendant tout ou partie du trajet."
+        "textFr": "Certaines personnes conduisent ou sont dans une voiture ou un bus et réalisent soudain qu'elles ne se souviennent pas de ce qui s'est passé pendant tout ou partie du trajet."
       },
       {
         "text": "Some people find that sometimes they are listening to someone talk and suddenly realize that they did not hear part or all of what was said.",
@@ -11033,7 +11033,7 @@
       },
       {
         "text": "Some people sometimes find that they are approached by people they do not know who call them by another name or insist they have met before.",
-        "textFr": "Certaines personnes sont abordées par des inconnus qui les appellent d'un autre nom ou prétendent les avoir déjà rencontrées."
+        "textFr": "Certaines personnes trouvent parfois qu'elles sont abordées par des inconnus qui les appellent d'un autre nom ou prétendent les avoir déjà rencontrées."
       },
       {
         "text": "Some people sometimes have the experience of feeling as though they are standing next to themselves or watching themselves do something, seeing themselves as if looking at another person.",
@@ -11105,7 +11105,7 @@
       },
       {
         "text": "Some people sometimes find that they cannot remember whether they have done something or have just thought about doing it.",
-        "textFr": "Certaines personnes ne se souviennent pas si elles ont fait quelque chose ou si elles ont seulement pensé à le faire (par exemple ne pas savoir si elles ont envoyé une lettre ou seulement pensé à l'envoyer)."
+        "textFr": "Certaines personnes ne se souviennent pas si elles ont fait quelque chose ou si elles ont seulement pensé à le faire."
       },
       {
         "text": "Some people find evidence that they have done things that they do not remember doing.",
@@ -12415,7 +12415,7 @@
       {
         "text": "How often do you feel weak and susceptible to illness?",
         "group": "Personal",
-        "textFr": "À quelle fréquence vous sentez-vous faible et sensible aux maladies ?"
+        "textFr": "À quelle fréquence vous sentez-vous faible et vulnérable aux maladies ?"
       },
       {
         "text": "Is your work emotionally exhausting?",
@@ -12455,7 +12455,7 @@
       {
         "text": "Do you find it hard to work with clients?",
         "group": "Client",
-        "textFr": "Trouver-vous difficile de travailler avec des clients (ou patients, élèves, etc.) ?"
+        "textFr": "Trouvez-vous difficile de travailler avec des clients ?"
       },
       {
         "text": "Does it drain your energy to work with clients?",
@@ -12465,7 +12465,7 @@
       {
         "text": "Do you find it frustrating to work with clients?",
         "group": "Client",
-        "textFr": "Trouver-vous frustrant de travailler avec des clients ?"
+        "textFr": "Trouvez-vous frustrant de travailler avec des clients ?"
       },
       {
         "text": "Do you feel that you give more than you get back when you work with clients?",
@@ -12666,7 +12666,7 @@
     },
     "cat": "work",
     "desc": {
-      "fr": "Mesure l'épuisement personnel, lié au travail et lié à la relation d'aide (ou d'étude).",
+      "fr": "Mesure l'épuisement personnel, lié au travail et lié aux clients.",
       "en": "Measures personal, work-related and client-related exhaustion."
     },
     "what": {
@@ -13611,15 +13611,15 @@
     "items": [
       {
         "text": "Did a parent or other adult often swear at you, insult you, put you down or humiliate you, or act in a way that made you afraid of being physically hurt?",
-        "textFr": "Un parent ou un autre adulte vous a-t-il souvent insulté, rabaissé ou humilié, ou a-t-il agi d'une façon qui vous a fait craindre d'être blessé physiquement ?"
+        "textFr": "Un parent ou un autre adulte vous a-t-il souvent injurié, insulté, rabaissé ou humilié, ou a-t-il agi d'une façon qui vous a fait craindre d'être blessé physiquement ?"
       },
       {
         "text": "Did a parent or other adult often push, grab, shove or slap you, or throw something at you hard enough to hurt you?",
-        "textFr": "Un parent ou un autre adulte vous a-t-il souvent poussé, attrapé, giflé ou jeté quelque chose avec assez de force pour vous blesser ?"
+        "textFr": "Un parent ou un autre adulte vous a-t-il souvent poussé, empoigné, bousculé ou giflé, ou jeté quelque chose avec assez de force pour vous blesser ?"
       },
       {
         "text": "Did an adult or someone at least 5 years older ever touch you sexually or have you touch them sexually, or attempt or have intercourse with you?",
-        "textFr": "Un adulte ou une personne d'au moins 5 ans de plus que vous vous a-t-il touché sexuellement ou vous a-t-il demandé de le toucher, ou a-t-il tenté d'avoir des rapports sexuels avec vous ?"
+        "textFr": "Un adulte ou une personne d'au moins 5 ans de plus que vous vous a-t-il déjà touché sexuellement ou vous a-t-il fait le toucher sexuellement, ou a-t-il tenté d'avoir des rapports sexuels avec vous ou en a-t-il eu ?"
       },
       {
         "text": "Did you often feel that no one in your family loved you or thought you were important, or that your family didn't support each other?",
@@ -13635,11 +13635,11 @@
       },
       {
         "text": "Was your mother or stepmother often pushed, grabbed, slapped, hit or threatened, or repeatedly hit for several minutes?",
-        "textFr": "Votre mère ou belle-mère a-t-elle souvent été poussée, giflée, frappée ou menacée, ou frappée pendant plusieurs minutes ?"
+        "textFr": "Votre mère ou belle-mère a-t-elle souvent été poussée, empoignée, giflée, frappée ou menacée, ou frappée à plusieurs reprises pendant plusieurs minutes ?"
       },
       {
         "text": "Did you live with anyone who was a problem drinker, an alcoholic, or who used street drugs?",
-        "textFr": "Avez-vous vécu avec une personne qui avait un problème d'alcool ou qui consommait des drogues ?"
+        "textFr": "Avez-vous vécu avec une personne qui avait un problème d'alcool, était alcoolique ou consommait des drogues illicites ?"
       },
       {
         "text": "Was a household member depressed, mentally ill, or did a household member attempt suicide?",
@@ -13803,43 +13803,43 @@
     "items": [
       {
         "text": "About how often did you feel tired out for no good reason?",
-        "textFr": "Au cours des 4 dernières semaines, à quelle fréquence vous êtes-vous senti fatigué sans bonne raison ?"
+        "textFr": "À quelle fréquence vous êtes-vous senti fatigué sans bonne raison ?"
       },
       {
         "text": "About how often did you feel nervous?",
-        "textFr": "Au cours des 4 dernières semaines, à quelle fréquence vous êtes-vous senti nerveux ?"
+        "textFr": "À quelle fréquence vous êtes-vous senti nerveux ?"
       },
       {
         "text": "About how often did you feel so nervous that nothing could calm you down?",
-        "textFr": "Au cours des 4 dernières semaines, à quelle fréquence vous êtes-vous senti si nerveux que rien ne pouvait vous calmer ?"
+        "textFr": "À quelle fréquence vous êtes-vous senti si nerveux que rien ne pouvait vous calmer ?"
       },
       {
         "text": "About how often did you feel hopeless?",
-        "textFr": "Au cours des 4 dernières semaines, à quelle fréquence vous êtes-vous senti sans espoir ?"
+        "textFr": "À quelle fréquence vous êtes-vous senti sans espoir ?"
       },
       {
         "text": "About how often did you feel restless or fidgety?",
-        "textFr": "Au cours des 4 dernières semaines, à quelle fréquence vous êtes-vous senti agité ou nerveux ?"
+        "textFr": "À quelle fréquence vous êtes-vous senti agité ou incapable de rester en place ?"
       },
       {
         "text": "About how often did you feel so restless you could not sit still?",
-        "textFr": "Au cours des 4 dernières semaines, à quelle fréquence vous êtes-vous senti si agité que vous ne pouviez pas rester assis ?"
+        "textFr": "À quelle fréquence vous êtes-vous senti si agité que vous ne pouviez pas rester assis ?"
       },
       {
         "text": "About how often did you feel depressed?",
-        "textFr": "Au cours des 4 dernières semaines, à quelle fréquence vous êtes-vous senti déprimé ?"
+        "textFr": "À quelle fréquence vous êtes-vous senti déprimé ?"
       },
       {
         "text": "About how often did you feel that everything was an effort?",
-        "textFr": "Au cours des 4 dernières semaines, à quelle fréquence avez-vous senti que tout était un effort ?"
+        "textFr": "À quelle fréquence avez-vous senti que tout était un effort ?"
       },
       {
         "text": "About how often did you feel so sad that nothing could cheer you up?",
-        "textFr": "Au cours des 4 dernières semaines, à quelle fréquence vous êtes-vous senti si triste que rien ne pouvait vous réjouir ?"
+        "textFr": "À quelle fréquence vous êtes-vous senti si triste que rien ne pouvait vous remonter le moral ?"
       },
       {
         "text": "About how often did you feel worthless?",
-        "textFr": "Au cours des 4 dernières semaines, à quelle fréquence vous êtes-vous senti sans valeur ?"
+        "textFr": "À quelle fréquence vous êtes-vous senti sans valeur ?"
       }
     ],
     "options": [
@@ -13966,7 +13966,7 @@
       "en": "Global measure of anxiety and depression distress, used in national surveys."
     },
     "what": {
-      "fr": "10 items cotés 1 (« jamais ») à 5 (« tout le temps »), total 10–50. Repères : 10–19 bien, 20–24 léger, 25–29 modéré, 30–50 sévère.",
+      "fr": "10 items cotés 1 (« aucune fois ») à 5 (« tout le temps »), total 10–50. Repères : 10–19 bien, 20–24 léger, 25–29 modéré, 30–50 sévère.",
       "en": "10 items rated 1 ('none of the time') to 5 ('all of the time'), total 10–50. Bands: 10–19 well, 20–24 mild, 25–29 moderate, 30–50 severe."
     },
     "limit": {
@@ -14111,7 +14111,7 @@
       {
         "text": "There is a special person in my life who cares about my feelings.",
         "group": "Other",
-        "textFr": "Il y a une personne dans ma vie qui se soucie de mes sentiments."
+        "textFr": "Il y a une personne spéciale dans ma vie qui se soucie de mes sentiments."
       },
       {
         "text": "My family is willing to help me make decisions.",
@@ -14309,7 +14309,7 @@
         "3 Plutôt en désaccord",
         "4 Neutre",
         "5 Plutôt d'accord",
-        "6 D'accord",
+        "6 Fortement d'accord",
         "7 Tout à fait d'accord"
       ],
       [
@@ -14318,7 +14318,7 @@
         "3 Plutôt en désaccord",
         "4 Neutre",
         "5 Plutôt d'accord",
-        "6 D'accord",
+        "6 Fortement d'accord",
         "7 Tout à fait d'accord"
       ],
       [
@@ -14327,7 +14327,7 @@
         "3 Plutôt en désaccord",
         "4 Neutre",
         "5 Plutôt d'accord",
-        "6 D'accord",
+        "6 Fortement d'accord",
         "7 Tout à fait d'accord"
       ],
       [
@@ -14336,7 +14336,7 @@
         "3 Plutôt en désaccord",
         "4 Neutre",
         "5 Plutôt d'accord",
-        "6 D'accord",
+        "6 Fortement d'accord",
         "7 Tout à fait d'accord"
       ],
       [
@@ -14345,7 +14345,7 @@
         "3 Plutôt en désaccord",
         "4 Neutre",
         "5 Plutôt d'accord",
-        "6 D'accord",
+        "6 Fortement d'accord",
         "7 Tout à fait d'accord"
       ],
       [
@@ -14354,7 +14354,7 @@
         "3 Plutôt en désaccord",
         "4 Neutre",
         "5 Plutôt d'accord",
-        "6 D'accord",
+        "6 Fortement d'accord",
         "7 Tout à fait d'accord"
       ],
       [
@@ -14363,7 +14363,7 @@
         "3 Plutôt en désaccord",
         "4 Neutre",
         "5 Plutôt d'accord",
-        "6 D'accord",
+        "6 Fortement d'accord",
         "7 Tout à fait d'accord"
       ],
       [
@@ -14372,7 +14372,7 @@
         "3 Plutôt en désaccord",
         "4 Neutre",
         "5 Plutôt d'accord",
-        "6 D'accord",
+        "6 Fortement d'accord",
         "7 Tout à fait d'accord"
       ],
       [
@@ -14381,7 +14381,7 @@
         "3 Plutôt en désaccord",
         "4 Neutre",
         "5 Plutôt d'accord",
-        "6 D'accord",
+        "6 Fortement d'accord",
         "7 Tout à fait d'accord"
       ],
       [
@@ -14390,7 +14390,7 @@
         "3 Plutôt en désaccord",
         "4 Neutre",
         "5 Plutôt d'accord",
-        "6 D'accord",
+        "6 Fortement d'accord",
         "7 Tout à fait d'accord"
       ],
       [
@@ -14399,7 +14399,7 @@
         "3 Plutôt en désaccord",
         "4 Neutre",
         "5 Plutôt d'accord",
-        "6 D'accord",
+        "6 Fortement d'accord",
         "7 Tout à fait d'accord"
       ],
       [
@@ -14408,7 +14408,7 @@
         "3 Plutôt en désaccord",
         "4 Neutre",
         "5 Plutôt d'accord",
-        "6 D'accord",
+        "6 Fortement d'accord",
         "7 Tout à fait d'accord"
       ]
     ]
@@ -14601,7 +14601,7 @@
     "items": [
       {
         "text": "I lead a purposeful and meaningful life.",
-        "textFr": "Je mène une vie qui a un sens et qui est enrichissante."
+        "textFr": "Je mène une vie avec un but et pleine de sens."
       },
       {
         "text": "My social relationships are supportive and rewarding.",
@@ -15100,7 +15100,7 @@
       },
       {
         "text": "I rarely feel the need to pretend in order to get through social situations.",
-        "textFr": "Je ressens rarement le besoin de me donner le change pour traverser les situations sociales.",
+        "textFr": "Je ressens rarement le besoin de faire semblant pour traverser les situations sociales.",
         "group": "Assimilation"
       },
       {
@@ -15160,7 +15160,7 @@
       },
       {
         "text": "I monitor my body language and facial expressions so that I appear interested in others when interacting with them.",
-        "textFr": "Je surveille mon langage corporel et mes expressions faciales pour paraître intéressé lors d'interactions.",
+        "textFr": "Je surveille mon langage corporel et mes expressions faciales pour paraître intéressé par les autres lorsque j'interagis avec eux.",
         "group": "Masking"
       },
       {
@@ -15205,7 +15205,7 @@
       },
       {
         "text": "In social situations I do not care about my body language or facial expressions.",
-        "textFr": "En situation sociale, je me soucie peu de mon langage corporel et de mes expressions faciales.",
+        "textFr": "En situation sociale, je ne me soucie pas de mon langage corporel ni de mes expressions faciales.",
         "group": "Masking"
       },
       {
@@ -15535,7 +15535,7 @@
     "items": [
       {
         "text": "Any reminder brought back feelings about it.",
-        "textFr": "Un rappel quelconque a ravivé des sentiments à ce sujet.",
+        "textFr": "Tout rappel a ravivé des sentiments à ce sujet.",
         "group": "Intrusion"
       },
       {
@@ -15545,7 +15545,7 @@
       },
       {
         "text": "Other things kept making me think about it.",
-        "textFr": "D'autres choses m'ont fait penser à cet événement.",
+        "textFr": "D'autres choses n'ont cessé de me faire penser à cet événement.",
         "group": "Intrusion"
       },
       {
@@ -15555,7 +15555,7 @@
       },
       {
         "text": "I avoided letting myself get upset when I thought about it or was reminded of it.",
-        "textFr": "J'ai essayé d'éviter d'être bouleversé quand j'y pensais ou quand on me le rappelait.",
+        "textFr": "J'ai évité de me laisser bouleverser quand j'y pensais ou quand on me le rappelait.",
         "group": "Avoidance"
       },
       {
@@ -15570,12 +15570,12 @@
       },
       {
         "text": "I stayed away from reminders of it.",
-        "textFr": "Je me suis éloigné des rappels de cet événement.",
+        "textFr": "Je suis resté à l'écart des rappels de cet événement.",
         "group": "Avoidance"
       },
       {
         "text": "Pictures about it popped into my mind.",
-        "textFr": "Des images de cet événement me sont venues à l'esprit.",
+        "textFr": "Des images de cet événement ont brusquement surgi dans mon esprit.",
         "group": "Intrusion"
       },
       {
@@ -15841,11 +15841,11 @@
     },
     "cat": "trauma",
     "desc": {
-      "fr": "Mesure la détresse liée à un événement stressant : intrusions, évitement et hypervigilance.",
+      "fr": "Mesure la détresse liée à un événement stressant : intrusions, évitement et hyperéveil.",
       "en": "Measures distress linked to a stressful event: intrusion, avoidance and hyperarousal."
     },
     "what": {
-      "fr": "22 items cotés 0 à 4, total 0–88 ; seuil ≥33 pour un TSPT probable. Sous-scores : intrusion (1,2,3,6,9,14,16,20), évitement (5,7,8,11,12,13,17,22), hypervigilance (4,10,15,18,19,21).",
+      "fr": "22 items cotés 0 à 4, total 0–88 ; seuil ≥33 pour un TSPT probable. Sous-scores : intrusion (1,2,3,6,9,14,16,20), évitement (5,7,8,11,12,13,17,22), hyperéveil (4,10,15,18,19,21).",
       "en": "22 items rated 0–4, total 0–88; cut-off ≥33 for probable PTSD. Subscales: intrusion (1,2,3,6,9,14,16,20), avoidance (5,7,8,11,12,13,17,22), arousal (4,10,15,18,19,21)."
     },
     "limit": {
@@ -15908,7 +15908,7 @@
       },
       {
         "text": "Has a relative, friend, doctor or other health worker been concerned about your drinking or suggested you cut down?",
-        "textFr": "Un proche, un médecin ou un autre professionnel de santé s'est-il inquiété de votre consommation ou vous a-t-il suggéré de réduire ?"
+        "textFr": "Un proche, un ami, un médecin ou un autre professionnel de santé s'est-il inquiété de votre consommation ou vous a-t-il suggéré de réduire ?"
       }
     ],
     "options": [
@@ -16552,7 +16552,7 @@
       },
       {
         "text": "Over the past month, have you avoided any tests of your performance (at meeting your goals) in case you failed?",
-        "textFr": "Au cours du dernier mois, vous avez évité de tester vos performances (par peur d'échouer) ?"
+        "textFr": "Au cours du dernier mois, avez-vous évité de tester vos performances (pour atteindre vos objectifs), de peur d'échouer ?"
       }
     ],
     "options": [
@@ -16709,7 +16709,7 @@
     "items": [
       {
         "text": "I found myself getting angry at people or situations",
-        "textFr": "J'ai eu tendance à me fâcher contre des personnes ou des situations"
+        "textFr": "Je me suis retrouvé à me fâcher contre des personnes ou des situations"
       },
       {
         "text": "When I got angry, I got really mad",
@@ -16737,7 +16737,7 @@
     ],
     "optionsFr": [
       "1 Jamais ou presque jamais",
-      "2 Un peu de temps",
+      "2 Une petite partie du temps",
       "3 Une partie du temps",
       "4 La plupart du temps",
       "5 Tout ou presque tout le temps"
@@ -16856,7 +16856,7 @@
       },
       {
         "text": "Which cigarette would you hate most to give up?",
-        "textFr": "Quelle cigarette seriez-vous le plus réticent à abandonner ?"
+        "textFr": "Quelle cigarette détesteriez-vous le plus abandonner ?"
       },
       {
         "text": "How many cigarettes do you smoke a day?",
@@ -17050,7 +17050,7 @@
       },
       {
         "text": "Do you feel the need to spend increasing amount of time engaged gaming in order to achieve satisfaction or pleasure?",
-        "textFr": "Ressentez-vous le besoin de passer de plus en plus de temps à jouer pour obtenir la même satisfaction ou du plaisir ?"
+        "textFr": "Ressentez-vous le besoin de passer de plus en plus de temps à jouer pour ressentir de la satisfaction ou du plaisir ?"
       },
       {
         "text": "Do you systematically fail when trying to control or cease your gaming activity?",
@@ -17058,7 +17058,7 @@
       },
       {
         "text": "Have you lost interests in previous hobbies and other entertainment activities as a result of your engagement with the game?",
-        "textFr": "Avez-vous perdu intérêt pour vos loisirs et autres activités de divertissement à cause du jeu ?"
+        "textFr": "Avez-vous perdu intérêt pour vos loisirs antérieurs et autres activités de divertissement à cause du jeu ?"
       },
       {
         "text": "Have you continued your gaming activity despite knowing it was causing problems between you and other people?",
@@ -17070,7 +17070,7 @@
       },
       {
         "text": "Do you play in order to temporarily escape or relieve a negative mood (e.g., helplessness, guilt, anxiety)?",
-        "textFr": "Jouez-vous pour échapper temporairement à une humeur négative (impuissance, culpabilité, anxiété) ?"
+        "textFr": "Jouez-vous pour échapper temporairement à une humeur négative ou pour la soulager (par ex. impuissance, culpabilité, anxiété) ?"
       },
       {
         "text": "Have you jeopardized or lost an important relationship, job or an educational or career opportunity because of your gaming activity?",
@@ -17233,23 +17233,23 @@
       },
       {
         "text": "During the past week, how much have you worried or felt anxious about when your next panic attack would occur or about fears related to the attacks (for example, that they could mean you have physical or mental health problems or could cause you social embarrassment)?",
-        "textFr": "Au cours de la semaine, à quel point vous êtes-vous inquiété ou senti anxieux à l'idée de la prochaine crise ou à propos de ce qu'elle pourrait signifier (par exemple un problème de santé physique ou mentale, ou une gêne sociale) ?"
+        "textFr": "Au cours de la semaine, à quel point vous êtes-vous inquiété ou senti anxieux à l'idée du moment où surviendrait votre prochaine crise de panique, ou à propos des peurs liées aux crises (par exemple, qu'elles pourraient signifier que vous avez un problème de santé physique ou mentale, ou causer une gêne sociale) ?"
       },
       {
         "text": "During the past week were there any places or situations (e.g., public transportation, movie theaters, crowds, bridges, tunnels, shopping malls, being alone) you avoided, or felt afraid of, because of fear of having a panic attack? Are there any other situations that you would have avoided or been afraid of if they had come up during the week, for the same reason? If yes to either question, please rate your level of fear and avoidance this past week.",
-        "textFr": "Au cours de la semaine, y a-t-il eu des lieux ou des situations (transports publics, cinémas, foules, ponts, tunnels, centres commerciaux, être seul) que vous avez évités ou dont vous avez eu peur parce que vous craigniez une crise ? Avez-vous évité ou craint d'autres situations qui ne se sont pas présentées, pour la même raison ? Si oui, évaluez votre niveau de peur et d'évitement."
+        "textFr": "Au cours de la semaine, y a-t-il eu des lieux ou des situations (transports publics, cinémas, foules, ponts, tunnels, centres commerciaux, être seul) que vous avez évités ou dont vous avez eu peur parce que vous craigniez une crise de panique ? Y a-t-il eu d'autres situations que vous auriez évitées ou dont vous auriez eu peur si elles s'étaient présentées au cours de la semaine, pour la même raison ? Si vous avez répondu oui à l'une ou l'autre de ces questions, évaluez votre niveau de peur et d'évitement au cours de la semaine passée."
       },
       {
         "text": "During the past week, were there any activities (e.g., physical exertion, sexual relations, taking a hot shower or bath, drinking coffee, watching an exciting or scary movie) that you avoided, or felt afraid of, because they caused physical sensations like those you feel during panic attacks or that you were afraid might trigger a panic attack? If yes, please rate your level of fear and avoidance of those activities this past week.",
-        "textFr": "Au cours de la semaine, y a-t-il eu des activités (effort physique, relations sexuelles, douche ou bain chaud, café, film palpitant ou effrayant) que vous avez évitées ou dont vous avez eu peur parce qu'elles provoquaient des sensations physiques semblables à celles d'une crise, ou pouvaient la déclencher ? Si oui, évaluez votre niveau de peur et d'évitement."
+        "textFr": "Au cours de la semaine, y a-t-il eu des activités (effort physique, relations sexuelles, douche ou bain chaud, boire du café, film palpitant ou effrayant) que vous avez évitées ou dont vous avez eu peur parce qu'elles provoquaient des sensations physiques semblables à celles que l'on ressent pendant une crise de panique, ou parce que vous craigniez qu'elles ne déclenchent une crise ? Si oui, évaluez votre niveau de peur et d'évitement de ces activités au cours de la semaine passée."
       },
       {
         "text": "During the past week, how much did the above symptoms altogether (panic and limited symptom attacks, worry about attacks, and fear of situations and activities because of attacks) interfere with your ability to work or carry out your responsibilities at home?",
-        "textFr": "Au cours de la semaine, à quel point ces symptômes dans leur ensemble (crises, inquiétude et peur des situations ou activités) ont-ils gêné votre capacité à travailler ou à assumer vos responsabilités à la maison ?"
+        "textFr": "Au cours de la semaine, à quel point ces symptômes dans leur ensemble (crises de panique et crises avec symptômes limités, inquiétude à propos des crises et peur des situations et des activités à cause des crises) ont-ils gêné votre capacité à travailler ou à assumer vos responsabilités à la maison ?"
       },
       {
         "text": "During the past week, how much did panic and limited symptom attacks, worry about attacks and fear of situations and activities because of attacks interfere with your social life?",
-        "textFr": "Au cours de la semaine, à quel point les crises, l'inquiétude et la peur des situations ou activités ont-elles gêné votre vie sociale ?"
+        "textFr": "Au cours de la semaine, à quel point les crises de panique et les crises avec symptômes limités, l'inquiétude à propos des crises et la peur des situations et des activités à cause des crises ont-ils gêné votre vie sociale ?"
       }
     ],
     "options": [
@@ -17309,7 +17309,7 @@
         "1 Léger : aucune crise complète et pas plus d'une crise limitée par jour",
         "2 Modéré : 1 ou 2 crises complètes et/ou plusieurs crises limitées par jour",
         "3 Sévère : plus de 2 crises complètes, mais pas plus d'une par jour en moyenne",
-        "4 Extrême : crises complètes plus d'une fois par jour, la plupart des jours"
+        "4 Extrême : crises complètes plus d'une fois par jour, plus d'un jour sur deux"
       ],
       [
         "0 Pas du tout pénible, ou aucune crise au cours de la semaine",
@@ -17334,7 +17334,7 @@
       ],
       [
         "0 Aucune peur ni évitement d'activités à cause des sensations physiques",
-        "1 Léger : peur et/ou évitement occasionnels, mais je pouvais généralement affronter l'activité avec peu de détresse. Peu de changement de mode de vie.",
+        "1 Léger : peur et/ou évitement occasionnels, mais je pouvais généralement affronter ou supporter l'activité avec peu de détresse. Peu de changement de mode de vie.",
         "2 Modéré : évitement net mais encore gérable. Changement précis mais limité du mode de vie, fonctionnement global intact.",
         "3 Sévère : évitement important. Modification substantielle du mode de vie ou interférence dans le fonctionnement.",
         "4 Extrême : évitement envahissant et invalidant. Modification majeure du mode de vie ; activités importantes non accomplies."
@@ -17344,7 +17344,7 @@
         "1 Légère interférence, mais je pouvais faire presque tout",
         "2 Interférence significative, mais je parvenais à faire ce qui était nécessaire",
         "3 Altération substantielle : de nombreuses choses importantes que je ne pouvais pas faire",
-        "4 Altération extrême et invalidante : pratiquement incapable d'assumer mes responsabilités"
+        "4 Altération extrême et invalidante : pratiquement incapable d'assumer la moindre responsabilité professionnelle ou domestique"
       ],
       [
         "0 Aucune interférence",
@@ -17523,7 +17523,7 @@
       },
       {
         "text": "It has been difficult for me to find sex partners who desire having sex as much as I want to.",
-        "textFr": "J'ai eu du mal à trouver des partenaires sexuels qui désirent avoir des rapports aussi souvent que moi."
+        "textFr": "J'ai eu du mal à trouver des partenaires sexuels qui désirent avoir des rapports autant que je le souhaite."
       }
     ],
     "options": [
@@ -17536,7 +17536,7 @@
       "1 Pas du tout comme moi",
       "2 Un peu comme moi",
       "3 Surtout comme moi",
-      "4 Très fort comme moi"
+      "4 Tout à fait comme moi"
     ],
     "values": [
       [
@@ -17630,7 +17630,7 @@
       "en": "The SCS measures sexual compulsivity: intrusive sexual thoughts and behaviours, difficulty controlling them, and impact on daily life. Its authors explicitly placed it in the public domain."
     },
     "what": {
-      "fr": "Indiquez dans quelle mesure chaque phrase vous décrit. Additionnez les 10 réponses (10 à 40). Le seuil publié est ≥24 (80e centile dans l'échantillon d'origine). Une recherche peut être réalisée en divisant par 10.",
+      "fr": "Indiquez dans quelle mesure chaque phrase vous décrit. Additionnez les 10 réponses (10 à 40). Le seuil publié est ≥24 (80e centile dans l'échantillon d'origine). La moyenne peut être calculée en divisant par 10.",
       "en": "Rate how well each statement describes you. Sum the 10 answers (10–40). The published cut-off is ≥24 (80th percentile in the original sample). A mean can be computed by dividing by 10."
     },
     "limit": {
@@ -18098,7 +18098,7 @@
       "en": "The SHAI measures health anxiety: worries, awareness of bodily sensations, fear of serious illness and imagined consequences. The first 14 items cover the past six months; the last 4 ask about the consequences of a serious illness."
     },
     "what": {
-      "fr": "Pour chaque groupe de 4 phrases, choisissez celle qui décrit le mieux vos sentiments des 6 derniers mois (pour les 4 dernières, imaginez une maladie grave qui vous concernerait). Chaque phrase vaut 0 à 3 points. Total 0–54 ; sous-échelle « inquiétude » 0–42 (items 1–14) et « conséquences négatives » 0–12 (items 15–18).",
+      "fr": "Pour chaque groupe de 4 phrases, choisissez celle qui décrit le mieux vos sentiments des 6 derniers mois (pour les 4 dernières, imaginez une maladie grave qui vous concernerait). Chaque phrase vaut 0 à 3 points. Total 0–54 ; sous-échelle « anxiété de santé » 0–42 (items 1–14) et « conséquences négatives » 0–12 (items 15–18).",
       "en": "For each group of 4 statements, choose the one that best describes your feelings over the past six months (for the last 4, imagine a serious illness affecting you). Each statement scores 0–3. Total 0–54; 'health anxiety' subscale 0–42 (items 1–14) and 'negative consequences' 0–12 (items 15–18)."
     },
     "limit": {
@@ -18144,7 +18144,7 @@
       },
       {
         "text": "I see myself as someone who is generally trusting",
-        "textFr": "Je me vois comme quelqu'un qui est généralement confiant"
+        "textFr": "Je me vois comme quelqu'un qui fait généralement confiance aux autres"
       },
       {
         "text": "I see myself as someone who tends to be lazy",
@@ -18389,7 +18389,7 @@
       },
       {
         "text": "How often in the past 6 months have you devoted a great deal of your time to getting, using, or recovering from cannabis?",
-        "textFr": "Au cours des 6 derniers mois, à quelle fréquence avez-vous consacré beaucoup de temps à obtenir, consommer ou récupérer du cannabis ?"
+        "textFr": "Au cours des 6 derniers mois, à quelle fréquence avez-vous consacré beaucoup de temps à vous procurer, consommer ou récupérer après avoir consommé du cannabis ?"
       },
       {
         "text": "How often in the past 6 months have you had a problem with your memory or concentration after using cannabis?",
@@ -18639,11 +18639,11 @@
     "items": [
       {
         "text": "I am good at predicting how someone will feel.",
-        "textFr": "Je suis doué pour deviner ce qu'une autre personne va ressentir."
+        "textFr": "Je suis doué pour prédire ce qu'une autre personne va ressentir."
       },
       {
         "text": "Other people tell me I am good at understanding how they are feeling and what they are thinking.",
-        "textFr": "Les autres me disent souvent que je comprends bien ce qu'ils ressentent et ce qu'ils pensent."
+        "textFr": "Les autres me disent que je comprends bien ce qu'ils ressentent et ce qu'ils pensent."
       },
       {
         "text": "It is hard for me to see why some things upset people so much.",
@@ -18826,7 +18826,7 @@
       },
       {
         "text": "My life has a clear sense of purpose.",
-        "textFr": "Ma vie a un sens clair."
+        "textFr": "Ma vie a un but clair."
       },
       {
         "text": "I have a good sense of what makes my life meaningful.",
@@ -19114,7 +19114,7 @@
     "items": [
       {
         "text": "I miss work that I planned, due to smartphone use.",
-        "textFr": "Je manque le travail que j'avais prévu à cause de mon smartphone."
+        "textFr": "Je rate le travail que j'avais prévu à cause de mon smartphone."
       },
       {
         "text": "I have a hard time concentrating in class, while doing assignments, or while working, due to smartphone use.",
@@ -19122,7 +19122,7 @@
       },
       {
         "text": "I feel pain in my wrists or at the back of my neck while using a smartphone.",
-        "textFr": "J'ai mal aux poignets ou dans le haut du dos quand j'utilise mon smartphone."
+        "textFr": "J'ai mal aux poignets ou à la nuque quand j'utilise mon smartphone."
       },
       {
         "text": "I wouldn't be able to stand not having a smartphone.",
@@ -19146,7 +19146,7 @@
       },
       {
         "text": "I use my smartphone longer than I intend.",
-        "textFr": "J'utilise mon smartphone plus longtemps que je ne le voulais."
+        "textFr": "J'utilise mon smartphone plus longtemps que je ne l'avais prévu."
       },
       {
         "text": "People around me tell me that I use my smartphone too much.",
@@ -19603,7 +19603,7 @@
       },
       {
         "text": "People sometimes tell me that I have gone too far with teasing.",
-        "textFr": "Les gens me disent parfois que j'ai trop plaisanté."
+        "textFr": "Les gens me disent parfois que je suis allé trop loin dans mes taquineries."
       },
       {
         "text": "Other people, often say that I am insensitive, though I don't always see why.",
@@ -20092,7 +20092,7 @@
       },
       {
         "text": "I can deal effectively with people.",
-        "textFr": "Je sais interagir efficacement avec les gens."
+        "textFr": "Je sais gérer efficacement mes relations avec les gens."
       },
       {
         "text": "I tend to change my mind frequently.",
@@ -20156,7 +20156,7 @@
       },
       {
         "text": "I tend to get involved in things I later wish I could get out of.",
-        "textFr": "J'ai tendance à m'engager dans des choses dont je souhaite ensuite me désengager."
+        "textFr": "J'ai tendance à m'engager dans des choses dont je souhaite ensuite pouvoir me sortir."
       },
       {
         "text": "I often pause and think about my feelings.",
@@ -20566,7 +20566,7 @@
       },
       {
         "text": "I always know my friends' emotions from their behaviour.",
-        "textFr": "Je devine toujours les émotions de mes amis d'après leur comportement."
+        "textFr": "Je sais toujours reconnaître les émotions de mes amis d'après leur comportement."
       },
       {
         "text": "I am a good observer of others' emotions.",
@@ -20909,7 +20909,7 @@
       },
       {
         "text": "My friends say that I'm somewhat argumentative.",
-        "textFr": "Mes amis disent que je suis plutôt porté sur la discussion."
+        "textFr": "Mes amis disent que je suis plutôt enclin à la dispute."
       },
       {
         "text": "Sometimes I fly off the handle for no good reason.",
@@ -20917,7 +20917,7 @@
       },
       {
         "text": "I get into fights a little more than the average person.",
-        "textFr": "Je me dispute un peu plus que la moyenne des gens."
+        "textFr": "Je me bats un peu plus que la moyenne des gens."
       }
     ],
     "options": [
@@ -21215,7 +21215,7 @@
       },
       {
         "text": "Have you imagined cutting off fleshy areas of your body?",
-        "textFr": "Avez-vous imaginé retrancher des parties grasses de votre corps ?"
+        "textFr": "Avez-vous imaginé retrancher des parties charnues de votre corps ?"
       },
       {
         "text": "Have you felt excessively large and rounded?",
@@ -21227,11 +21227,11 @@
       },
       {
         "text": "Has seeing your reflection (e.g. in a mirror or shop window) made you feel bad about your shape?",
-        "textFr": "Voir votre reflet (dans un miroir ou une vitrine) vous a-t-il fait vous sentir mal à l'aise avec votre silhouette ?"
+        "textFr": "Voir votre reflet (par exemple dans un miroir ou une vitrine) vous a-t-il fait vous sentir mal par rapport à votre silhouette ?"
       },
       {
         "text": "Have you been particularly self-conscious about your shape when in the company of other people?",
-        "textFr": "Avez-vous été particulièrement conscient de votre silhouette en compagnie d'autres personnes ?"
+        "textFr": "Avez-vous été particulièrement gêné par votre silhouette en compagnie d'autres personnes ?"
       }
     ],
     "options": [
@@ -21653,7 +21653,7 @@
       },
       {
         "text": "My desire to be very close sometimes scares people away.",
-        "textFr": "Mon désir d'être très proche effraie parfois les gens."
+        "textFr": "Mon désir d'être très proche fait parfois fuir les gens."
       },
       {
         "text": "I'm afraid that once a romantic partner gets to know me, he or she won't like who I really am.",
@@ -21757,7 +21757,7 @@
       "1 Pas du tout d'accord",
       "2",
       "3",
-      "4 Ni l'un ni l'autre",
+      "4 Ni d'accord ni pas d'accord",
       "5",
       "6",
       "7 Tout à fait d'accord"
@@ -22497,7 +22497,7 @@
       },
       {
         "text": "I am grateful to a wide variety of people.",
-        "textFr": "Je suis reconnaissant envers un grand nombre de personnes."
+        "textFr": "Je suis reconnaissant envers une grande diversité de personnes."
       },
       {
         "text": "As I get older I find myself more able to appreciate the people, events, and situations that have been part of my life history.",
@@ -22669,7 +22669,7 @@
       },
       {
         "text": "I continue to punish a person who has done something that I think is wrong.",
-        "textFr": "Je continue de punir une personne qui a fait quelque chose que je considère comme wrong."
+        "textFr": "Je continue de punir une personne qui a fait quelque chose que je considère comme répréhensible."
       },
       {
         "text": "With time I am understanding of others for the mistakes they've made.",
@@ -22681,7 +22681,7 @@
       },
       {
         "text": "Although others have hurt me in the past, I have eventually been able to see them as good people.",
-        "textFr": "Même si d'autres m'ont blessé par le passé, j'ai finalement réussi à les voir comme des personnes bienveillantes."
+        "textFr": "Même si d'autres m'ont blessé par le passé, j'ai finalement réussi à les voir comme des gens bien."
       },
       {
         "text": "If others mistreat me, I continue to think badly of them.",
@@ -22977,7 +22977,7 @@
       },
       {
         "text": "I am easily downed in an argument.",
-        "textFr": "Je suis facilement découragé dans une discussion."
+        "textFr": "Je me fais facilement démonter dans une discussion."
       },
       {
         "text": "I can think of many ways to get the things in life that are important to me.",
@@ -23237,7 +23237,7 @@
       },
       {
         "text": "When ordering from a menu, I usually find it difficult to decide what to get.",
-        "textFr": "Quand je commande au restaurant, j'ai généralement du mal à choisir."
+        "textFr": "Quand je commande à partir d'un menu, j'ai généralement du mal à choisir quoi prendre."
       },
       {
         "text": "I usually make decisions quickly.",
@@ -23245,7 +23245,7 @@
       },
       {
         "text": "Once I make a decision, I stop worrying about it.",
-        "textFr": "Une fois une décision prise, j'arrête d'y penser."
+        "textFr": "Une fois une décision prise, j'arrête de m'en inquiéter."
       },
       {
         "text": "I become anxious when making a decision.",
@@ -23566,7 +23566,7 @@
       },
       {
         "text": "Enjoyed talking things over with me",
-        "textFr": "Aimait discuter avec moi"
+        "textFr": "Aimait parler de choses avec moi"
       },
       {
         "text": "Frequently smiled at me",
@@ -23602,7 +23602,7 @@
       },
       {
         "text": "Felt I could not look after myself unless she/he was around",
-        "textFr": "M'a fait sentir que je ne pouvais pas me débrouiller sans lui/elle"
+        "textFr": "Avait le sentiment que je ne pouvais pas me débrouiller sans lui/elle"
       },
       {
         "text": "Gave me as much freedom as I wanted",
@@ -23622,7 +23622,7 @@
       },
       {
         "text": "Let me dress in any way I pleased",
-        "textFr": "Me laissais m'habiller comme je voulais"
+        "textFr": "Me laissait m'habiller comme je voulais"
       }
     ],
     "options": [
@@ -23816,7 +23816,7 @@
       "en": "Answer thinking of your mother (or the person who filled that role). Each answer scores 0–3; negative items are reversed. Two scores: Care (12 items, 0–36) and Overprotection (13 items, 0–39). Benchmarks: mother Care 27 / Protection 13.5; father Care 24 / Protection 12.5. Four profiles: high care/low protection (optimal), high care/high protection (affectionate constraint), low care/high protection (affectionless control), low care/low protection (neglectful)."
     },
     "limit": {
-      "fr": "Ce sont des souvenirs, pas une mesure objective : la mémoire peut être influencée par votre état actuel. Remplissez-le idéalement pour chaque parent, separately. Aucun seuil clinique : ce test est fait pour être apporté avec une courte chronologie d'enfance chez un professionnel.",
+      "fr": "Ce sont des souvenirs, pas une mesure objective : la mémoire peut être influencée par votre état actuel. Remplissez-le idéalement pour chaque parent, séparément. Aucun seuil clinique : ce test est fait pour être apporté avec une courte chronologie d'enfance chez un professionnel.",
       "en": "These are memories, not an objective measure: recall can be influenced by your current state. Ideally complete it for each parent separately. No clinical cut-off: this test is meant to be brought to a professional along with a short childhood timeline."
     },
     "links": [
@@ -23885,7 +23885,7 @@
       },
       {
         "text": "When I'm in pain, I keep thinking about how much it hurts.",
-        "textFr": "Quand j'ai mal, je pense sans cesse à la gravité de la douleur."
+        "textFr": "Quand j'ai mal, je pense sans cesse à quel point cela me fait mal."
       },
       {
         "text": "When I'm in pain, I keep thinking about how badly I want the pain to stop.",
@@ -24076,7 +24076,7 @@
       },
       {
         "text": "I waste a lot of time on trivial matters before getting to the final decisions.",
-        "textFr": "Je perds beaucoup de temps avec des détails avant de prendre une décision."
+        "textFr": "Je perds beaucoup de temps sur des futilités avant d'en arriver à la décision finale."
       },
       {
         "text": "In preparation for some deadlines, I often waste time by doing other things.",
@@ -24100,7 +24100,7 @@
       },
       {
         "text": "I find myself running out of time.",
-        "textFr": "Je me rends compte que le temps me manque."
+        "textFr": "Je me retrouve à court de temps."
       },
       {
         "text": "I don't get things done on time.",
@@ -24282,7 +24282,7 @@
       },
       {
         "text": "When I'm feeling down I tend to obsess and fixate on everything that's wrong.",
-        "textFr": "Quand je me sens triste, j'ai tendance à obséder sur tout ce qui ne va pas."
+        "textFr": "Quand je me sens triste, j'ai tendance à m'obséder et à me focaliser sur tout ce qui ne va pas."
       },
       {
         "text": "When things are going badly for me, I see the difficulties as part of life that everyone goes through.",
@@ -24290,7 +24290,7 @@
       },
       {
         "text": "When I think about my inadequacies, it tends to make me feel more separate and cut off from the rest of the world.",
-        "textFr": "Quand je pense à mes insuffisances, cela me donne le sentiment d'être séparé du reste du monde."
+        "textFr": "Quand je pense à mes insuffisances, cela tend à me faire me sentir plus isolé et coupé du reste du monde."
       },
       {
         "text": "I try to be loving towards myself when I'm feeling emotional pain.",
@@ -24334,7 +24334,7 @@
       },
       {
         "text": "I try to see my failings as part of the human condition.",
-        "textFr": "J'essaie de voir mes échecs comme faisant partie de la condition humaine."
+        "textFr": "J'essaie de voir mes défauts comme faisant partie de la condition humaine."
       },
       {
         "text": "When I see aspects of myself that I don't like, I get down on myself.",
@@ -24358,7 +24358,7 @@
       },
       {
         "text": "I can be a bit cold-hearted towards myself when I'm experiencing suffering.",
-        "textFr": "Je peux être un peu dur envers moi-même quand je souffre."
+        "textFr": "Je peux être un peu insensible envers moi-même quand je souffre."
       },
       {
         "text": "When I'm feeling down I try to approach my feelings with curiosity and openness.",
@@ -24678,7 +24678,7 @@
       },
       {
         "text": "How distressed or uncomfortable would you feel if you could not acquire something you wanted?",
-        "textFr": "À quel point vous sentiriez-vous mal à l'aise si vous ne pouviez pas acquérir quelque chose que vous voulez ?"
+        "textFr": "À quel point vous sentiriez-vous en détresse ou mal à l'aise si vous ne pouviez pas acquérir quelque chose que vous voudriez ?"
       },
       {
         "text": "How much does clutter in your home interfere with your social, work or everyday functioning? Think about things that you don't do because of clutter.",
@@ -24694,11 +24694,11 @@
       },
       {
         "text": "How strong is your urge to save something you know you may never use?",
-        "textFr": "Quelle est la force de votre envie de conserver quelque chose que vous savez ne jamais utiliser ?"
+        "textFr": "Quelle est la force de votre envie de conserver quelque chose que vous savez que vous n'utiliserez peut-être jamais ?"
       },
       {
         "text": "How upset or distressed do you feel about your acquiring habits?",
-        "textFr": "À quel point vos habitudes d'achat vous bouleversent-elles ?"
+        "textFr": "À quel point vos habitudes d'acquisition vous contrarient-elles ou vous mettent-elles en détresse ?"
       },
       {
         "text": "To what extent do you feel unable to control the clutter in your home?",
@@ -24706,7 +24706,7 @@
       },
       {
         "text": "To what extent has your saving or compulsive buying resulted in financial difficulties for you?",
-        "textFr": "Dans quelle mesure votre tendance à conserver ou à acheter a-t-elle entraîné des difficultés financières ?"
+        "textFr": "Dans quelle mesure votre tendance à conserver ou vos achats compulsifs ont-ils entraîné des difficultés financières ?"
       },
       {
         "text": "How often do you avoid trying to discard possessions because it is too stressful or time consuming?",
@@ -24714,11 +24714,11 @@
       },
       {
         "text": "How often do you feel compelled to acquire something you see, e.g. when shopping or offered free things?",
-        "textFr": "À quelle fréquence vous sentez-vous obligé d'acquérir quelque chose que vous voyez, par exemple en magasin ou quand on vous offre quelque chose ?"
+        "textFr": "À quelle fréquence vous sentez-vous obligé d'acquérir quelque chose que vous voyez, par exemple en faisant des achats ou quand on vous offre quelque chose de gratuit ?"
       },
       {
         "text": "How often do you decide to keep things you do not need and have little space for?",
-        "textFr": "À quelle fréquence décidez-vous de garder des choses dont vous n'avez pas besoin et qui prennent de la place ?"
+        "textFr": "À quelle fréquence décidez-vous de garder des choses dont vous n'avez pas besoin et pour lesquelles vous avez peu de place ?"
       },
       {
         "text": "How frequently does clutter in your home prevent you from inviting people to visit?",
@@ -24940,77 +24940,77 @@
         "0 Pas du tout",
         "1 Léger",
         "2 Modéré",
-        "3 Considérable",
+        "3 Considérable/Sévère",
         "4 Extrême"
       ],
       [
         "0 Pas du tout",
         "1 Léger",
         "2 Modéré",
-        "3 Considérable",
+        "3 Considérable/Sévère",
         "4 Extrême"
       ],
       [
         "0 Pas du tout",
         "1 Léger",
         "2 Modéré",
-        "3 Considérable",
+        "3 Considérable/Sévère",
         "4 Extrême"
       ],
       [
         "0 Pas du tout",
         "1 Léger",
         "2 Modéré",
-        "3 Considérable",
+        "3 Considérable/Sévère",
         "4 Extrême"
       ],
       [
         "0 Pas du tout",
         "1 Léger",
         "2 Modéré",
-        "3 Considérable",
+        "3 Considérable/Sévère",
         "4 Extrême"
       ],
       [
         "0 Pas du tout",
         "1 Léger",
         "2 Modéré",
-        "3 Considérable",
+        "3 Considérable/Sévère",
         "4 Extrême"
       ],
       [
         "0 Pas du tout",
         "1 Léger",
         "2 Modéré",
-        "3 Considérable",
+        "3 Considérable/Sévère",
         "4 Extrême"
       ],
       [
         "0 Pas du tout",
         "1 Léger",
         "2 Modéré",
-        "3 Considérable",
+        "3 Considérable/Sévère",
         "4 Extrême"
       ],
       [
         "0 Pas du tout",
         "1 Léger",
         "2 Modéré",
-        "3 Considérable",
+        "3 Considérable/Sévère",
         "4 Extrême"
       ],
       [
         "0 Pas du tout",
         "1 Léger",
         "2 Modéré",
-        "3 Considérable",
+        "3 Considérable/Sévère",
         "4 Extrême"
       ],
       [
         "0 Pas du tout",
         "1 Léger",
         "2 Modéré",
-        "3 Considérable",
+        "3 Considérable/Sévère",
         "4 Extrême"
       ],
       [
@@ -25298,7 +25298,7 @@
       },
       {
         "text": "Thinking about my grade in a course interferes with my work on tests.",
-        "textFr": "Penser à ma note gêne mon travail pendant les examens."
+        "textFr": "Le fait de penser à ma note dans un cours gêne mon travail pendant les examens."
       },
       {
         "text": "I freeze up on important exams.",
@@ -25322,7 +25322,7 @@
       },
       {
         "text": "Even when I'm well prepared for a test, I feel very nervous about it.",
-        "textFr": "Même bien préparé, je suis très nerveux à l'idée d'un examen."
+        "textFr": "Même lorsque je suis bien préparé pour un examen, je suis très nerveux à son sujet."
       },
       {
         "text": "I start feeling very uneasy just before getting a test paper back.",
@@ -25571,7 +25571,7 @@
       },
       {
         "text": "Do you feel stressed between caring and meeting other responsibilities?",
-        "textFr": "Vous sentez-vous tiraillé entre les soins à apporter et vos autres responsabilités ?"
+        "textFr": "Vous sentez-vous stressé entre le fait de vous occuper de votre proche et vos autres responsabilités ?"
       },
       {
         "text": "Do you feel angry when you are around your relative?",
@@ -25740,7 +25740,7 @@
     ],
     "cat": "social",
     "desc": {
-      "fr": "Le Zarit Burden Interview dans sa version à 12 items est l'outil de référence pour mesurer le fardeau ressenti par un proche aidant. Validé dans la maladie d'Alzheimer, le cancer, les traumatisme crâniens et les soins palliatifs.",
+      "fr": "Le Zarit Burden Interview dans sa version à 12 items est l'outil de référence pour mesurer le fardeau ressenti par un proche aidant. Validé dans les démences (dont la maladie d'Alzheimer), le cancer, les traumatismes crâniens et les soins palliatifs.",
       "en": "The 12-item Zarit Burden Interview is the reference tool for measuring a caregiver's perceived burden. Validated in dementia, cancer, brain injury and palliative care."
     },
     "what": {

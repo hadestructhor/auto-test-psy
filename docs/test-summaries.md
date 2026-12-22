@@ -1028,7 +1028,7 @@ Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le b
 
 **EN —** The PBI retrospectively assesses two dimensions of parenting during the first sixteen years: care (warmth, understanding) and overprotection (control, intrusion), yielding separate scores and four possible profiles. Because these are memories, recall can be influenced by your current state. With no clinical cut-off, the result is a starting point to discuss with a professional.
 
-**Limite (FR) —** Ce sont des souvenirs, pas une mesure objective : la mémoire peut être influencée par votre état actuel. Remplissez-le idéalement pour chaque parent, separately. Aucun seuil clinique : ce test est fait pour être apporté avec une courte chronologie d'enfance chez un professionnel.
+**Limite (FR) —** Ce sont des souvenirs, pas une mesure objective : la mémoire peut être influencée par votre état actuel. Remplissez-le idéalement pour chaque parent, séparément. Aucun seuil clinique : ce test est fait pour être apporté avec une courte chronologie d'enfance chez un professionnel.
 
 **Limit (EN) —** These are memories, not an objective measure: recall can be influenced by your current state. Ideally complete it for each parent separately. No clinical cut-off: this test is meant to be brought to a professional along with a short childhood timeline.
 
