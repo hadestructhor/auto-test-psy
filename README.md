@@ -324,21 +324,24 @@ https://<user>.github.io/auto-test-psy/#/r/all/<code>?name=Sophie%20Martinez
 
 ## Déploiement GitHub Pages
 
-`base: './'` est déjà configuré dans `vite.config.ts`, donc le build fonctionne
-sous un sous-chemin (`https://user.github.io/auto-test-psy/`). L'application
+`base: './'` est configuré dans `vite.config.ts`, donc le build fonctionne sous
+un sous-chemin (`https://hadestructhor.github.io/auto-test-psy/`). L'application
 n'utilise pas de routeur : aucun réglage 404 n'est nécessaire.
 
+Le workflow `.github/workflows/deploy.yml` construit et publie automatiquement
+le site sur GitHub Pages à chaque push sur `main` (ou manuellement via
+**Actions → Deploy to GitHub Pages → Run workflow**). La source Pages doit être
+réglée sur **GitHub Actions**.
+
 ```bash
-bun run build
+bun run check   # validation du catalogue + tests codec/sauvegarde
+bun run build   # vérifie les types puis construit dist/
 ```
 
-`dist/` est ignoré par git. Pour publier :
-
-- **GitHub Actions (recommandé)** : ajouter un workflow qui lance
-  `bun install && bun run build` et déploie `dist/` avec `actions/deploy-pages`,
-  puis choisir « GitHub Actions » comme source dans Settings → Pages.
-- **Publication directe** : `bunx gh-pages -d dist` (pousse le dossier construit
-  sur la branche `gh-pages`), puis choisir cette branche dans Settings → Pages.
+`dist/` et `node_modules/` sont ignorés par git. Pour un déploiement manuel
+depuis un build local, il reste possible d'utiliser `bunx gh-pages -d dist` et
+de publier la branche `gh-pages`, mais le workflow Actions est la méthode
+recommandée.
 
 > **Droits et diffusion publique** : 11 tests `restricted` sans autorisation
 > (`nss`, `cfq11`, `cpq`, `pdsssr`, `shai`, `crt`, `wleis`, `bpaq`, `pcs`, `sir`,
