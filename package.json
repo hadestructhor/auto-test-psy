@@ -2,6 +2,12 @@
   "name": "auto-test-psy",
   "private": true,
   "version": "0.0.0",
+  "description": "Bilingual offline psychological self-tests with local profiles, history, compact share links and client-side PDF export.",
+  "homepage": "https://hadestructhor.github.io/auto-test-psy/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hadestructhor/auto-test-psy.git"
+  },
   "type": "module",
   "scripts": {
     "dev": "vite",

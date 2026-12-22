@@ -163,5 +163,5 @@ const cleared = restricted.filter((t) => t.publicAllowed)
 const interactive = tests.filter((t) => (t.restricted ? t.publicAllowed : t.items.length > 0))
 const infoSheets = tests.filter((t) => t.items.length === 0 && !t.restricted)
 console.log(
-  `✓ catalogue OK: ${tests.length} tests (${restricted.length} restricted: ${cleared.length} authorized public, ${restricted.length - cleared.length} reference sheets; ${interactive.length} public interactive; ${infoSheets.length} info sheets), ${categoriesById.size} categories, ${Object.keys(summaries).length} summaries`,
+  `✓ catalog OK: ${tests.length} tests (${restricted.length} restricted: ${cleared.length} cleared public, ${restricted.length - cleared.length} reference sheets; ${interactive.length} public interactive; ${infoSheets.length} info sheets), ${categoriesById.size} categories, ${Object.keys(summaries).length} summaries`,
 )

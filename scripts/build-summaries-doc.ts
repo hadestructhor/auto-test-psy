@@ -1,6 +1,6 @@
 /**
- * Generates docs/test-summaries.md from the catalogue and the bilingual
- * summaries, further-reading links and NSS guide in src/data.
+ * Generates docs/test-summaries.md from the catalogue, English summaries,
+ * further-reading links and the NSS guide in src/data.
  *
  *   bun run docs
  */
@@ -11,123 +11,108 @@ const lines: string[] = []
 const push = (...s: string[]) => lines.push(...s)
 
 push(
-  '# Résumés des 90 auto-tests / Summaries of the 90 self-tests',
+  '# Summaries of the 90 self-tests',
   '',
-  '> Document généré depuis `src/data/summaries.json` et `src/data/nss-guide.json` par `bun run docs`.',
-  '> Les résumés sont éducatifs et ne constituent pas un diagnostic. / Educational summaries, not a diagnosis.',
+  '> Generated from `src/data/summaries.json` and `src/data/nss-guide.json` by `bun run docs`.',
+  '> Educational summaries, not a diagnosis.',
   '',
-  `**${tests.length} tests** · **${categories.length} thèmes** · résumé FR/EN et liens « pour aller plus loin » dans chaque langue.`,
+  `**${tests.length} tests** · **${categories.length} themes** · English summaries and further-reading links.`,
   '',
-  '## Le spectre narcissique de Craig Malkin (NSS) / Craig Malkin\'s narcissism spectrum',
-  '',
-  `**${txt(nssGuide.title, 'fr')}** — ${txt(nssGuide.intro, 'fr')}`,
+  '## Craig Malkin\'s narcissism spectrum',
   '',
   `**${txt(nssGuide.title, 'en')}** — ${txt(nssGuide.intro, 'en')}`,
   '',
-  '### Les trois types / The three types',
+  '### The three types',
   '',
-  '| Code | Type (FR) | Type (EN) | Items | Moyenne / Mean | Repère FR | Repère EN |',
-  '| --- | --- | --- | --- | --- | --- | --- |',
+  '| Code | Type | Items | Mean | Threshold |',
+  '| --- | --- | --- | --- | --- |',
   ...nssGuide.types.map(
-    (t) =>
-      `| **${t.code}** | ${t.name.fr} | ${t.name.en} | ${t.items} | ${t.average} | ${t.threshold.fr} | ${t.threshold.en} |`,
+    (t) => `| **${t.code}** | ${t.name.en} | ${t.items} | ${t.average} | ${t.threshold.en} |`,
   ),
   '',
   ...nssGuide.types.flatMap((t) => [
-    `#### ${t.code} — ${t.name.fr} / ${t.name.en}`,
+    `#### ${t.code} — ${t.name.en}`,
     '',
-    `- **FR :** ${t.body.fr}`,
-    `- **EN :** ${t.body.en}`,
+    t.body.en,
     '',
   ]),
-  '### Les degrés du spectre (0–10) / Spectrum degrees (0–10)',
+  '### Spectrum degrees (0–10)',
   '',
-  '| Degré / Degree | FR | EN |',
-  '| --- | --- | --- |',
-  ...nssGuide.degrees.map((d) => `| ${d.range} · ${d.label.fr} / ${d.label.en} | ${d.body.fr} | ${d.body.en} |`),
-  '',
-  `> ${nssGuide.note.fr}`,
+  '| Degree | Meaning |',
+  '| --- | --- |',
+  ...nssGuide.degrees.map((d) => `| ${d.range} · ${d.label.en} | ${d.body.en} |`),
   '',
   `> ${nssGuide.note.en}`,
   '',
   '---',
   '',
-  '## Mentions et droits / Credits and permissions',
+  '## Credits and permissions',
   '',
-  '### Tests protégés : fiches de référence publiques / Restricted tests: public reference sheets',
+  '### Restricted tests: public reference sheets',
   '',
-  'Ces tests reproduisent des items protégés ou soumis à autorisation. Dans le build public (GitHub Pages), ils restent référencés en fiches de référence (description, résumé, mentions, liens officiels) mais **aucun item n\'est reproduit**. Le questionnaire interactif complet est disponible en local avec `bun dev` (et `VITE_SHOW_RESTRICTED_TESTS=true`). / These tests reproduce copyrighted or permission-only items. In the public build (GitHub Pages) they remain listed as reference sheets (description, summary, credits, official links) with **no items reproduced**. The full interactive questionnaire is available locally with `bun dev` (and `VITE_SHOW_RESTRICTED_TESTS=true`).',
+  'These tests reproduce copyrighted or permission-only items. In the public build (GitHub Pages), they remain listed as reference sheets (description, summary, credits, official links) with **no items reproduced**. The full interactive questionnaire is available locally with `bun dev` (and `VITE_SHOW_RESTRICTED_TESTS=true`).',
   '',
   ...tests
     .filter((t) => t.restricted && !t.publicAllowed)
     .map((t) => {
       const o = officialLinks[t.id]
-      const linkText = (lang: 'fr' | 'en') =>
-        (o?.[lang] ?? []).map((l) => `[${l.label}](${l.url})`).join(' · ')
-      return `- \`${t.id}\` — ${txt(t.name, 'fr')} : ${txt(t.credit, 'fr')}\n  - **Lien de test (FR) :** ${linkText('fr')}\n  - **Test link (EN):** ${linkText('en')}${
-        o?.note ? `\n  - **Note :** ${o.note.fr} / ${o.note.en}` : ''
+      const linkText = (o?.en ?? []).map((l) => `[${l.label}](${l.url})`).join(' · ')
+      return `- \`${t.id}\` — ${txt(t.name, 'en')}: ${txt(t.credit, 'en')}\n  - **Test link:** ${linkText}${
+        o?.note ? `\n  - **Note:** ${o.note.en}` : ''
       }`
     }),
   '',
-  '### Tests publics avec mention / Public tests with a credit notice',
+  '### Public tests with a credit notice',
   '',
   ...tests
     .filter((t) => t.credit && (!t.restricted || t.publicAllowed))
-    .map((t) => `- \`${t.id}\` — ${txt(t.name, 'fr')} : ${txt(t.credit, 'fr')}`),
+    .map((t) => `- \`${t.id}\` — ${txt(t.name, 'en')}: ${txt(t.credit, 'en')}`),
   '',
   '---',
   '',
-  '## Tous les tests / All tests',
+  '## All tests',
   '',
 )
 
 for (const category of categories) {
   const inCat = tests.filter((t) => t.cat === category.id)
   if (!inCat.length) continue
-  push(`### ${category.fr} / ${category.en}`, '')
+  push(`### ${category.en}`, '')
   for (const test of inCat) {
     const s = summaries[test.id]
     push(
-      `#### ${txt(test.name, 'fr')} / ${txt(test.name, 'en')}`,
+      `#### ${txt(test.name, 'en')}`,
       '',
-      `\`${test.id}\` · ${test.items.length ? `${test.items.length} items` : 'fiche / information sheet'}${
+      `\`${test.id}\` · ${test.items.length ? `${test.items.length} items` : 'information sheet'}${
         test.restricted
           ? test.publicAllowed
-            ? ' · **autorisé publiquement / cleared for public build**'
-            : ' · **fiche de référence publique sans items / public reference sheet, no items**'
+            ? ' · **cleared for public build**'
+            : ' · **public reference sheet, no items**'
           : ''
       }`,
       '',
-      `**FR —** ${s?.summary.fr ?? ''}`,
+      `**Summary —** ${s?.summary.en ?? ''}`,
       '',
-      `**EN —** ${s?.summary.en ?? ''}`,
-      '',
-      `**Limite (FR) —** ${txt(test.limit, 'fr')}`,
-      '',
-      `**Limit (EN) —** ${txt(test.limit, 'en')}`,
+      `**Limit —** ${txt(test.limit, 'en')}`,
       '',
     )
     if (test.credit) {
-      push(`**Mentions (FR) —** ${txt(test.credit, 'fr')}`, '', `**Credits (EN) —** ${txt(test.credit, 'en')}`, '')
+      push(`**Credits —** ${txt(test.credit, 'en')}`, '')
     }
     if (test.restricted && !test.publicAllowed) {
       const o = officialLinks[test.id]
       if (o) {
         push(
-          '- **Passer le test (FR) :** ' +
-            o.fr.map((l) => `[${l.label}](${l.url})`).join(' · '),
-          '- **Take the test (EN):** ' +
+          '- **Take the test:** ' +
             o.en.map((l) => `[${l.label}](${l.url})`).join(' · '),
-          ...(o.note ? [`- **Note :** ${o.note.fr} / ${o.note.en}`] : []),
+          ...(o.note ? [`- **Note:** ${o.note.en}`] : []),
           '',
         )
       }
     }
     if (s) {
       push(
-        '- **Pour aller plus loin (FR) :** ' +
-          s.links.fr.map((l) => `[${l.label}](${l.url})`).join(' · '),
-        '- **Further reading (EN):** ' +
+        '- **Further reading:** ' +
           s.links.en.map((l) => `[${l.label}](${l.url})`).join(' · '),
         '',
       )

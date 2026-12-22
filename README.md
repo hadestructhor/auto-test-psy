@@ -1,377 +1,373 @@
 # Auto-tests psy
 
-Application web de **90 auto-évaluations psychologiques** bilingues (FR/EN),
-pensée pour **donner accès aux tests**, **suivre leur historique par profil** et
-**partager facilement les résultats avec un professionnel** : lien compact,
-export PDF côté client et sauvegarde complète (profils + résultats). Filtres,
-recherche et exports sont intégrés. Entièrement côté navigateur : aucune donnée
-n'est envoyée à un serveur.
+A bilingual (FR/EN) web app with **90 psychological self-assessments**, built
+to **give access to tests**, **track attempt history per profile** and **share
+results easily with a professional**: compact link, client-side PDF export and
+complete backup (profiles + results). Filters, search and exports are built in.
+Everything runs in the browser: no data is sent to a server.
 
-> Ces questionnaires sont des outils de **dépistage**, pas des diagnostics. Les
-> scores indiquent ce qui mérite d'être exploré avec un professionnel.
+**Live app:** https://hadestructhor.github.io/auto-test-psy/
+
+> These questionnaires are **screening** tools, not diagnoses. Scores indicate
+> what may be worth exploring with a professional.
 
 ## Stack
 
-- **[Bun](https://bun.sh)** (gestionnaire de paquets et exécuteur)
+- **[Bun](https://bun.sh)** (package manager and runner)
 - **Vite 8** + **React 19** + **TypeScript**
 - **Tailwind CSS v4**
-- **[shadcn/ui](https://ui.shadcn.com)** (style `radix-nova`, icônes Lucide)
-- **pdfmake** pour l’export PDF côté client (mobile compris)
-- **Playwright** pour le test de fumée de bout en bout
+- **[shadcn/ui](https://ui.shadcn.com)** (`radix-nova` style, Lucide icons)
+- **pdfmake** for client-side PDF export (including mobile)
+- **Playwright** for end-to-end smoke testing
 
-## Démarrage
+## Getting started
 
 ```bash
 bun install
-bun run dev        # serveur de développement
-bun run build      # vérifie les types puis construit dist/
-bun run preview    # sert le build
+bun run dev        # development server
+bun run build      # type-check then build dist/
+bun run preview    # serve the production build
 ```
 
 ## Scripts
 
-| Commande | Rôle |
+| Command | Purpose |
 | --- | --- |
-| `bun run dev` | Serveur Vite avec rechargement |
-| `bun run build` | `tsc -b` puis `vite build` → `dist/` |
-| `bun run preview` | Sert `dist/` localement |
-| `bun run check` | Valide le catalogue (ids, catégories, options/clé de score, bandes, liens, scoring, résumés/liens FR/EN, `credit`, liens officiels des fiches de référence) puis lance les tests du codec de partage et de la sauvegarde |
-| `bun run docs` | Régénère `docs/test-summaries.md` depuis les données |
-| `bun run smoke` | Test de bout en bout Playwright : questionnaire, 2 tentatives + historique, résultats groupés, partage par URL, fiche de référence NSS, sauvegarde complète (nécessite `bun run build` avant et Chrome) |
+| `bun run dev` | Vite dev server with hot reload |
+| `bun run build` | `tsc -b` then `vite build` → `dist/` |
+| `bun run preview` | Serve `dist/` locally |
+| `bun run check` | Validate the catalogue (ids, categories, options/scoring keys, bands, links, scoring, FR/EN summaries and links, `credit`, official links for reference sheets) then run the share codec and backup tests |
+| `bun run docs` | Regenerate `docs/test-summaries.md` from the data |
+| `bun run smoke` | End-to-end Playwright test: questionnaire, 2 attempts + history, grouped results, URL sharing, NSS reference sheet, complete backup (requires `bun run build` first and Chrome) |
 | `bun run lint` | oxlint |
 
-`CHROME_PATH` permet d'indiquer un autre exécutable Chrome que `/usr/bin/google-chrome`.
+`CHROME_PATH` can point to a different Chrome executable than
+`/usr/bin/google-chrome`.
 
 ## Structure
 
 ```
 src/
-  data/                 Catalogue extrait, en JSON
-    tests.json          90 tests : items bilingues, options, clés de score, bandes, liens
-    categories.json     32 thèmes (fr/en)
-    meanings.json       « Ce que ça veut dire » par test
-    summaries.json      Résumé FR/EN + liens « pour aller plus loin » FR/EN par test
-    nss-guide.json      Explication du spectre narcissique (ND / HN / EN, degrés 0–10)
-    official-links.json Liens officiels FR/EN pour passer les tests restreints (sans items)
-    time.json           Durée estimée par test
-    ui.json             Textes de la page d'origine (avertissement, crise…)
+  data/                 Extracted catalogue, as JSON
+    tests.json          90 tests: bilingual items, options, scoring keys, bands, links
+    categories.json     32 themes (FR/EN)
+    meanings.json       "What it means" per test
+    summaries.json      FR/EN summary + further-reading links per test
+    nss-guide.json      Narcissism spectrum guide (ND / HN / EN, 0–10 degrees)
+    official-links.json Official FR/EN links for restricted tests (no items)
+    time.json           Estimated duration per test
+    ui.json             Original page copy (disclaimer, crisis resources…)
   lib/
-    types.ts            Modèle de données
-    data.ts             Chargement typé + helpers (txt, optionsForLang, itemText…)
-    scoring.ts          Portage fidèle du calcul des scores (branches spécifiques incluses)
-    storage.ts          localStorage (profils, résultats, langue)
-    app-context.tsx     État global React (profils, résultats, langue)
-    export.ts           Exports JSON/CSV (catalogue, résultats, questions+réponses)
-    pdf.ts              Export PDF côté client (pdfmake, import dynamique)
-    share-codec.ts      Codec binaire réversible des résultats pour URL (v2)
-    share-url.ts        Construction / lecture des liens `#/r/...`
-    history.ts          Regroupement et tri des tentatives (dernier par test)
-    backup.ts           Sauvegarde profils + résultats, validation et fusion/conflits
-    strings.ts          Textes de l'interface (fr/en)
+    types.ts            Data model
+    data.ts             Typed loading + helpers (txt, optionsForLang, itemText…)
+    scoring.ts          Faithful port of score calculation (specific branches included)
+    storage.ts          localStorage (profiles, results, language)
+    app-context.tsx     Global React state (profiles, results, language)
+    export.ts           JSON/CSV exports (catalogue, results, questions + answers)
+    pdf.ts              Client-side PDF export (pdfmake, dynamic import)
+    share-codec.ts      Reversible binary codec for results in URLs (v2)
+    share-url.ts        Build / parse `#/r/...` links
+    history.ts          Attempt grouping and sorting (latest per test)
+    backup.ts           Profiles + results backup, validation and merge/conflicts
+    strings.ts          UI copy (FR/EN)
   components/
-    AppHeader.tsx       Navigation, sélecteur de profil, langue
-    TestCard.tsx        Carte d'un test sur l'accueil
-    ProfileDialog.tsx   Création / renommage d'un profil
-    ShareDialog.tsx     Modale de partage (nom et dates optionnels, lien)
-    ImportBackupDialog.tsx  Conflits de profils à l'import d'une sauvegarde
-    ui/                 Composants shadcn/ui
+    AppHeader.tsx       Navigation, profile selector, language
+    TestCard.tsx        Test card on the home page
+    ProfileDialog.tsx   Create / rename a profile
+    ShareDialog.tsx     Share modal (optional name and dates, link)
+    ImportBackupDialog.tsx  Profile conflicts when importing a backup
+    ui/                 shadcn/ui components
   views/                Home, Test, Results, Profiles, About, SharedResult
 scripts/
   validate-catalog.ts   `bun run check`
-  test-share-codec.ts   tests round-trip du codec de partage
-  test-backup.ts        tests de la sauvegarde et des conflits
+  test-share-codec.ts   Share codec round-trip tests
+  test-backup.ts        Backup and conflict tests
   build-summaries-doc.ts `bun run docs`
   smoke.ts              `bun run smoke`
 docs/
-  test-summaries.md     Résumés FR/EN des 90 tests + liens + guide NSS
+  test-summaries.md     FR/EN summaries of the 90 tests + links + NSS guide
 ```
 
-## Données
+## Data
 
-Les 90 questionnaires et leurs textes bilingues sont embarqués dans
-`src/data/tests.json`, source de vérité de l'application. `scoring.ts` est un
-portage fidèle de la fonction de score d'origine, vérifié par comparaison
-automatique (1280 cas aléatoires sur les 90 tests, en français et en anglais :
-0 écart).
+The 90 questionnaires and their bilingual text live in `src/data/tests.json`,
+the app's source of truth. `scoring.ts` is a faithful port of the original
+scoring function, verified by automated comparison (1280 random cases across
+the 90 tests, in French and English: 0 discrepancies).
 
-### Modèle d'un test
+### Test model
 
 ```ts
 {
-  id: "phq9",                       // identifiant unique
+  id: "phq9",                       // unique identifier
   name: { fr, en } | "string",
-  cat: "dep",                       // doit exister dans categories.json
+  cat: "dep",                       // must exist in categories.json
   items: [{ text, textFr, section?, group? }],
-  options: string[] | string[][],    // une liste, ou une liste par question
-  optionsFr?: idem,
-  values: number[][],               // clé de score, une ligne par item
-  max: number,                      // valeur affichée à côté du score
+  options: string[] | string[][],    // one list, or one list per question
+  optionsFr?: same,
+  values: number[][],               // scoring key, one row per item
+  max: number,                      // maximum displayed next to the score
   bands?: [{ u, labelFr?, labelEn?, tFr, tEn }],
   desc / what / limit: { fr, en } | "string",
-  restricted?: true,                // copyrighté : fiche de référence publique + interactif local
-  publicAllowed?: true,             // autorisé publiquement (après accord écrit) : interactif dans le build public
-  credit?: { fr, en },              // mention de droits / attribution (affichée)
-  links: [["Libellé", "https://…"]]
+  restricted?: true,                // copyrighted: public reference sheet + local interactive
+  publicAllowed?: true,             // cleared publicly (after written permission): interactive in public build
+  credit?: { fr, en },              // rights / attribution notice (displayed)
+  links: [["Label", "https://…"]]
 }
 ```
 
-## Ajouter un test
+## Adding a test
 
-1. Ajoutez l'entrée dans `src/data/tests.json` (voir le modèle ci-dessus), avec
-   `optionsFr`, `textFr` et une clé `values` de la même longueur que les options.
-   Ajoutez `credit` si le test a une mention de droits et `restricted: true` s'il
-   ne peut pas être diffusé publiquement.
-2. Ajoutez sa durée dans `src/data/time.json`, son interprétation dans
-   `src/data/meanings.json`, un résumé bilingue et des liens FR/EN dans
-   `src/data/summaries.json`, et si besoin un thème dans `categories.json`.
-3. Si la notation n'est pas une simple somme des valeurs (`values[i][réponse]`),
-   ajoutez une branche dans `computeScore()` (`src/lib/scoring.ts`).
-4. Lancez `bun run check`, `bun run docs`, puis `bun run build` et `bun run smoke`.
+1. Add the entry to `src/data/tests.json` (see the model above), with
+   `optionsFr`, `textFr` and a `values` key matching the option count. Add
+   `credit` if the test has a rights notice and `restricted: true` if it cannot
+   be distributed publicly.
+2. Add its duration in `src/data/time.json`, its interpretation in
+   `src/data/meanings.json`, a bilingual summary and FR/EN links in
+   `src/data/summaries.json`, and a theme in `categories.json` if needed.
+3. If scoring is not a simple sum of values (`values[i][answer]`), add a branch
+   in `computeScore()` (`src/lib/scoring.ts`).
+4. Run `bun run check`, `bun run docs`, then `bun run build` and `bun run smoke`.
 
-Les tests sans items (`items: []`) sont des **fiches d'information** : ils
-affichent la description, les limites et les liens, sans questionnaire.
+Tests without items (`items: []`) are **information sheets**: they show the
+description, limits and links, with no questionnaire.
 
-## Résumés, liens et spectre narcissique
+## Summaries, links and the narcissism spectrum
 
-Chaque test dispose dans `src/data/summaries.json` d'un résumé court FR/EN et de
-liens « pour aller plus loin » dans chaque langue (Wikipédia, Inserm, Ameli,
-NHS, NIMH, OMS, sources officielles…). Ils s'affichent sur la fiche du test
-(« En bref » et « Pour aller plus loin »), sont inclus dans l'export catalogue
-et sont repris dans `docs/test-summaries.md`.
+Each test has a short FR/EN summary and further-reading links in each language
+in `src/data/summaries.json` (Wikipedia, Inserm, Ameli, NHS, NIMH, WHO, official
+sources…). They appear on the test sheet ("In brief" and "Further reading"),
+are included in the catalogue export and are reproduced in
+`docs/test-summaries.md`.
 
-Pour le NSS court (9 items, test public officiel de Craig Malkin) et le NSS
-complet (30 items, fiche de référence publique sans items, interactif en local),
-la fiche affiche aussi le guide du spectre
-narcissique (`src/data/nss-guide.json`) : trois sous-échelles — **ND**
-(déficits de narcissisme / échoïsme), **HN** (narcissisme sain), **EN**
-(narcissisme extrême) — et les degrés du spectre 0–10 (abstinence, habitude,
-modération, habitude, addiction).
+For the short NSS (9 items, Craig Malkin's official public test) and the full
+NSS (30 items, public reference sheet without items, interactive locally), the
+sheet also shows the narcissism spectrum guide (`src/data/nss-guide.json`):
+three subscales — **ND** (narcissism deficits / echoism), **HN** (healthy
+narcissism), **EN** (extreme narcissism) — and the 0–10 spectrum degrees
+(abstinence, habit, moderation, habit, addiction).
 
-## Mentions de droits et tests locaux
+## Rights notices and local tests
 
-Chaque test qui a une mention de droits ou d'attribution a un champ `credit`
-bilingue, affiché dans la fiche sous **« Mentions et droits »** (©, licence,
-citation requise, domaine public, etc.).
+Every test with a rights or attribution notice has a bilingual `credit` field,
+displayed on the sheet under **"Mentions and rights"** (©, license, required
+citation, public domain, etc.).
 
-Les tests dont les items ne peuvent pas être diffusés publiquement (copyright,
-autorisation requise, usage recherche/clinique seulement) portent
-`restricted: true` : **22 tests** aujourd'hui, dont le NSS complet (30 items),
-l'AQ-10/AQ-50, l'EQ-10/EQ-40, le TEIQue-SF, le BPAQ, le PCS, le TAI, le SIR, etc.
-Chaque fiche affiche aussi un bloc **« Digitalisation »** : les tests ne nous
-appartiennent pas, ils sont digitalisés uniquement pour simplifier
-l'auto-évaluation, sans but commercial, avec la source originale.
+Tests whose items cannot be distributed publicly (copyright, permission
+required, research/clinical use only) carry `restricted: true`: **22 tests**
+today, including the full NSS (30 items), AQ-10/AQ-50, EQ-10/EQ-40,
+TEIQue-SF, BPAQ, PCS, TAI, SIR, etc. Each sheet also shows a **"Digitization"**
+block: the tests do not belong to us; they are digitized only to make
+self-assessment easier, for non-commercial use, with the original source.
 
-Dans le build public, les tests sans autorisation restent **référencés** comme
-**fiches de référence** (description, résumé, limites, mentions de droits,
-liens vers les formulaires officiels), **sans aucun item reproduit**. Un bloc
-**« Passer le test (officiel ou gratuit) »** propose dans chaque langue un lien
-officiel gratuit (test en ligne ou PDF) ; quand le test est payant ou sous
-licence, il pointe vers la page d'information officielle et le signale (badge
-« Payant / sous licence »). Les liens sont dans
+In the public build, tests without permission remain **listed** as **reference
+sheets** (description, summary, limits, rights notices, links to official
+forms), with **no items reproduced**. A **"Take the test (official or free)"**
+block provides a free official link in each language (online test or PDF); when
+the test is paid or licensed, it points to the official information page and
+flags it (the "Paid / licensed" badge). Links live in
 `src/data/official-links.json`.
 
-Trois tests initialement restreints ont été vérifiés comme réutilisables
-publiquement avec attribution et sont donc redevenus interactifs :
-**SAS-SV** (Kwon et al. 2013, PLOS ONE, CC BY 4.0), **Échelle d'indécision**
-(Bratko & Cetina 2021, CC BY-NC-SA 4.0) et **FTND** (reproduction autorisée sans
-permission avec citation, selon le NIDA CTN Library).
+Three initially restricted tests were verified as publicly reusable with
+attribution and are therefore interactive again: **SAS-SV** (Kwon et al. 2013,
+PLOS ONE, CC BY 4.0), the **Decisional Procrastination scale** (Bratko &
+Cetina 2021, CC BY-NC-SA 4.0) and **FTND** (reproduction permitted without
+permission with citation, per the NIDA CTN Library).
 
-Onze autres tests « presque » autorisés ont été gardés interactifs en public
-avec mention et sans but commercial (`publicAllowed: true`) : `aq10`, `aq50`,
+Eleven other "almost" authorized tests remain interactive publicly with a
+notice and for non-commercial use (`publicAllowed: true`): `aq10`, `aq50`,
 `eq10`, `eq40`, `dar5`, `igds9sf`, `bsq8`, `eds21`, `mlq`, `zbi12`, `teiquesf`.
 
-**Restent en fiche de référence publique (11, interactifs en local)** :
-`nss`, `cfq11`, `cpq`, `pdsssr`, `shai`, `crt`, `wleis`, `bpaq`, `pcs`, `sir`,
-`tai`. En local, `bun dev` affiche le questionnaire interactif complet pour tous.
+**Remaining public reference sheets (11, interactive locally)**: `nss`, `cfq11`,
+`cpq`, `pdsssr`, `shai`, `crt`, `wleis`, `bpaq`, `pcs`, `sir`, `tai`. Locally,
+`bun dev` shows the full interactive questionnaire for all of them.
 
-### Activer un test restreint après autorisation / Activating a restricted test after permission
+### Activating a restricted test after permission
 
-Pour rendre un test restreint interactif dans le build public une fois
-l'autorisation écrite obtenue : ajoutez `"publicAllowed": true` sur son objet
-dans `src/data/tests.json` (à côté de `"restricted": true`), mettez à jour son
-`credit`, puis relancez `bun run check` et `bun run build`. Le test redevient
-alors interactif avec sa mention, sans toucher au code. Sans ce champ, il reste
-en fiche de référence publique et interactif en local uniquement.
+To make a restricted test interactive in the public build once written
+permission is obtained: add `"publicAllowed": true` to its object in
+`src/data/tests.json` (next to `"restricted": true`), update its `credit`, then
+rerun `bun run check` and `bun run build`. The test becomes interactive with its
+notice again, without touching any code. Without that field, it stays a public
+reference sheet and is interactive locally only.
 
-Le feature flag `VITE_SHOW_RESTRICTED_TESTS` reste le réglage global :
+The `VITE_SHOW_RESTRICTED_TESTS` feature flag remains the global setting:
 
-| Commande | Tests restreints |
+| Command | Restricted tests |
 | --- | --- |
-| `bun dev` | questionnaire interactif complet (défaut en développement) |
-| `bun run build` | fiches de référence publiques, sans items (défaut en production) — sauf tests `publicAllowed: true` |
-| `VITE_SHOW_RESTRICTED_TESTS=false bun dev` | fiches de référence aussi en local |
-| `VITE_SHOW_RESTRICTED_TESTS=true bun run build` | questionnaire complet dans un build de test local |
+| `bun dev` | full interactive questionnaire (development default) |
+| `bun run build` | public reference sheets, no items (production default) — except `publicAllowed: true` tests |
+| `VITE_SHOW_RESTRICTED_TESTS=false bun dev` | reference sheets locally too |
+| `VITE_SHOW_RESTRICTED_TESTS=true bun run build` | full questionnaire in a local test build |
 
-Le plugin Vite (`vite.config.ts`) réécrit `tests.json` au chargement : en
-production, les items des tests restreints sans `publicAllowed` sont remplacés
-par des tableaux vides et ne sont donc pas dans le JavaScript de `dist/`.
-`bun run check`, `bun run docs` et le test de fumée travaillent sur le catalogue
-complet ; le test de fumée vérifie que le build public contient **90 fiches**
-(69 tests interactifs, 10 fiches d'information et 11 fiches de référence) et que
-le NSS 30 items ne reproduit aucun item.
+The Vite plugin (`vite.config.ts`) rewrites `tests.json` at load time: in
+production, items of restricted tests without `publicAllowed` are replaced with
+empty arrays and are therefore absent from the `dist/` JavaScript bundle.
+`bun run check`, `bun run docs` and the smoke test work on the full catalogue;
+the smoke test checks that the public build contains **90 sheets** (69
+interactive tests, 10 information sheets and 11 reference sheets) and that the
+30-item NSS reproduces no items.
 
-## Profils et stockage
+## Profiles and storage
 
-Tout est conservé dans le `localStorage` du navigateur :
+Everything is stored in the browser's `localStorage`:
 
-| Clé | Contenu |
+| Key | Content |
 | --- | --- |
-| `atp_profiles` | Liste des profils `{id, name, note?, createdAt}` |
-| `atp_active_profile` | Profil sélectionné |
-| `atp_results` | Résultats `{id, profileId, testId, score, max, bandLabelFr/En, answers, date}` |
-| `atp_lang` | `fr` ou `en` |
+| `atp_profiles` | Profile list `{id, name, note?, createdAt}` |
+| `atp_active_profile` | Selected profile |
+| `atp_results` | Results `{id, profileId, testId, score, max, bandLabelFr/En, answers, date}` |
+| `atp_lang` | `fr` or `en` |
 
-Un profil « Moi » est créé automatiquement au premier lancement. Supprimer un
-profil supprime ses résultats. Vider les données du site efface tout :
-**exportez avant**.
+A "Me" profile is created automatically on first launch. Deleting a profile
+deletes its results. Clearing site data erases everything: **export first**.
 
 ## Exports
 
-Depuis l'onglet **Résultats** (filtres appliqués) :
+From the **Results** tab (with filters applied):
 
-- **Tous les tests + questions** (JSON ou CSV) : catalogue complet, résumé et liens FR/EN, options FR/EN et clé de score.
-- **Exporter PDF** : PDF généré côté client avec `pdfmake` (texte sélectionnable, accents français, pagination, en-tête/pied de page), sans serveur ni dialogue d'impression — fonctionne aussi sur mobile. Le PDF contient la synthèse et le détail par test (score, interprétation, repère).
-- **Résultats filtrés** (JSON ou CSV) : date, profil, test, score, interprétation.
-- **Questions + réponses + scores** (JSON ou CSV) : chaque réponse donnée, question par question.
+- **All tests + questions** (JSON or CSV): full catalogue, FR/EN summary and
+  links, FR/EN options and scoring key.
+- **Export PDF**: client-side PDF generated with `pdfmake` (selectable text,
+  French accents, pagination, header/footer), without a server or print dialog
+  — works on mobile too. The PDF contains the summary and per-test details
+  (score, interpretation, reference).
+- **Filtered results** (JSON or CSV): date, profile, test, score,
+  interpretation.
+- **Questions + answers + scores** (JSON or CSV): every answer given, question
+  by question.
 
-Le JSON des résultats peut être réimporté dans **À propos → Importer des résultats**,
-y compris sur une autre machine.
+The results JSON can be imported again in **About → Import results**, including
+on another machine.
 
-### Sauvegarde complète (profils + résultats)
+### Complete backup (profiles + results)
 
-Dans **Profils → Sauvegarde complète** :
+In **Profiles → Complete backup**:
 
-- **Exporter profils + résultats** télécharge un seul fichier JSON
-  (`auto-test-psy-sauvegarde-AAAA-MM-JJ.json`) avec `format: auto-test-psy-backup`,
-  `version: 1`, tous les profils et tous les résultats (historique compris).
-- **Importer une sauvegarde** lit ce fichier et affiche les conflits de noms /
-  d'identifiants profil par profil : **fusionner dans un profil existant**,
-  **créer un nouveau profil** (nom suffixé `(2)`, `(3)`… en cas de collision) ou
-  **ignorer**. Les résultats sont dédoublonnés (id, ou même profil + test +
-  score + date) et rattachés au bon profil.
-- Le format et les fonctions de fusion sont dans `src/lib/backup.ts`, testés par
+- **Export profiles + results** downloads one JSON file
+  (`auto-test-psy-sauvegarde-YYYY-MM-DD.json`) with
+  `format: auto-test-psy-backup`, `version: 1`, all profiles and all results
+  (including history).
+- **Import a backup** reads that file and shows name/profile-id conflicts for
+  each profile: **merge into an existing profile**, **create a new profile**
+  (name suffixed `(2)`, `(3)`… on collision) or **skip**. Results are
+  deduplicated (id, or same profile + test + score + date) and attached to the
+  right profile.
+- The format and merge functions live in `src/lib/backup.ts`, tested by
   `scripts/test-backup.ts`.
 
-## Partage par URL, sans serveur
+## URL sharing, without a server
 
-Chaque résultat peut être partagé par un lien qui contient le résultat encodé
-dans le fragment `#` (jamais envoyé à GitHub Pages) :
+Each result can be shared as a link that contains the encoded result in the `#`
+fragment (never sent to GitHub Pages):
 
 ```
 https://<user>.github.io/auto-test-psy/#/r/<test-id>/<code>?name=Sophie%20Martinez
 https://<user>.github.io/auto-test-psy/#/r/all/<code>?name=Sophie%20Martinez
 ```
 
-- **Bouton Partager** : sur la carte de résultat d'un test, sur chaque tentative
-  de l'historique, sur chaque résultat dans **Résultats**, et en tête de
-  **Résultats** pour la sélection globale.
-- **Sélection dans Résultats** : chaque test possède une case « Inclure ce test »
-  (cochée par défaut) pour ne partager/exporter PDF qu'une partie des tests ; à
-  l'intérieur, la dernière tentative est choisie par défaut et l'on peut
-  sélectionner manuellement une tentative plus ancienne avec **Choisir**. Les
-  boutons **Partager (N)** et **Exporter PDF (N)** reflètent la sélection (un
-  résultat par test inclus) ; un test sans résultat inclus est ignoré. La
-  modale récapitule les tests inclus dans le lien.
-- **Modale** : nom affiché optionnel (vide = anonyme), case « Inclure les
-  dates » (cochée par défaut ; le timestamp Unix est stocké en secondes), URL
-  générée en direct avec compteur de caractères et bouton copier.
-- **Page de décodage** : `#/r/...` affiche une page lecture seule (nom ou
-  « Résultat anonyme », date, score, bande, interprétation, résumé), avec
-  avec export PDF côté client (`pdfmake`) et import dans les résultats locaux.
-  Un code invalide affiche un message propre. Mention : résultat déclaré, non
-  certifié.
-- **Codec binaire v2** (`src/lib/share-codec.ts`) : version 2 bits, mode 2 bits
-  (single / liste / bitmap / tous), date optionnelle, index de test 7 bits
-  (80 tests partageables), score sur `ceil(log2(max+1))` bits par test, date en
-  timestamp Unix 32 bits, base64url **sans checksum** (encodage réversible, pas
-  une signature). Le mode global choisit automatiquement la liste ou le bitmap
-  le plus court. La table d'ordre des 80 tests est figée et vérifiée par
+- **Share button**: on a test result card, on each history attempt, on each
+  result in **Results**, and at the top of **Results** for the global selection.
+- **Selection in Results**: each test has an "Include this test" checkbox
+  (checked by default) to share/export PDF only part of the tests; inside, the
+  latest attempt is selected by default and an older attempt can be chosen
+  manually with **Choose**. The **Share (N)** and **Export PDF (N)** buttons
+  reflect the selection (one result per included test); a test with no included
+  result is ignored. The modal summarises the tests included in the link.
+- **Modal**: optional display name (empty = anonymous), "Include dates"
+  checkbox (checked by default; the Unix timestamp is stored in seconds), URL
+  generated live with a character count and a copy button.
+- **Decoding page**: `#/r/...` shows a read-only page (name or "Anonymous
+  result", date, score, band, interpretation, summary), with client-side PDF
+  export (`pdfmake`) and import into local results. An invalid code shows a
+  clean message. Notice: self-reported result, not certified.
+- **Binary codec v2** (`src/lib/share-codec.ts`): 2-bit version, 2-bit mode
+  (single / list / bitmap / all), optional date, 7-bit test index (80 shareable
+  tests), score over `ceil(log2(max+1))` bits per test, date as a 32-bit Unix
+  timestamp, base64url **without checksum** (reversible encoding, not a
+  signature). The global mode automatically picks the shorter of list or
+  bitmap. The ordering table for the 80 tests is frozen and checked by
   `scripts/test-share-codec.ts`.
-- **Historique** : chaque enregistrement crée une tentative conservée dans
-  `atp_results` (date ISO avec secondes). La fiche d'un test et l'onglet
-  **Résultats** (groupés par test, en accordéon) affichent le résultat le plus
-  récent en premier et permettent de dérouler/choisir les anciennes tentatives.
+- **History**: each save creates an attempt stored in `atp_results` (ISO date
+  with seconds). A test sheet and the **Results** tab (grouped by test in
+  accordions) show the latest result first and let you expand/select older
+  attempts.
 
-## UI, responsive et accessibilité
+## UI, responsiveness and accessibility
 
-- Palette sobre teal/surface claire inspirée de Material Design 3 (hiérarchie,
-  cartes, surfaces tonales, états actifs visibles), sans surcharge décorative.
-- **Cartes de tests** : deux actions distinctes — **Fiche** (page dédiée avec
-  résumé, présentation, limites, mentions, liens et ressources) et **Prendre le
-  test**. Pour les fiches sans items : **Test en ligne** (lien officiel/gratuit)
-  ou **Ressource** (lien source) à la place du test.
-- **Pendant un test** : bouton **?** dans la barre de progression, ouvrant une
-  dialogue avec toute la fiche du test, les tests en ligne, les liens et le guide
-  NSS le cas échéant, plus un accès à la fiche complète.
-- **Filtres de thèmes multi-sélection** sur l’Accueil et les Résultats :
-  popover avec cases à cocher (plusieurs thèmes cumulables), compteur, « Tout
-  effacer » et « Valider », largeur limitée à l’écran, grille 2 colonnes sur
-  desktop — plus de rangée de puces qui déborde.
-- **Mobile** : navigation principale en barre inférieure fixe (4 onglets avec
-  labels), en-tête compact (profil + langue), filtres en grille 2 colonnes,
-  cibles tactiles agrandies (`h-10`/`h-11`), listes en accordéons.
-- **Tablette / ordinateur** : navigation supérieure complète, grilles 2/3
-  colonnes, résultats groupés par test avec historique dépliable.
-- **Passage de test** : barre de progression collante en haut et panneau de
-  questions défilant seul (`max-height` adapté au viewport), options tactiles
-  de 44 px minimum.
-- Accessibilité : labels `aria-label` sur les contrôles icônes, `aria-current`
-  sur la navigation, `aria-expanded` sur les menus, cases à cocher étiquetées,
-  focus visible, contrastes renforcés, `lang` du document mis à jour avec la
-  langue, titres de page dynamiques, textes d'alerte lisibles, dialogues
-  limités en hauteur avec défilement. Aucune information critique n'est portée
-  par la couleur seule.
+- Sober teal/light-surface palette inspired by Material Design 3 (hierarchy,
+  cards, tonal surfaces, visible active states), without decorative clutter.
+- **Test cards**: two distinct actions — **Sheet** (dedicated page with summary,
+  description, limits, notices, links and resources) and **Take the test**. For
+  sheets without items: **Test online** (official/free link) or **Resource**
+  (source link) instead of the test.
+- **During a test**: a **?** button in the progress bar opens a dialog with the
+  full test sheet, online tests, links and the NSS guide where relevant, plus a
+  link to the full sheet.
+- **Multi-select theme filters** on Home and Results: popover with checkboxes
+  (several themes can be combined), counter, "Clear all" and "Apply", width
+  limited to the screen, 2-column grid on desktop — no overflowing row of chips.
+- **Mobile**: fixed bottom main navigation (4 labelled tabs), compact header
+  (profile + language), 2-column filter grid, larger touch targets
+  (`h-10`/`h-11`), accordion lists.
+- **Tablet / desktop**: full top navigation, 2/3-column grids, results grouped
+  by test with expandable history.
+- **Taking a test**: sticky progress bar at the top and independently scrolling
+  question pane (`max-height` fitted to the viewport), tactile options of at
+  least 44 px.
+- Accessibility: `aria-label` labels on icon controls, `aria-current` on
+  navigation, `aria-expanded` on menus, labelled checkboxes, visible focus,
+  reinforced contrast, document `lang` updated with the language, dynamic page
+  titles, readable alert text, height-limited scrollable dialogs. No critical
+  information relies on colour alone.
 
-## Déploiement GitHub Pages
+## GitHub Pages deployment
 
-`base: './'` est configuré dans `vite.config.ts`, donc le build fonctionne sous
-un sous-chemin (`https://hadestructhor.github.io/auto-test-psy/`). L'application
-n'utilise pas de routeur : aucun réglage 404 n'est nécessaire.
+`base: './'` is configured in `vite.config.ts`, so the build works under a
+subpath (`https://hadestructhor.github.io/auto-test-psy/`). The app uses no
+router, so no 404 fallback is needed.
 
-Le workflow `.github/workflows/deploy.yml` construit et publie automatiquement
-le site sur GitHub Pages à chaque push sur `main` (ou manuellement via
-**Actions → Deploy to GitHub Pages → Run workflow**). La source Pages doit être
-réglée sur **GitHub Actions**.
+The workflow `.github/workflows/deploy.yml` builds and publishes the site to
+GitHub Pages automatically on every push to `main` (or manually via
+**Actions → Deploy to GitHub Pages → Run workflow**). The Pages source must be
+set to **GitHub Actions**.
 
 ```bash
-bun run check   # validation du catalogue + tests codec/sauvegarde
-bun run build   # vérifie les types puis construit dist/
+bun run check   # catalogue validation + codec/backup tests
+bun run build   # type-check then build dist/
 ```
 
-`dist/` et `node_modules/` sont ignorés par git. Pour un déploiement manuel
-depuis un build local, il reste possible d'utiliser `bunx gh-pages -d dist` et
-de publier la branche `gh-pages`, mais le workflow Actions est la méthode
-recommandée.
+`dist/` and `node_modules/` are ignored by git. For a manual deployment from a
+local build, `bunx gh-pages -d dist` and publishing the `gh-pages` branch is
+still possible, but the Actions workflow is the recommended method.
 
-> **Droits et diffusion publique** : 11 tests `restricted` sans autorisation
+> **Rights and public distribution**: 11 `restricted` tests without permission
 > (`nss`, `cfq11`, `cpq`, `pdsssr`, `shai`, `crt`, `wleis`, `bpaq`, `pcs`, `sir`,
-> `tai`) sont automatiquement transformés en fiches de référence dans le build
-> de production : aucun item n'est dans `dist/`. Les 69 autres tests avec items
-> sont interactifs (dont les 11 passés à `publicAllowed: true` avec mention),
-> les 10 fiches sans items restent des fiches d'information. Les 90 tests restent
-> donc consultables publiquement, chacun avec sa mention `credit`. Les fiches sans items qui citent des instruments protégés (BPI,
-> PANAS, PG-13, CDS, MISS…) ne reproduisent aucun item ; leur texte de limite
-> mentionne les conditions d'utilisation. Le détail est dans
+> `tai`) are automatically turned into reference sheets in the production build:
+> no items are in `dist/`. The other 69 tests with items are interactive
+> (including the 11 set to `publicAllowed: true` with a notice), and the 10
+> sheets without items remain information sheets. All 90 tests are therefore
+> publicly available, each with its `credit` notice. Sheets without items that
+> cite protected instruments (BPI, PANAS, PG-13, CDS, MISS…) reproduce no items;
+> their limit text states the conditions of use. Details are in
 > `docs/test-summaries.md`.
 >
-> **Point d'attention** : le NSS court (9 items, `nss9`) est le test public
-> officiel de Craig Malkin, mais son site indique seulement « © Dr. Craig
-> Malkin » sans licence de réutilisation explicite. La mention de copyright ne
-> remplace pas une autorisation : pour une mise en ligne publique, il est
-> recommandé de demander l'accord de l'auteur (ou de basculer `nss9` en fiche de
-> référence). De même, `credit` documente les licences vérifiées (CC BY, CC
-> BY-NC-SA, reproduction autorisée avec citation) ; ce n'est pas un avis
-> juridique.
+> **Important note**: the short NSS (9 items, `nss9`) is Craig Malkin's official
+> public test, but his site only states "© Dr. Craig Malkin" without an explicit
+> reuse license. A copyright notice is not a permission: before public launch,
+> asking the author (or switching `nss9` to a reference sheet) is recommended.
+> Likewise, `credit` documents verified licenses (CC BY, CC BY-NC-SA,
+> reproduction permitted with citation); this is not legal advice.
 
-Les profils et résultats sont stockés par origine dans le `localStorage` :
-changer d'adresse (local → GitHub Pages) ne les transfère pas. Exportez-les en
-JSON puis réimportez-les depuis **À propos → Importer des résultats**.
+Profiles and results are stored per origin in `localStorage`: changing the
+address (local → GitHub Pages) does not transfer them. Export them as JSON and
+import them again from **About → Import results**.
 
-## Provenance et limites
+## Provenance and limitations
 
-- Catalogue figé dans `src/data/tests.json` (90 tests, 32 thèmes), sans
-  dépendance à une page externe à l’exécution.
-- Les questionnaires citent leurs auteurs et des sources ; 45 tests portent une
-  mention `credit` et les autres sont libres ou du domaine public (voir chaque
-  fiche dans l'application).
-- Aucune donnée n'est transmise : les profils et résultats restent sur la machine.
+- Catalogue frozen in `src/data/tests.json` (90 tests, 32 themes), with no
+  runtime dependency on an external page.
+- Questionnaires cite their authors and sources; 45 tests carry a `credit`
+  notice and the others are free or in the public domain (see each sheet in the
+  app).
+- No data is transmitted: profiles and results stay on the machine.
